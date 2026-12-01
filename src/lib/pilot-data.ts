@@ -60,7 +60,7 @@ export const rankedEntries: RankedEntry[] = [
 // before this component is connected to any public Astro route.
 export const featuredOfferPreview: FeaturedOfferPreview[] = [
   { id: 'betfred', bookmaker: 'Betfred', headline: 'Bet £10 Get £50 in Free Bets', brandColor: '#0f488f', logoUrl: 'https://www.everytip.co.uk/wp-content/uploads/2018/06/betfred-154x40.png' },
-  { id: 'quinnbet', bookmaker: 'QuinnBet', headline: 'Get 50% Back In Free Bets Up To £25', brandColor: '#222222', logoUrl: 'https://www.everytip.co.uk/wp-content/uploads/2024/09/quinnbet-logo-328.png' },
+  { id: 'quinnbet', bookmaker: 'QuinnBet', headline: 'Up to £25 in Free Bets', brandColor: '#222222', logoUrl: 'https://www.everytip.co.uk/wp-content/uploads/2024/09/quinnbet-logo-328.png' },
   { id: 'spreadex', bookmaker: 'Spreadex Sports', headline: 'Bet £10, Get £60 in Free Bets', brandColor: '#1f1f1f', logoUrl: 'https://www.everytip.co.uk/wp-content/uploads/2024/03/SPX_1_Sports-Primarylogo-WO-11.png' },
   { id: '10bet', bookmaker: '10Bet', headline: 'Up to £50 Welcome Bonus', brandColor: '#0b447f', logoUrl: 'https://www.everytip.co.uk/wp-content/uploads/2019/07/new-10bet-150x40-logo.jpg' },
   { id: 'betway', bookmaker: 'Betway', headline: 'Bet £10, Get £40 in Free Bets', brandColor: '#101010', logoUrl: 'https://www.everytip.co.uk/wp-content/uploads/2018/03/Betway-sport-bets-review.jpg' },
