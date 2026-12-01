@@ -1,6 +1,7 @@
 // Section 4 launch gate: compare the build's fresh-source receipt with its assets.
 import { canonicalFor } from '../src/lib/launch-templates.mjs';
 import { exPartnerFor } from '../src/lib/ranked-cards.mjs';
+import { launchOfferLineup } from '../src/lib/launch-offers.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 import { parseDocument, DomUtils } from 'htmlparser2';
 import { robotsFor } from '../src/lib/launch-content.mjs';
@@ -68,7 +69,9 @@ async function inspect(record) {
     offerPlacements += ladder.length;
     // Offer cards link from both the logo and the button, so compare each offer's distinct links.
     const key = nodes => nodes.map(node => `${node.attribs['data-offer-id']} ${[...new Set(elements(node,'a').map(a => new URL(a.attribs.href,'https://www.everytip.co.uk').pathname))].join(',')}`).sort();
-    const sourceKeys = new Set(key(sourceOffers));
+    // Ladder rows come from src/data/offers.json, so a live offer listed there is a valid source too
+    // (a new partner is in offers.json before any WordPress page mentions it).
+    const sourceKeys = new Set([...key(sourceOffers), ...launchOfferLineup().map(offer => `${offer.offerId} ${offer.ctaPath}`)]);
     if (!ladder.length || key(ladder).some(entry => !sourceKeys.has(entry))) failures.push({path:record.uri,field:'central-offer-content'});
   } else if (JSON.stringify(offerSignature(sourceAsides)) !== JSON.stringify(offerSignature(builtOffers))) failures.push({path:record.uri,field:'central-offer-content'});
   // Racecourse pages show only their own course's rows from the daily tips table, by design.
