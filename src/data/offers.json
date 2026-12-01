@@ -114,7 +114,6 @@
     {
       "id": 91918,
       "partner": "pricedup",
-      "preview": "pricedup",
       "active": true,
       "position": 3,
       "bookmaker": "Pricedup",
@@ -124,7 +123,8 @@
       "link": "/go/pricedup",
       "logo": "/partner-logos/pricedup.svg",
       "brandColor": "#F2C300",
-      "highlight": "UKGC-licensed newcomer: bet £20, get £20 in free bets with code bet20"
+      "highlight": "UKGC-licensed newcomer: bet £20, get £20 in free bets with code bet20",
+      "newUntil": "2026-12-08"
     }
   ],
   "_readmeNotPartners": "Former partners. They never get an offer card, button or affiliate link; they may be named in plain text only. match = lowercase letters/digits that identify them in /go/ links or logo names.",
