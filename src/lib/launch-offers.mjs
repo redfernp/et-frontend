@@ -78,9 +78,28 @@ export function renderTopOffers(content){
       +`<ol class="home-ladder-list">${rows}</ol>${expand}<p class="home-ladder-foot">Please gamble responsibly · 18+ · BeGambleAware.org</p></section>`;
   });
 }
+// [everytip_offer_card offer="91918"] in an article: that one offer as a ladder card, e.g. at the end of
+// a partner's press release. Its post-ladder class also stops the template adding the top 3 offers.
+const offerCardPattern=/(?:<p>\s*)?\[everytip_offer_card\s+offer=[^\d\]]{0,10}(\d+)[^\]]{0,10}\](?:\s*<\/p>)?/g;
+export function renderOfferCards(content){
+  // As with top offers, WordPress turns the quotes into entities; drop them before matching.
+  return content.replace(/\[everytip_offer_card[^\]]*\]/g,marker=>marker.replace(/&#\d+;|&quot;/g,'')).replace(offerCardPattern,(marker,id)=>{
+    const offer=active.find(o=>String(o.id)===id);
+    if(!offer)throw new Error(`[everytip_offer_card] offer ${id} is not an active offer in src/data/offers.json`);
+    return `<section class="home-ladder post-ladder" aria-label="${escape(offer.bookmaker)} offer"><div class="home-ladder-heading"><div><h2>New to ${escape(offer.bookmaker)}?</h2>`
+      +`<p>Welcome offer for new customers · 18+ · T&amp;Cs apply</p></div></div>`
+      +`<ol class="home-ladder-list"><li class="home-ladder-row" data-offer-id="${offer.id}" style="--ladder-brand:${escape(offer.brandColor)}">`
+      +`<span class="home-ladder-rank" aria-hidden="true">★</span>`
+      +`<a class="home-ladder-logo${offer.logoOnLight===true?' logo-on-light':''}" href="${escape(offer.link)}?pl=card" rel="nofollow"><img src="${escape(offer.logo)}" alt="${escape(offer.bookmaker)}" loading="lazy"></a>`
+      +`<div class="home-ladder-copy"><h3>${escape(offer.headline)}</h3><p>${escape(offer.terms)}</p></div>`
+      +`<a class="home-ladder-cta" href="${escape(offer.link)}?pl=card" rel="nofollow">${escape(offer.buttonText)}</a></li></ol>`
+      +`<p class="home-ladder-foot">Please gamble responsibly · 18+ · BeGambleAware.org</p></section>`;
+  });
+}
 export async function resolveLaunchOffers(records){
   for(const record of records){
     if(record.content?.includes('data-everytip-offer-slot'))record.content=renderOfferSlots(record.content);
     if(record.content?.includes('[everytip_top_offers'))record.content=renderTopOffers(record.content);
+    if(record.content?.includes('[everytip_offer_card'))record.content=renderOfferCards(record.content);
   }
 }
