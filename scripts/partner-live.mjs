@@ -15,10 +15,11 @@ import { partnerFile, readPartner, wordpressCredentials, cloudflareAuth } from '
 
 const root = resolve(import.meta.dirname, '..');
 const slug = (process.argv[2] ?? '').toLowerCase();
-const paid = process.argv[process.argv.indexOf('--paid') + 1];
+const unpaid = process.argv.includes('--unpaid'); // go live before payment: terms agreed, fee due later
+const paid = unpaid ? null : process.argv[process.argv.indexOf('--paid') + 1];
 const push = process.argv.includes('--push');
-if (!/^[a-z0-9-]+$/.test(slug) || !process.argv.includes('--paid') || !/^\d{4}-\d{2}-\d{2}$/.test(paid ?? '')) {
-  throw new Error('Usage: npm run partner:live <slug> -- --paid YYYY-MM-DD [--push]');
+if (!/^[a-z0-9-]+$/.test(slug) || (!unpaid && (!process.argv.includes('--paid') || !/^\d{4}-\d{2}-\d{2}$/.test(paid ?? '')))) {
+  throw new Error('Usage: npm run partner:live <slug> -- (--paid YYYY-MM-DD | --unpaid) [--push]');
 }
 const partner = readPartner(slug);
 if (partner.status !== 'preview') throw new Error(`${slug} is already ${partner.status}`);
@@ -38,7 +39,7 @@ data.offers = data.offers.map(o => {
 });
 writeFileSync(offersPath, JSON.stringify(data, null, 2) + '\n');
 git('add', 'src/data/offers.json');
-git('commit', '-m', `Partner live: ${partner.bookmaker} (paid ${paid}), held at #3 until ${week}`);
+git('commit', '-m', `Partner live: ${partner.bookmaker} (${paid ? `paid ${paid}` : 'payment due'}), held at #3 until ${week}`);
 console.log(`Committed: ${mine.map(o => o.bookmaker + ' ' + o.headline).join(', ')} switched on, held at #3 until ${week}`);
 
 if (push) {
@@ -65,12 +66,18 @@ if (push) {
   console.log('Not pushed. Run `git push` to deploy, then re-run with --push next time, or publish the drafts in WordPress by hand.');
 }
 
-partner.status = push ? 'live' : 'paid';
-partner.paidOn = paid;
+partner.status = push ? 'live' : paid ? 'paid' : 'preview';
+if (paid) partner.paidOn = paid;
 if (push) partner.liveOn = today;
-partner.history = [...(partner.history ?? []), { date: paid, event: 'Payment received' }, ...(push ? [{ date: today, event: 'Live on EveryTip' }] : [])];
+partner.history = [...(partner.history ?? []),
+  ...(paid ? [{ date: paid, event: 'Payment received' }] : []),
+  ...(push ? [{ date: today, event: paid ? 'Live on EveryTip' : 'Live on EveryTip, before payment' }] : [])];
 partner.invoiceRaised = false;
 writeFileSync(partnerFile(slug), JSON.stringify(partner, null, 2) + '\n');
+if (!paid) {
+  console.log('\nNot paid yet: raise the invoice in Fatture in Cloud once the payment arrives.\nReminder: OddsTips placement and the newsletter are still manual steps.');
+  process.exit(0);
+}
 
 const d = partner.deal ?? {};
 console.log(`\nNow raise the invoice in Fatture in Cloud:\n  ${partner.bookmaker}, ${d.feeLabel ?? 'partner package'}, ${d.currency ?? 'GBP'} ${d.fee}, paid ${paid}, reference ${partner.paymentReference}\n`
