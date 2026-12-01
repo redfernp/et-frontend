@@ -67,7 +67,7 @@ export function renderTopOffers(content){
     // the /go/ click counter whether the reader clicked in the top N or in the expanded list.
     const row=(offer,rank,placement)=>`<li class="home-ladder-row" data-offer-id="${offer.id}" style="--ladder-brand:${escape(offer.brandColor)}">`
       +`<span class="home-ladder-rank">${rank}</span>`
-      +`<span class="home-ladder-logo${offer.logoOnLight===true?' logo-on-light':''}"><img src="${escape(offer.logo)}" alt="${escape(offer.bookmaker)}" loading="lazy"></span>`
+      +`<a class="home-ladder-logo${offer.logoOnLight===true?' logo-on-light':''}" href="${escape(offer.link)}?pl=${placement}" rel="nofollow"><img src="${escape(offer.logo)}" alt="${escape(offer.bookmaker)}" loading="lazy"></a>`
       +`<div class="home-ladder-copy"><h3>${escape(offer.headline)}</h3><p>${escape(offer.terms)}</p></div>`
       +`<a class="home-ladder-cta" href="${escape(offer.link)}?pl=${placement}" rel="nofollow">${escape(offer.buttonText)}</a></li>`;
     const rows=top.map((offer,index)=>row(offer,index+1,'top')).join('');

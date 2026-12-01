@@ -24,7 +24,7 @@ const additionalOffers = expanded ? [] : displayOffers.slice(5);
   <ol class="home-ladder-list">
     {primaryOffers.map((offer, index) => <li class="home-ladder-row" data-offer-id={live ? offer.offerId : undefined} style={`--ladder-brand:${offer.brandColor}`}>
       <span class="home-ladder-rank">{index + 1}</span>
-      <span class:list={['home-ladder-logo', { 'logo-on-light': offer.logoOnLight }]}><img src={offer.logoUrl} alt={offer.bookmaker} loading={index < 2 ? 'eager' : 'lazy'} /></span>
+      {live ? <a class:list={['home-ladder-logo', { 'logo-on-light': offer.logoOnLight }]} href={offer.ctaPath} rel="nofollow"><img src={offer.logoUrl} alt={offer.bookmaker} loading={index < 2 ? 'eager' : 'lazy'} /></a> : <span class:list={['home-ladder-logo', { 'logo-on-light': offer.logoOnLight }]}><img src={offer.logoUrl} alt={offer.bookmaker} loading={index < 2 ? 'eager' : 'lazy'} /></span>}
       <div class="home-ladder-copy">
         <h3>{offer.headline}</h3>
         <p>{offer.compactTerms ?? '#Ad · 18+ · This is a visual preview. Approved short terms will be supplied by the central ACF offer record.'}</p>
@@ -37,7 +37,7 @@ const additionalOffers = expanded ? [] : displayOffers.slice(5);
     <ol class="home-ladder-list" start="6">
       {additionalOffers.map((offer, index) => <li class="home-ladder-row" data-offer-id={live ? offer.offerId : undefined} style={`--ladder-brand:${offer.brandColor}`}>
         <span class="home-ladder-rank">{index + 6}</span>
-        <span class:list={['home-ladder-logo', { 'logo-on-light': offer.logoOnLight }]}><img src={offer.logoUrl} alt={offer.bookmaker} loading="lazy" /></span>
+        {live ? <a class:list={['home-ladder-logo', { 'logo-on-light': offer.logoOnLight }]} href={offer.ctaPath} rel="nofollow"><img src={offer.logoUrl} alt={offer.bookmaker} loading="lazy" /></a> : <span class:list={['home-ladder-logo', { 'logo-on-light': offer.logoOnLight }]}><img src={offer.logoUrl} alt={offer.bookmaker} loading="lazy" /></span>}
         <div class="home-ladder-copy">
           <h3>{offer.headline}</h3>
           <p>{offer.compactTerms ?? '#Ad · 18+ · This is a visual preview. Approved short terms will be supplied by the central ACF offer record.'}</p>
