@@ -16,7 +16,7 @@ const own = reviewOwnOffer(body, bookmaker.name);
 // Former partners keep their review but get no offer, claim bar, bands or sticky bar.
 const exPartner = exPartnerFor(bookmaker.name);
 const offer = exPartner ? null : fileOffer
-  ? { headline: fileOffer.headline, terms: fileOffer.compactTerms, link: fileOffer.ctaPath, label: fileOffer.ctaLabel, logo: fileOffer.logoUrl, color: fileOffer.brandColor }
+  ? { headline: fileOffer.headline, terms: fileOffer.compactTerms, link: fileOffer.ctaPath, label: fileOffer.ctaLabel, logo: fileOffer.logoUrl, color: fileOffer.reviewColor ?? fileOffer.brandColor, logoBg: fileOffer.reviewColor ? fileOffer.brandColor : null }
   : own.link ? { headline: own.headline ? own.headline.charAt(0).toUpperCase() + own.headline.slice(1) : `Join ${bookmaker.name}`, terms: own.terms, link: own.link, label: 'Claim offer', logo: null, color: '#1d5b32' } : null;
 const brand = offer?.color ?? fileOffer?.brandColor ?? '#17476c';
 // Reviews written by JP (WordPress user "JP, Chief Editor, EveryTip") carry his byline.
@@ -58,7 +58,7 @@ const reviewSchema = overall ? JSON.stringify({ '@context': 'https://schema.org'
         {offer && <a class="bk-offer-btn" href={offer.link} rel="nofollow"><strong>{offer.headline} →</strong><span>For new UK customers at {bookmaker.name} only</span></a>}
         {offer?.terms && <p class="bk-terms">{offer.terms}</p>}
       </div>
-      {offer?.logo && <div class="bk-hero-logo"><img src={offer.logo} alt={bookmaker.name} width="220" height="60" /></div>}
+      {offer?.logo && <div class="bk-hero-logo" style={offer.logoBg ? `background:${offer.logoBg}` : undefined}><img src={offer.logo} alt={bookmaker.name} width="220" height="60" /></div>}
     </header>
 
     <div class="bk-reviewer"><img src={byline.image} alt={byline.name} width="64" height="64" /><div><strong>Reviewed by {byline.name}</strong><span>{byline.role}</span></div></div>
