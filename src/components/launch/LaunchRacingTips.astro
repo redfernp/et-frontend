@@ -1,0 +1,118 @@
+---
+// Free horse racing tips hub (/free-horse-racing-tips). Replaces the old Thrive layout: the tip
+// directory is built here from the published tip pages, the offers come from offers.json, and the
+// intro and guide copy are edited in WordPress (plain classic content on page 41881).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { launchHtml } from '../../lib/builder-cleanup.mjs';
+import { removeExPartnerPromotion } from '../../lib/ranked-cards.mjs';
+import { endpoint } from '../../lib/launch-content.mjs';
+import { renderTopOffers } from '../../lib/launch-offers.mjs';
+
+const { record, paths, offers, seo } = Astro.props;
+const available = new Set(paths);
+const live = 'https://www.everytip.co.uk';
+const allGroups = [
+  { title: 'Daily selections', kicker: 'Every day', cards: [
+    { label: 'Nap of the Day', note: 'Each tipster’s strongest bet of the day', href: '/nap-of-the-day.html' },
+    { label: 'Lucky 15 tips', note: 'Four selections for today’s Lucky 15', href: '/lucky-15-tips.html' },
+    { label: 'Daily treble', note: 'Three selections combined in a treble', href: '/horse-racing-treble-tips.html' },
+    { label: 'Dark Horses value bets', note: 'Value picks from EveryTip’s own tissue prices', href: '/value-bet-tips-dark-horses.html' },
+    { label: 'ITV Racing tips', note: 'Opening Show selections and the £20 Challenge', href: '/itv-racing-tips.html' },
+    { label: 'Extra places each way', note: 'Which bookmakers pay extra places today', href: '/which-bookies-paying-5-places-each-way.html' },
+  ]},
+  { title: 'TV and newspaper tipsters', kicker: 'The experts', cards: [
+    { label: 'Ruby Walsh', note: 'Record-breaking jump jockey turned pundit', href: '/ruby-walsh-horse-racing-tips.html' },
+    { label: 'Mick Fitzgerald', note: 'Grand National-winning jockey and TV pundit', href: '/mick-fitzgeralds-horse-racing-tips.html' },
+    { label: 'Matt Chapman', note: 'Racing broadcaster known for bold calls', href: '/matt-chapmans-horse-racing-tips.html' },
+    { label: 'Kevin Blake', note: 'Racing analyst with detailed form study', href: '/kevin-blake-horse-racing-tips-for-today.html' },
+    { label: 'Jason Weaver', note: 'Former jockey with race-day insight', href: '/jason-weaver-horse-racing-tips.html' },
+    { label: 'Fran Berry', note: 'Former jockey turned racing pundit', href: '/fran-berry-horse-racing-tips.html' },
+    { label: 'Greg Wood', note: 'The Guardian’s racing tipster', href: '/greg-woods-tips.html' },
+    { label: 'Templegate', note: 'The Sun’s long-running racing tipster', href: '/templegates-tips.html' },
+    { label: 'Channel 4 Morning Line', note: 'Selections from the racing TV pundits', href: '/channel-4-racing-tips-morning-line.html' },
+  ]},
+  { title: 'Racing around the world', kicker: 'International', cards: [
+    { label: 'Ireland', href: '/irish-horse-racing-tips.html' },
+    { label: 'France', href: '/france-horse-racing-tips.html' },
+    { label: 'South Africa', href: '/south-africa-racing-tips.html' },
+    { label: 'Hong Kong', href: '/hong-kong-horse-racing-tips.html' },
+    { label: 'Japan', href: '/japan-horse-racing-tips.html' },
+    { label: 'India', href: '/indian-horse-racing-tips.html' },
+    { label: 'Mauritius', href: '/mauritius-horse-racing-tips.html' },
+    { label: 'Singapore', href: '/singapore-horse-racing-tips.html' },
+    { label: 'Dubai (Meydan)', href: '/dubai-horse-racing-tips.html' },
+  ]},
+];
+// Only link to pages that are published on the site.
+const groups = allGroups.map((group) => ({ ...group, cards: group.cards.filter((card) => available.has(card.href)) })).filter((group) => group.cards.length);
+
+// WordPress copy: the paragraphs before the first heading are the intro, the rest is the guide.
+const content = removeExPartnerPromotion(launchHtml(record.content ?? '', endpoint));
+const firstHeading = content.search(/<h2[\s>]/i);
+const intro = firstHeading > -1 ? content.slice(0, firstHeading) : '';
+const guide = firstHeading > -1 ? content.slice(firstHeading) : content;
+const ladder = renderTopOffers('[everytip_top_offers count="3"]').replace(/<h2>Today’s Top \d+ Betting Offers<\/h2>/, '<h2>Best bookmakers for horse racing today</h2>');
+---
+<BaseLayout title={record.title} wide={true} publicPage={true} seo={seo} verifiedPublicPaths={paths} offers={offers}>
+  <div class="free-tips-hub racing-hub">
+    <nav class="racing-breadcrumb" aria-label="Breadcrumb"><a href="/">EveryTip</a><span aria-hidden="true">›</span>{available.has('/free-betting-tips') ? <a href="/free-betting-tips">Free tips</a> : <span>Free tips</span>}<span aria-hidden="true">›</span><span>Horse racing</span></nav>
+    <header class="hub-heading">
+      <p class="kicker">Free racing tips, updated daily</p>
+      <h1>Free Horse Racing Tips</h1>
+      <p>UK, Irish and worldwide racing selections from TV pundits, newspaper tipsters and the EveryTip team.</p>
+    </header>
+    {intro && <div class="racing-intro cms-content" set:html={intro} />}
+
+    {offers[0] && <section class="hub-spotlight" aria-label="Featured bookmaker offer" style={`--spotlight-brand:${offers[0].brandColor}`}>
+      <div class="hub-spotlight-logo"><img src={offers[0].logoUrl} alt={offers[0].bookmaker} width="150" height="40" /></div>
+      <div class="hub-spotlight-copy"><span>Featured bookmaker · #Ad</span><h2>{offers[0].headline}</h2><p>{offers[0].compactTerms}</p></div>
+      <a class="hub-commercial-cta" href={offers[0].ctaPath} rel="nofollow">{offers[0].ctaLabel}</a>
+    </section>}
+
+    <section class="hub-directory-section" aria-labelledby="racing-directory-title">
+      <div class="hub-section-heading"><p class="kicker">Find your tips</p><h2 id="racing-directory-title">Today’s Free Horse Racing Predictions</h2>
+        <p class="racing-directory-lede">Every page is updated on race days. Pick a bet type, a tipster or a country to see today’s selections.</p></div>
+      {groups.map((group) => <section class="racing-group" aria-label={group.title}>
+        <h3><span>{group.kicker}</span>{group.title}</h3>
+        <ul class={group.cards.some((card) => card.note) ? 'racing-cards' : 'racing-cards racing-cards-compact'}>
+          {group.cards.map((card) => <li><a href={card.href}><strong>{card.label}</strong>{card.note && <small>{card.note}</small>}<span class="racing-card-go" aria-hidden="true">→</span></a></li>)}
+        </ul>
+      </section>)}
+    </section>
+
+    {available.has('/saturday-horse-racing-tips') && <section class="hub-tipster-banners racing-columnist" aria-label="Featured columnist">
+      <a class="hub-columnist-card" href="/saturday-horse-racing-tips">
+        <img src={`${live}/wp-content/uploads/2025/06/Seymour-Biz-Horse-Racing-Feature-Writer-100x100.png`} alt="" width="100" height="100" />
+        <span><strong>Seymour Biz</strong><small>Saturday horse racing previews &amp; tips</small><em>Read Seymour’s column →</em></span>
+      </a>
+    </section>}
+
+    <section class="racing-offers template-offers" aria-label="Recommended bookmakers" set:html={ladder} />
+
+    <section class="hub-seo-copy" aria-label="About our racing tips">
+      <div class="hub-wordpress-copy cms-content" set:html={guide} />
+    </section>
+  </div>
+</BaseLayout>
+<style>
+  .racing-breadcrumb{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;font-size:13px;color:#60717e}
+  .racing-breadcrumb a{color:var(--et-blue-ink);font-weight:700}
+  .racing-intro{max-width:850px;margin:-10px 0 30px;color:#3b4c5c}
+  .racing-intro :global(p){margin:0 0 12px}
+  .racing-directory-lede{margin:4px 0 0;color:#536474}
+  .racing-group{margin:26px 0 0}
+  .racing-group h3{display:flex;flex-direction:column;gap:2px;margin:0 0 12px;color:#183f5f;font-size:20px}
+  .racing-group h3 span{color:var(--et-orange-ink);text-transform:uppercase;letter-spacing:.08em;font-size:11px;font-weight:800}
+  .racing-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
+  .racing-cards-compact{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .racing-cards a{position:relative;display:flex;flex-direction:column;gap:3px;height:100%;padding:14px 34px 14px 14px;border:1px solid var(--et-stroke);border-left:4px solid var(--et-blue);background:var(--et-soft-blue);color:#183f5f;text-decoration:none;transition:background-color .18s ease,border-color .18s ease}
+  .racing-cards a:hover{background:#e4eef6;border-left-color:var(--et-orange)}
+  .racing-cards a:focus-visible{outline:3px solid var(--et-orange);outline-offset:3px}
+  .racing-cards strong{font-size:16px;line-height:1.25}
+  .racing-cards small{color:#536474;font-size:13px;line-height:1.4}
+  .racing-card-go{position:absolute;right:12px;top:50%;transform:translateY(-50%);color:var(--et-orange);font-weight:900}
+  .racing-columnist{grid-template-columns:minmax(0,520px);margin-top:36px}
+  .racing-offers{margin:42px auto 0;max-width:960px}
+  @media(max-width:900px){.racing-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.racing-cards-compact{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  @media(max-width:560px){.racing-cards{grid-template-columns:1fr}.racing-cards-compact{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
