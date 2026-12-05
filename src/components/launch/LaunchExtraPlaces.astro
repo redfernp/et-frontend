@@ -57,7 +57,7 @@ const ladder = renderTopOffers('[everytip_top_offers count="3"]').replace(/<h2>T
           <div class="xp-course"><strong>{race.course}</strong><small>{race.offers.length} {race.offers.length === 1 ? 'bookmaker' : 'bookmakers'} paying extra</small></div>
           <ul class="xp-offers">
             {race.offers.map((o, i) => <li data-brand={o.brand.key} style={`--brand:${o.brand.color}`}>
-              <a href={`/go/${o.slug}`} rel="nofollow sponsored" target="_blank">
+              <a href={`/go/${o.slug}`} rel="nofollow" target="_blank">
                 <span class="xp-logo"><img src={o.brand.logo} alt={o.brand.name} width="80" height="22" loading="lazy" /></span>
                 <span class="xp-terms"><b>{o.places} places</b> {o.terms} odds</span>
                 {i === 0 && race.offers.length > 1 && race.offers[1].places < o.places && <span class="xp-most">Most places</span>}
