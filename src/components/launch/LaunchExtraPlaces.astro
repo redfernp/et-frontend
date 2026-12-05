@@ -1,0 +1,280 @@
+---
+// Extra places today. The race board is parsed from the block the daily extra-places automation
+// writes into the WordPress post; the guide below it is the post's own copy after that block.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { launchHtml } from '../../lib/builder-cleanup.mjs';
+import { removeExPartnerPromotion } from '../../lib/ranked-cards.mjs';
+import { endpoint } from '../../lib/launch-content.mjs';
+import { withHeadingIds } from '../../lib/launch-templates.mjs';
+import { renderTopOffers } from '../../lib/launch-offers.mjs';
+import { parseExtraPlaces } from '../../lib/offer-hub.mjs';
+
+const { record, paths, offers, seo, raceHtml = record.content, guideHtml = null } = Astro.props;
+const available = new Set(paths);
+const races = parseExtraPlaces(raceHtml ?? '');
+const guide = withHeadingIds(removeExPartnerPromotion(launchHtml(guideHtml ?? '', endpoint)), 9);
+
+const london = (d, opts) => new Date(d).toLocaleString('en-GB', { timeZone: 'Europe/London', ...opts });
+const updatedAt = `${record.modified}Z`;
+const meetings = [...new Set(races.map((r) => r.course))];
+const brands = [...races.flatMap((r) => r.offers.map((o) => o.brand)).reduce((m, b) => m.set(b.key, b), new Map()).values()];
+const best = races.flatMap((r) => r.offers.map((o) => ({ ...o, race: r }))).sort((a, b) => b.places - a.places || a.race.time.localeCompare(b.race.time))[0];
+const ladder = renderTopOffers('[everytip_top_offers count="3"]').replace(/<h2>Today’s Top \d+ Betting Offers<\/h2>/, '<h2>Best bookmakers for each-way betting</h2>');
+---
+<BaseLayout title={record.title} wide={true} publicPage={true} seo={seo} verifiedPublicPaths={paths} offers={offers}>
+  <div class="xp">
+    <nav class="xp-crumbs" aria-label="Breadcrumb"><a href="/">EveryTip</a><span aria-hidden="true">›</span>{available.has('/free-horse-racing-tips') ? <a href="/free-horse-racing-tips">Horse racing tips</a> : <span>Horse racing tips</span>}<span aria-hidden="true">›</span><span>Extra places</span></nav>
+
+    <header class="xp-hero">
+      <div>
+        <p class="kicker">Checked {london(updatedAt, { weekday: 'long', day: 'numeric', month: 'long' })} at {london(updatedAt, { hour: '2-digit', minute: '2-digit' })}</p>
+        <h1>Extra Place Races Today</h1>
+        <p class="xp-lede">Which bookies are paying extra places each way on today’s UK and Irish racing, race by race. We check every race each morning, so you can see who pays 5 places or more before you place your each-way bet.</p>
+      </div>
+      <dl class="xp-stats">
+        <div><dt>Races with extra places</dt><dd>{races.length}</dd></div>
+        <div><dt>Meetings</dt><dd>{meetings.length}</dd></div>
+        {best && <div class="xp-stat-best"><dt>Most places today</dt><dd>{best.places} places</dd><span>{best.race.time} {best.race.course} · {best.brand.name}</span></div>}
+      </dl>
+    </header>
+
+    <section class="xp-board-wrap" aria-labelledby="xp-board-title">
+      <div class="xp-board-head">
+        <h2 id="xp-board-title">Today’s extra place races</h2>
+        <div class="xp-filter" role="group" aria-label="Show races for one bookmaker" data-xp-filter>
+          <button type="button" aria-pressed="true" data-brand="all">All bookies</button>
+          {brands.map((b) => <button type="button" aria-pressed="false" data-brand={b.key} style={`--brand:${b.color}`}><img src={b.logo} alt="" width="64" height="18" />{b.name}</button>)}
+        </div>
+      </div>
+      {meetings.length > 1 && <div class="xp-meetings" role="group" aria-label="Meetings" data-xp-meetings>
+        <button type="button" aria-pressed="true" data-course="all">All meetings</button>
+        {meetings.map((m) => <button type="button" aria-pressed="false" data-course={m}>{m} <span>{races.filter((r) => r.course === m).length}</span></button>)}
+      </div>}
+
+      {races.length ? <ol class="xp-board" data-xp-board>
+        {races.map((race) => <li class="xp-race" data-time={race.time} data-course={race.course} data-brands={race.offers.map((o) => o.brand.key).join(' ')}>
+          <div class="xp-time"><time>{race.time}</time><span class="xp-status" data-xp-status></span></div>
+          <div class="xp-course"><strong>{race.course}</strong><small>{race.offers.length} {race.offers.length === 1 ? 'bookmaker' : 'bookmakers'} paying extra</small></div>
+          <ul class="xp-offers">
+            {race.offers.map((o, i) => <li data-brand={o.brand.key} style={`--brand:${o.brand.color}`}>
+              <a href={`/go/${o.slug}`} rel="nofollow sponsored" target="_blank">
+                <span class="xp-logo"><img src={o.brand.logo} alt={o.brand.name} width="80" height="22" loading="lazy" /></span>
+                <span class="xp-terms"><b>{o.places} places</b> {o.terms} odds</span>
+                {i === 0 && race.offers.length > 1 && race.offers[1].places < o.places && <span class="xp-most">Most places</span>}
+              </a>
+            </li>)}
+          </ul>
+        </li>)}
+      </ol> : <p class="xp-none">Today’s extra place races go up at about 8:30am. Check back then.</p>}
+      <p class="xp-none" hidden data-xp-empty>No races match that filter.</p>
+
+      <div class="xp-small-print">
+        <strong>Extra place terms</strong>
+        <p>18+. Each-way bets only, placed online or in the app before the off. Extra places are paid at the place odds shown. If non-runners cut the field, a bookmaker can reduce or remove the extra place, and Rule 4 deductions apply. Dead heat rules apply. Tote, ante-post and place-only bets do not qualify. Check the bookmaker’s full terms before you bet. BeGambleAware.org</p>
+      </div>
+    </section>
+
+    <section class="xp-calc" aria-labelledby="xp-calc-title" data-xp-calc>
+      <div class="xp-calc-intro">
+        <p class="kicker">Each-way calculator</p>
+        <h2 id="xp-calc-title">What is an extra place worth?</h2>
+        <p>Enter your bet and where your horse finished. The calculator shows your return with standard place terms and with the extra place.</p>
+      </div>
+      <form class="xp-calc-form" onsubmit="return false">
+        <label>Stake each way<span class="xp-input-money"><input name="stake" type="number" min="0.1" step="0.5" value="5" inputmode="decimal" /></span><small>Total bet is twice this</small></label>
+        <label>Odds<input name="odds" type="text" value="12/1" inputmode="text" /><small>Fraction, e.g. 12/1, or decimal, e.g. 13.0</small></label>
+        <label>Place terms<select name="terms"><option value="5">1/5 odds</option><option value="4">1/4 odds</option></select></label>
+        <label>Standard places<select name="standard"><option>2</option><option selected>3</option><option>4</option></select></label>
+        <label>Extra place offer<select name="extra"><option>3</option><option selected>4</option><option>5</option><option>6</option><option>7</option></select></label>
+        <label>Finishing position<select name="pos"><option value="1">Won</option><option value="2">2nd</option><option value="3">3rd</option><option value="4" selected>4th</option><option value="5">5th</option><option value="6">6th</option><option value="7">7th</option><option value="0">Unplaced</option></select></label>
+      </form>
+      <div class="xp-calc-out" aria-live="polite">
+        <div><span>Standard terms</span><strong data-out="standard">£0.00</strong><small data-out="standard-note"></small></div>
+        <div class="xp-calc-extra"><span>With the extra place</span><strong data-out="extra">£0.00</strong><small data-out="extra-note"></small></div>
+      </div>
+    </section>
+
+    <section class="xp-offers-ladder template-offers" aria-label="Recommended bookmakers" set:html={ladder} />
+
+    {guide.html && <section class="xp-guide" aria-label="Extra places guide">
+      {guide.toc.length > 2 && <nav class="xp-toc" aria-label="In this guide"><strong>In this guide</strong>{guide.toc.map((t) => <a href={t.href}>{t.label}</a>)}</nav>}
+      <div class="cms-content" set:html={guide.html} />
+    </section>}
+
+    <footer class="xp-foot">
+      <p><strong>#Ad · How this page earns money.</strong> EveryTip may earn a commission when you join a bookmaker through our links. It never changes the terms you get.</p>
+      <p>18+ · Please gamble responsibly · <a href="https://www.begambleaware.org/" rel="noopener">BeGambleAware.org</a></p>
+    </footer>
+  </div>
+</BaseLayout>
+
+<script>
+  // Board: bookmaker and meeting filters, and "next off" / "off" labels from the UK clock.
+  const board = document.querySelector('[data-xp-board]');
+  if (board) {
+    const state = { brand: 'all', course: 'all' };
+    const races = [...board.querySelectorAll<HTMLElement>('.xp-race')];
+    const apply = () => {
+      let shown = 0;
+      races.forEach((race) => {
+        const ok = (state.brand === 'all' || race.dataset.brands?.split(' ').includes(state.brand)) && (state.course === 'all' || race.dataset.course === state.course);
+        race.hidden = !ok; if (ok) shown++;
+        race.querySelectorAll<HTMLElement>('.xp-offers > li').forEach((li) => li.classList.toggle('xp-dim', state.brand !== 'all' && li.dataset.brand !== state.brand));
+      });
+      const empty = document.querySelector<HTMLElement>('[data-xp-empty]'); if (empty) empty.hidden = shown > 0;
+    };
+    const wire = (selector: string, key: 'brand' | 'course') => document.querySelector(selector)?.addEventListener('click', (event) => {
+      const button = (event.target as HTMLElement).closest('button'); if (!button) return;
+      state[key] = button.dataset[key] ?? 'all';
+      button.parentElement?.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b === button)));
+      apply();
+    });
+    wire('[data-xp-filter]', 'brand'); wire('[data-xp-meetings]', 'course');
+    const clock = () => {
+      const now = new Date().toLocaleTimeString('en-GB', { timeZone: 'Europe/London', hour: '2-digit', minute: '2-digit' });
+      let next = false;
+      races.forEach((race) => {
+        const status = race.querySelector<HTMLElement>('[data-xp-status]'); if (!status) return;
+        const off = (race.dataset.time ?? '') <= now;
+        race.classList.toggle('xp-off', off);
+        status.textContent = off ? 'Off' : !next ? 'Next' : '';
+        race.classList.toggle('xp-next', !off && !next);
+        if (!off && !next) next = true;
+      });
+    };
+    clock(); setInterval(clock, 60000);
+  }
+
+  // Each-way calculator.
+  const calc = document.querySelector('[data-xp-calc]');
+  if (calc) {
+    const form = calc.querySelector('form') as HTMLFormElement;
+    const money = (n: number) => `£${n.toFixed(2)}`;
+    const parseOdds = (raw: string) => {
+      const v = raw.trim().replace(/\s/g, '');
+      if (/^evens?$/i.test(v)) return 1;
+      const f = v.match(/^(\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/);
+      if (f) return Number(f[1]) / Number(f[2]);
+      const d = Number(v); return d > 1 ? d - 1 : NaN;
+    };
+    const ret = (stake: number, odds: number, div: number, places: number, pos: number) => {
+      const win = pos === 1 ? stake * (odds + 1) : 0;
+      const place = pos >= 1 && pos <= places ? stake * (odds / div + 1) : 0;
+      return { total: win + place, win, place };
+    };
+    const run = () => {
+      const data = new FormData(form);
+      const stake = Number(data.get('stake')); const odds = parseOdds(String(data.get('odds')));
+      const div = Number(data.get('terms')); const std = Number(data.get('standard')); const extra = Math.max(Number(data.get('extra')), std);
+      const pos = Number(data.get('pos'));
+      const set = (key: string, text: string) => { const el = calc.querySelector(`[data-out="${key}"]`); if (el) el.textContent = text; };
+      if (!(stake > 0) || !(odds > 0)) { set('standard', '–'); set('extra', '–'); set('standard-note', 'Check the stake and odds'); set('extra-note', ''); return; }
+      const a = ret(stake, odds, div, std, pos); const b = ret(stake, odds, div, extra, pos);
+      const note = (r: { total: number }) => r.total ? `Profit ${money(r.total - stake * 2)} on a ${money(stake * 2)} bet` : `You lose your ${money(stake * 2)} bet`;
+      set('standard', money(a.total)); set('standard-note', note(a));
+      set('extra', money(b.total)); set('extra-note', b.total > a.total ? `${money(b.total - a.total)} more than standard terms. ${note(b)}` : note(b));
+    };
+    form.addEventListener('input', run); run();
+  }
+</script>
+
+<style>
+  .xp{padding:4px 12px 36px;color:#263748}
+  .xp-crumbs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;font-size:13px;color:#60717e}
+  .xp-crumbs a{color:var(--et-blue-ink);font-weight:700}
+  .xp-hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px;align-items:end;padding-bottom:22px}
+  .xp-hero .kicker{margin:0 0 6px}
+  .xp-hero h1{margin:0 0 10px;font-size:clamp(28px,3.4vw,40px)}
+  .xp-lede{margin:0;max-width:700px;font-size:17px;color:#45576a}
+  .xp-stats{display:grid;grid-template-columns:repeat(3,auto);gap:0;margin:0;background:#fff;border:1px solid var(--et-stroke)}
+  .xp-stats div{padding:12px 18px;border-left:1px solid var(--et-stroke)}
+  .xp-stats div:first-child{border-left:0}
+  .xp-stats dt{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#60717e}
+  .xp-stats dd{margin:2px 0 0;font-size:28px;font-weight:800;color:var(--et-navy);font-variant-numeric:tabular-nums;line-height:1.1}
+  .xp-stat-best{background:#fff6ec}
+  .xp-stat-best dd{color:var(--et-orange-ink)}
+  .xp-stat-best span{display:block;font-size:12px;color:#6b5a48;font-weight:700}
+
+  .xp-board-wrap{background:#fff;border:1px solid var(--et-stroke);border-top:4px solid var(--et-orange);box-shadow:0 1px 3px #152c3e10}
+  .xp-board-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px 10px}
+  .xp-board-head h2{margin:0;font-size:22px;color:var(--et-navy)}
+  .xp-filter{display:flex;flex-wrap:wrap;gap:6px}
+  .xp-filter button,.xp-meetings button{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border:1px solid #d4dee6;border-radius:999px;background:#fff;color:#36495a;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+  .xp-filter img{height:14px;width:auto;max-width:52px;padding:2px 4px;background:var(--brand);border-radius:2px;box-sizing:content-box}
+  .xp-filter button[aria-pressed="true"],.xp-meetings button[aria-pressed="true"]{border-color:var(--et-navy);background:var(--et-navy);color:#fff}
+  .xp-meetings{display:flex;flex-wrap:wrap;gap:6px;padding:0 18px 14px;border-bottom:1px solid var(--et-stroke)}
+  .xp-meetings button span{color:#8696a3;font-variant-numeric:tabular-nums}
+  .xp-meetings button[aria-pressed="true"] span{color:#b9cde0}
+  .xp-filter button:focus-visible,.xp-meetings button:focus-visible{outline:3px solid var(--et-orange);outline-offset:2px}
+
+  .xp-board{margin:0;padding:0;list-style:none}
+  .xp-race{display:grid;grid-template-columns:84px 190px minmax(0,1fr);align-items:center;gap:16px;padding:12px 18px;border-top:1px solid #eef1f4}
+  .xp-race:first-child{border-top:0}
+  .xp-race[hidden]{display:none}
+  .xp-time{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+  .xp-time time{padding:5px 9px;background:var(--et-navy);color:#fff;font-weight:800;font-size:17px;font-variant-numeric:tabular-nums;letter-spacing:.02em}
+  .xp-status{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#7b8b98}
+  .xp-next .xp-time time{background:var(--et-orange)}
+  .xp-next .xp-status{color:var(--et-orange-ink)}
+  .xp-off{opacity:.55}
+  .xp-off .xp-time time{background:#8496a6}
+  .xp-course strong{display:block;font-size:17px;color:var(--et-navy)}
+  .xp-course small{font-size:12px;color:#7b8b98}
+  .xp-offers{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+  .xp-offers li{--brand:#256dae;transition:opacity .15s}
+  .xp-offers li.xp-dim{opacity:.3}
+  .xp-offers a{position:relative;display:inline-flex;align-items:stretch;border:1px solid #d4dee6;border-radius:4px;overflow:hidden;color:#263748;text-decoration:none;background:#fff}
+  .xp-offers a:hover{border-color:var(--brand);box-shadow:0 1px 4px #152c3e22}
+  .xp-logo{display:flex;align-items:center;padding:5px 8px;background:var(--brand)}
+  .xp-logo img{height:20px;width:auto;max-width:76px;object-fit:contain}
+  .xp-terms{display:flex;align-items:center;gap:5px;padding:5px 10px;font-size:14px;white-space:nowrap}
+  .xp-terms b{color:var(--et-navy);font-size:15px}
+  .xp-most{position:absolute;top:-1px;right:-1px;padding:1px 6px;background:var(--et-orange);color:#fff;font-size:9.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;border-bottom-left-radius:4px}
+  .xp-offers a:has(.xp-most) .xp-terms{padding-right:10px;padding-top:12px}
+  .xp-none{margin:0;padding:18px;color:#45576a}
+  .xp-small-print{padding:12px 18px;background:#f6f8fa;border-top:1px solid var(--et-stroke);font-size:12.5px;color:#4a5a68}
+  .xp-small-print strong{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#2f4558}
+  .xp-small-print p{margin:3px 0 0}
+
+  .xp-calc{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:10px 28px;margin-top:36px;padding:24px;background:var(--et-navy);color:#dce7f0}
+  .xp-calc .kicker{color:#ffb469;margin:0 0 4px}
+  .xp-calc h2{margin:0 0 8px;color:#fff;font-size:24px}
+  .xp-calc-intro p:last-child{margin:0;font-size:14px;line-height:1.55}
+  .xp-calc-form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;grid-row:span 2}
+  .xp-calc-form label{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#b9cde0}
+  .xp-calc-form input,.xp-calc-form select{width:100%;padding:9px 10px;border:1px solid #47698a;border-radius:3px;background:#0f2e48;color:#fff;font:inherit;font-size:16px;font-weight:700;text-transform:none;letter-spacing:0}
+  .xp-calc-form input:focus,.xp-calc-form select:focus{outline:2px solid var(--et-orange);outline-offset:1px}
+  .xp-calc-form small{font-size:11px;font-weight:600;text-transform:none;letter-spacing:0;color:#8fb0cb}
+  .xp-input-money{position:relative}
+  .xp-input-money::before{content:'£';position:absolute;left:10px;top:50%;transform:translateY(-50%);color:#8fb0cb;font-weight:700}
+  .xp-input-money input{padding-left:22px}
+  .xp-calc-out{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-self:end}
+  .xp-calc-out div{padding:12px 14px;background:#0f2e48;border-left:4px solid #47698a}
+  .xp-calc-out .xp-calc-extra{border-left-color:var(--et-orange);background:#16395a}
+  .xp-calc-out span{display:block;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#8fb0cb}
+  .xp-calc-out strong{display:block;font-size:28px;color:#fff;font-variant-numeric:tabular-nums}
+  .xp-calc-out small{display:block;font-size:12px;color:#b9cde0;min-height:2.6em}
+
+  .xp-offers-ladder{margin:40px auto 0;max-width:960px}
+  .xp-guide{max-width:880px;margin-top:44px;line-height:1.7}
+  .xp-toc{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 8px;padding:16px 18px;background:var(--et-soft-blue);border-left:4px solid var(--et-orange);font-size:14px}
+  .xp-toc strong{width:100%;color:var(--et-navy)}
+  .xp-toc a{font-weight:700}
+  .xp-guide :global(h2){margin-top:36px;scroll-margin-top:20px}
+  .xp-guide :global(h3){margin:22px 0 6px;color:var(--et-navy)}
+  .xp-guide :global(table){min-width:0;max-width:560px}
+  .xp-guide :global(.xp-example){padding:14px 18px;background:#fff8ee;border-left:4px solid var(--et-orange)}
+  .xp-foot{margin-top:40px;padding-top:14px;border-top:1px solid var(--et-stroke);font-size:12.5px;color:#5b6b79}
+  .xp-foot p{margin:4px 0}
+
+  @media(max-width:980px){.xp-hero{grid-template-columns:1fr;align-items:start}.xp-calc{grid-template-columns:1fr}.xp-calc-form{grid-row:auto}}
+  @media(max-width:760px){
+    .xp{padding:0 0 26px}.xp-lede{font-size:15px}
+    .xp-stats{grid-template-columns:1fr 1fr}.xp-stat-best{grid-column:1 / -1;border-left:0!important;border-top:1px solid var(--et-stroke)}
+    .xp-race{grid-template-columns:64px minmax(0,1fr);gap:8px 12px}
+    .xp-offers{grid-column:1 / -1}
+    .xp-filter{flex-wrap:nowrap;overflow-x:auto;width:100%}.xp-filter button{flex:none}
+    .xp-meetings{flex-wrap:nowrap;overflow-x:auto}.xp-meetings button{flex:none}
+    .xp-calc{padding:18px}.xp-calc-form{grid-template-columns:1fr 1fr}
+  }
+</style>
