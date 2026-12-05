@@ -538,6 +538,10 @@
       "status": 302,
       "location": "https://media.paddypower.com/redirect.aspx?pid=11402305&bid=7035"
     },
+    "/go/paid-horse-racing-tips-tipstrr": {
+      "status": 302,
+      "location": "https://tipstrr.com/horse-racing?ref-a=everytip"
+    },
     "/go/premier-greyhound-tips": {
       "status": 302,
       "location": "https://hop.clickbank.net/?affiliate=predfern&vendor=betgods&cbpage=PGT"

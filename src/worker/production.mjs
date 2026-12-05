@@ -1,6 +1,7 @@
 import astroWorker from './index.mjs';
 import { isWordPressRequest, proxyWordPress } from './wordpress-origin.mjs';
 import { verifiedLegacyRedirects } from '../lib/legacy-redirects.mjs';
+import { hideOffersFor, withoutOffers } from './geo-offers.mjs';
 
 // Both configs run this before ALL assets, so WordPress never hits Astro's 404.
 export async function serve(request, env, fetchOrigin = fetch) {
@@ -43,6 +44,8 @@ export default {
     let response;
     try { response = await serve(request, env); }
     catch { response = new Response('WordPress origin unavailable', { status: 502, headers: { 'cache-control': 'no-store' } }); }
+    // UK-licensed bookmaker offers are hidden from visitors abroad on the pages listed in geo-offers.mjs.
+    if (response.status === 200 && hideOffersFor(new URL(request.url).pathname, request.cf?.country)) response = withoutOffers(response);
     if (env.PREVIEW_NOINDEX === 'true') {
       response = new Response(response.body, response);
       response.headers.set('x-robots-tag', 'noindex, nofollow');
