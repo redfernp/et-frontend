@@ -179,5 +179,7 @@ export async function readContent({ query = requestGraphql } = {}) {
 }
 
 export function robotsFor(record) {
+  // JP's author page is a real profile now; WordPress still marks author archives noindex. Later pages stay out.
+  if (record.kind === 'archive' && record.archiveBase === '/author/everyt') return record.page === 1 ? 'index, follow' : 'noindex, follow';
   return [record.seo?.metaRobotsNoindex || 'index', record.seo?.metaRobotsNofollow || 'follow'].join(', ');
 }

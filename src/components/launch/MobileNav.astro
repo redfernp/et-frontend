@@ -23,22 +23,22 @@ const id = `mnav-${variant}`;
     </div>
     <div class="mnav-scroll">
       {tiles.length > 0 && <div class="mnav-tiles">
-        {tiles.map((item, index) => <a class="mnav-tile" href={item.href} style={`--i:${index}`}><SportIcon name={iconFor(item.label)} size="sm" />{item.label}</a>)}
+        {tiles.map((item, index) => <a class="mnav-tile" href={item.href}><SportIcon name={iconFor(item.label)} size="sm" />{item.label}</a>)}
       </div>}
       <ul class="mnav-sections">
-        {sections.map((item, index) => <li class="mnav-section" style={`--i:${index + tiles.length}`}>
+        {sections.map((item, index) => <li class="mnav-section">
           <button type="button" class="mnav-row" aria-expanded="false">
             <SportIcon name={iconFor(item.label)} size="sm" />
             <span class="mnav-label">{item.label}</span>
             <span class="mnav-chevron" aria-hidden="true"></span>
           </button>
           <div class="mnav-drawer"><div class="mnav-drawer-inner">
-            {item.href && <a class="mnav-all" href={item.href}>All {item.label} →</a>}
+            {item.href && <a class="mnav-all" href={item.href}>All {item.label}</a>}
             {item.children.some((child) => !child.children.length) && <div class="mnav-chips">
               {item.children.filter((child) => !child.children.length).map((child, j) => child.href && <a href={child.href} style={`--j:${j}`}>{child.label}</a>)}
             </div>}
             {item.children.filter((child) => child.children.length).map((group) => <div class="mnav-group">
-              {group.href ? <a class="mnav-group-title" href={group.href}><SportIcon name={iconFor(group.label)} size="sm" />{group.label} →</a> : <p class="mnav-group-title"><SportIcon name={iconFor(group.label)} size="sm" />{group.label}</p>}
+              {group.href ? <a class="mnav-group-title" href={group.href}><SportIcon name={iconFor(group.label)} size="sm" />{group.label}</a> : <p class="mnav-group-title"><SportIcon name={iconFor(group.label)} size="sm" />{group.label}</p>}
               <div class="mnav-chips">{group.children.map((child, j) => child.href && <a href={child.href} style={`--j:${j}`}>{child.label}</a>)}</div>
             </div>)}
           </div></div>
@@ -124,11 +124,11 @@ const id = `mnav-${variant}`;
     .mnav-scroll { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 18px 16px 28px; }
 
     .mnav-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 16px; }
-    .mnav.mnav .mnav-tile { display: grid; justify-items: center; gap: 6px; padding: 14px 6px 12px; border-radius: 14px; background: #fff; box-shadow: 0 2px 10px #102a4014; color: #183f60; font-size: 13px; font-weight: 800; line-height: 1.2; text-align: center; text-decoration: none; animation: mnav-rise .45s cubic-bezier(.2, .85, .25, 1) both; animation-delay: calc(var(--i) * 45ms + 120ms); transition: transform .15s, box-shadow .2s; }
+    .mnav.mnav .mnav-tile { display: grid; justify-items: center; gap: 6px; padding: 14px 6px 12px; border-radius: 14px; background: #fff; box-shadow: 0 2px 10px #102a4014; color: #183f60; font-size: 13px; font-weight: 800; line-height: 1.2; text-align: center; text-decoration: none; transition: transform .15s, box-shadow .2s; }
     .mnav-tile:active { transform: scale(.96); }
 
     .mnav-sections { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
-    .mnav-section { border-radius: 14px; background: #fff; box-shadow: 0 2px 10px #102a4014; overflow: hidden; animation: mnav-rise .45s cubic-bezier(.2, .85, .25, 1) both; animation-delay: calc(var(--i) * 45ms + 120ms); }
+    .mnav-section { border-radius: 14px; background: #fff; box-shadow: 0 2px 10px #102a4014; overflow: hidden; }
     .mnav-row { display: flex; align-items: center; gap: 12px; width: 100%; padding: 12px 14px; border: 0; background: none; color: #183f60; font: inherit; font-size: 16px; font-weight: 800; text-align: left; cursor: pointer; }
     .mnav-label { flex: 1; }
     .mnav-chevron { width: 28px; height: 28px; border-radius: 50%; background: #f1f5f9; position: relative; transition: transform .35s cubic-bezier(.2, .85, .25, 1), background .2s; }
@@ -151,7 +151,7 @@ const id = `mnav-${variant}`;
     .mnav-group { margin-top: 12px; }
     .mnav-group:first-child { margin-top: 2px; }
     .mnav.mnav .mnav-group-title { display: flex; align-items: center; gap: 7px; margin: 0 0 8px; color: var(--et-blue-ink); font-size: 14px; font-weight: 800; text-decoration: none; }
-    .mnav-foot { margin: 22px 4px 0; color: #5d6b78; font-size: 12px; text-align: center; animation: mnav-fade .5s .4s both; }
+    .mnav-foot { margin: 22px 4px 0; color: var(--et-muted); font-size: 12px; text-align: center; animation: mnav-fade .5s .4s both; }
     .mnav.mnav .mnav-foot a { color: inherit; font-weight: 700; }
 
     @keyframes mnav-in { from { transform: translateX(100%); } to { transform: none; } }

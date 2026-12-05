@@ -1,0 +1,73 @@
+---
+// JP's author page: who writes EveryTip, what he covers and his latest articles.
+// The monogram stands in for a photo (JP's choice), drawn in the header's navy and orange.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { organization, organizationId } from '../../lib/site-identity.mjs';
+
+const { record, paths, offers, seo, person } = Astro.props;
+const origin = new URL(organization.url).origin;
+const pageUrl = `${origin}${record.uri}`;
+const policyLive = paths.includes(organization.publishingPrinciples);
+const formatDate = (value) => new Date(`${value.slice(0, 10)}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+const latest = record.posts ?? [];
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'ProfilePage', '@id': `${pageUrl}#profile`, url: pageUrl, name: seo.title, inLanguage: 'en-GB',
+      isPartOf: { '@id': `${origin}/#website` }, mainEntity: { '@id': person.id },
+      dateModified: latest[0]?.date?.slice(0, 10) },
+    { '@type': 'Person', '@id': person.id, name: person.name, jobTitle: person.jobTitle, description: person.bio, url: pageUrl,
+      image: { '@type': 'ImageObject', url: person.image, contentUrl: person.image, width: 400, height: 400, caption: `${person.name}, ${person.jobTitle}` },
+      worksFor: { '@id': organizationId }, knowsAbout: person.knowsAbout, ...(person.sameAs.length ? { sameAs: person.sameAs } : {}) },
+    { '@type': 'Organization', '@id': organizationId, name: organization.name, url: organization.url,
+      ...(policyLive ? { publishingPrinciples: `${origin}${organization.publishingPrinciples}` } : {}) },
+  ],
+}).replace(/</g, '\\u003c');
+---
+<BaseLayout title={seo.title} publicPage={true} seo={{ ...seo, schema }} verifiedPublicPaths={paths} sidebar={true} offers={offers}>
+  <article class="author-page">
+    {record.page === 1 ? <>
+      <header class="author-head">
+        <img class="author-mark" src={person.avatar} alt="" width="120" height="120" />
+        <div>
+          <h1>{person.name}</h1>
+          <p class="author-role">{person.jobTitle}, EveryTip</p>
+          <p class="author-contact">Email <a href={`mailto:${organization.email}`}>{organization.email}</a></p>
+        </div>
+      </header>
+      <p class="author-bio">{person.bio}</p>
+      <h2>What I write about</h2>
+      <ul class="author-topics">{person.knowsAbout.map((topic) => <li>{topic}</li>)}</ul>
+      <h2>How we work</h2>
+      <p>Tips on EveryTip are free. We earn commission when readers join a bookmaker through our links, and that never decides which horse or team we tip. Offers are checked against the bookmaker's own terms before we publish them, and the full terms sit next to every offer.{policyLive && <> Read our <a href={organization.publishingPrinciples}>editorial policy</a> for how tips and reviews are put together.</>}</p>
+      <h2 id="latest">Latest articles</h2>
+    </> : <h1>Articles by {person.name}, page {record.page}</h1>}
+    <ol class="author-posts">
+      {latest.map((post) => <li><a href={post.uri} set:html={post.title} /><time datetime={post.date.slice(0, 10)}>{formatDate(post.date)}</time></li>)}
+    </ol>
+    {record.pageCount > 1 && <nav class="archive-pager" aria-label="Older articles">
+      {record.page > 1 && <a rel="prev" href={record.page === 2 ? record.archiveBase : `${record.archiveBase}/page/${record.page - 1}`}>Newer articles</a>}
+      <span>Page {record.page} of {record.pageCount}</span>
+      {record.page < record.pageCount && <a rel="next" href={`${record.archiveBase}/page/${record.page + 1}`}>Older articles</a>}
+    </nav>}
+    <p class="exact-preview-source">18+ · Please gamble responsibly · <a href="https://www.begambleaware.org/" rel="noopener">BeGambleAware.org</a></p>
+  </article>
+</BaseLayout>
+<style>
+  .author-head{display:flex;gap:22px;align-items:center;margin-bottom:20px}
+  .author-mark{flex:none;width:120px;height:120px}
+  .author-head h1{margin:0 0 4px}
+  .author-role{margin:0;font-weight:700;color:#3b4a57}
+  .author-contact{margin:6px 0 0;font-size:14px;color:#3b4a57}
+  .author-bio{font-size:18px;line-height:1.6;max-width:68ch}
+  .author-topics{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+  .author-topics li{border:1px solid #c9d6df;padding:5px 10px;font-size:14px}
+  .author-posts{list-style:none;padding:0;margin:16px 0}
+  .author-posts li{padding:12px 0;border-top:1px solid #dce7ed}
+  .author-posts a{font-weight:700;font-size:17px;text-decoration:none}
+  .author-posts a:hover{text-decoration:underline}
+  .author-posts time{display:block;font-size:13px;color:#4f5f6c;margin-top:2px}
+  .archive-pager{display:flex;gap:1rem;flex-wrap:wrap;align-items:center;margin:2rem 0;font-weight:700}
+  @media(max-width:600px){.author-head{gap:14px}.author-mark{width:80px;height:80px}}
+</style>

@@ -1,4 +1,5 @@
 ---
+import { ctaHtml } from '../../lib/launch-offers.mjs';
 // Live free tips hub: the approved directory design over the staging page content.
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import FreeTipsDirectory from '../FreeTipsDirectory.astro';
@@ -91,23 +92,23 @@ const formatDate = (value) => new Date(`${value}T12:00:00Z`).toLocaleDateString(
     <section class="hub-tipster-banners" aria-label="Featured tipsters">
       <a class="hub-columnist-card" href="/saturday-horse-racing-tips">
         <img src={`${live}/wp-content/uploads/2025/06/Seymour-Biz-Horse-Racing-Feature-Writer-100x100.png`} alt="" width="100" height="100" />
-        <span><strong>Seymour Biz</strong><small>Saturday horse racing previews &amp; tips</small><em>Read Seymour’s column →</em></span>
+        <span><strong>Seymour Biz</strong><small>Saturday horse racing previews &amp; tips</small><em>Read Seymour’s column</em></span>
       </a>
       <a class="hub-columnist-card" href="/english-premier-league-predictions-for-saturday">
         <img src={`${live}/wp-content/uploads/2025/06/John-Newsome-Everytip-Football-Feature-Writer-100x100.png`} alt="" width="100" height="100" />
-        <span><strong>John Newsome</strong><small>Premier League predictions &amp; analysis</small><em>Read John’s column →</em></span>
+        <span><strong>John Newsome</strong><small>Premier League predictions &amp; analysis</small><em>Read John’s column</em></span>
       </a>
     </section>
 
     <nav class="hub-editorial-links" aria-label="Featured betting guides">
-      {available.has('/extra-places-today.html') && <a href="/extra-places-today.html">Who’s paying five places or more today? <span aria-hidden="true">→</span></a>}
-      {available.has('/best-odds-guaranteed-bookies.html') && <a href="/best-odds-guaranteed-bookies.html">Best odds guaranteed bookmakers <span aria-hidden="true">→</span></a>}
+      {available.has('/extra-places-today.html') && <a href="/extra-places-today.html">Who’s paying five places or more today?</a>}
+      {available.has('/best-odds-guaranteed-bookies.html') && <a href="/best-odds-guaranteed-bookies.html">Best odds guaranteed bookmakers</a>}
     </nav>
 
     {offers[0] && <section class="hub-spotlight" aria-label="Featured bookmaker offer" style={`--spotlight-brand:${offers[0].brandColor}`}>
       <div class="hub-spotlight-logo"><img src={offers[0].logoUrl} alt={offers[0].bookmaker} width="150" height="40" /></div>
       <div class="hub-spotlight-copy"><span>Featured bookmaker · #Ad</span><h2>{offers[0].headline}</h2><p>{offers[0].compactTerms}</p></div>
-      <a class="hub-commercial-cta" href={offers[0].ctaPath} rel="nofollow">{offers[0].ctaLabel}</a>
+      <a class="hub-commercial-cta" href={offers[0].ctaPath} rel="nofollow" set:html={ctaHtml(offers[0].ctaLabel, offers[0].bookmaker)} />
     </section>}
 
     <OfferNews items={news} />
@@ -146,7 +147,7 @@ const formatDate = (value) => new Date(`${value}T12:00:00Z`).toLocaleDateString(
   .hub-subscribed { margin: 14px 0 0; padding: 12px 16px; border-radius: 10px; background: #e8f6ee; color: #14532d; font-weight: 800; }
   .news-two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
   .news-two-col article[hidden]{display:none}
-  .news-pager{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:16px;font-size:13px;font-weight:700;color:#536371}
+  .news-pager{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:16px;font-size:13px;font-weight:700;color:var(--et-muted)}
   .news-pager button{padding:8px 14px;border:1px solid var(--et-blue-ink);border-radius:4px;background:#fff;color:var(--et-blue-ink);font-weight:800;cursor:pointer}
   .news-pager button:disabled{opacity:.4;cursor:default}
   @media(max-width:700px){.news-two-col{grid-template-columns:1fr}}

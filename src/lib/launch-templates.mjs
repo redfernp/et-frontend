@@ -119,6 +119,8 @@ export function launchMenuItems() {
     });
 }
 
+import { refineGraph } from './schema-refine.mjs';
+import { personForWpName } from './site-identity.mjs';
 const publicOrigin = 'https://www.everytip.co.uk';
 // Yoast's canonical on the public host; a page without one is self-canonical.
 export function canonicalFor(record) {
@@ -134,12 +136,15 @@ export function canonicalFor(record) {
 // site is www.everytip.co.uk. Any http(s) host ending in cloudwaysapps.com or naming the origin is swapped.
 const toPublic = (value) => value.replace(/https?:\\?\/\\?\/(?:wordpress-[\w-]+\.cloudwaysapps\.com|origin\.everytip\.co\.uk)/g, (match) => match.includes('\\/') ? 'https:\\/\\/www.everytip.co.uk' : publicOrigin);
 
-// Yoast's JSON-LD graph (Article, Person, Organization, breadcrumbs), ready for a script tag.
-export function schemaFor(record) {
+// Yoast's JSON-LD graph (Article, Person, Organization, breadcrumbs), corrected for the static
+// site by refineGraph, ready for a script tag. `paths` (published URIs) lets the Organization link
+// pages such as the editorial policy only once they exist.
+export function schemaFor(record, paths = null) {
   const raw = record.seo?.schema?.raw;
   if (!raw) return null;
-  try { JSON.parse(raw); } catch { return null; }
-  return toPublic(raw).replace(/<\/script/gi, '<\\/script');
+  let data;
+  try { data = JSON.parse(toPublic(raw)); } catch { return null; }
+  return JSON.stringify(refineGraph(data, { publishedPaths: paths ? new Set(paths) : null })).replace(/</g, '\\u003c');
 }
 
 // Open Graph image: the page's main image from Yoast's graph (primaryImageOfPage, else the first
@@ -177,6 +182,9 @@ export function titleFor(record) {
 export function authorFor(record) {
   const author = record.author?.node;
   if (!author?.name) return null;
+  // EveryTip's own writers come from site-identity, so the byline, author box and schema agree.
+  const person = personForWpName(author.name);
+  if (person) return { name: person.name, role: person.jobTitle, description: person.bio, href: person.uri, avatar: person.avatar };
   return { name: author.name, description: author.description ?? '', href: author.uri ?? null, avatar: author.avatar?.url ? toPublic(author.avatar.url) : null };
 }
 

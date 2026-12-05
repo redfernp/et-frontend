@@ -31,7 +31,7 @@ interface Props {
 const { title, sidebar = false, withholdSidebarOffers = false, wide = false, relatedTopic = 'racing', robots = 'noindex,nofollow', previewMessage = 'Template preview only · sample content · no active offers or tips', publicPage = false, previewOnly = false, seo = null, menuItems = null, verifiedPublicPaths = [], offers = null } = Astro.props;
 const resolvedTitle = seo?.title?.trim() ? seo.title : (publicPage ? title : `${title} | EveryTip template preview`);
 const resolvedRobots = resolvePreviewRobots({ previewOnly, publicPage, robots, seoRobots: seo?.robots });
-const publicItems = publicPage ? publicNavigation(menuItems ?? await launchMenuItems(), verifiedPublicPaths) : [];
+const publicItems = publicNavigation(menuItems ?? await launchMenuItems(), verifiedPublicPaths);
 const publicPaths = new Set(verifiedPublicPaths);
 ---
 <!doctype html>
@@ -55,7 +55,7 @@ const publicPaths = new Set(verifiedPublicPaths);
       <meta property="og:title" content={seo.ogTitle || seo.title} />
       {(seo.ogDescription || seo.description) && <meta property="og:description" content={seo.ogDescription || seo.description} />}
       {seo.canonical && <meta property="og:url" content={seo.canonical} />}
-      <meta property="og:site_name" content="Every Tip" />
+      <meta property="og:site_name" content="EveryTip" />
       {seo.ogImage && <meta property="og:image" content={seo.ogImage} />}
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:site" content="@everytipsite" />
@@ -66,36 +66,18 @@ const publicPaths = new Set(verifiedPublicPaths);
     {publicPage && !previewOnly && <ConvertBox />}
   </head>
   <body>
+    <a class="skip-link" href="#content">Skip to content</a>
     {(!publicPage || previewOnly) && <div class="preview-banner">{previewMessage}</div>}
     <header class="site-header">
       <div class="wrap header-inner">
-        {publicPage ? (publicPaths.has('/') ? <a class="brand" href="/" aria-label="EveryTip home"><img class="brand-logo" src="/everytip-logo.png" alt="EveryTip" width="341" height="90" /></a> : <span class="brand"><img class="brand-logo" src="/everytip-logo.png" alt="EveryTip" width="341" height="90" /></span>) : <a class="brand" href="/pilot/home/" aria-label="EveryTip pilot home"><img class="brand-logo" src="/everytip-logo.png" alt="EveryTip" width="341" height="90" /></a>}
-        {publicPage ? <nav aria-label="Primary navigation" class="public-nav"><NavMenu items={publicItems} variant="bar" /></nav> : <nav aria-label="Pilot navigation">
-          <a href="/pilot/home/">Home</a>
-          <a href="/pilot/free-betting-tips/">Free tips</a>
-          <a href="/pilot/bet365-review/">Bookie review</a>
-          <a href="/pilot/best-paypal-betting-sites/">PayPal guide</a>
-          <a href="/pilot/professional-winning-tipsters-comparison-table/">Paid tipsters</a>
-          <a href="/pilot/value-bet-tips-dark-horses/">Dark Horse tips</a>
-          <a href="/pilot/racecourses/kempton-racing-tips/">Kempton</a>
-        </nav>}
+        {publicPage ? (publicPaths.has('/') ? <a class="brand" href="/" aria-label="EveryTip home"><img class="brand-logo" src="/everytip-logo.png" alt="EveryTip" width="341" height="90" /></a> : <span class="brand"><img class="brand-logo" src="/everytip-logo.png" alt="EveryTip" width="341" height="90" /></span>) : <a class="brand" href="/" aria-label="EveryTip home"><img class="brand-logo" src="/everytip-logo.png" alt="EveryTip" width="341" height="90" /></a>}
+        <nav aria-label="Primary navigation" class="public-nav"><NavMenu items={publicItems} variant="bar" /></nav>
       </div>
     </header>
     <div class:list={['wrap', 'page-shell', { 'with-sidebar': sidebar, 'wide-page': wide }]}>
-      <main id="content"><slot /></main>
+      <main id="content" tabindex="-1"><slot /></main>
       {sidebar && <aside class="sidebar" aria-label="Related content">
         {withholdSidebarOffers ? <section class="sidebar-card"><h2>Offers withheld</h2><p>Bookmaker headlines, terms and prices are not part of this dated article preview. Check current verified offers separately.</p><a href="/english-premier-league-predictions-for-saturday">John Newsome’s column →</a><a href="/free-betting-tips">Browse free tips →</a></section> : <FeaturedOffersSidebar offers={offers} />}
-        {!publicPage && (relatedTopic === 'football' ? <section class="sidebar-card">
-          <h2>Football tips</h2>
-          <p>Find John’s previews and more football predictions.</p>
-          <a href="/pilot/english-premier-league-predictions-for-saturday/">John Newsome’s column →</a>
-          <a href="/pilot/free-betting-tips/">Browse all free tips →</a>
-        </section> : <section class="sidebar-card">
-          <h2>Horse racing tips</h2>
-          <p>Browse today’s selections and course guides.</p>
-          <a href="/pilot/value-bet-tips-dark-horses/">Dark Horse value tips →</a>
-          <a href="/pilot/racecourses/kempton-racing-tips/">Kempton racing tips →</a>
-        </section>)}
       </aside>}
     </div>
     <SiteFooter preview={!publicPage} verifiedPublicPaths={verifiedPublicPaths} />
@@ -103,11 +85,5 @@ const publicPaths = new Set(verifiedPublicPaths);
   </body>
 </html>
 <style>
-  .public-nav-group{position:relative;color:#fff;font-weight:700}
-  .public-nav-group summary{cursor:pointer;list-style:none}
-  .public-nav-group summary::-webkit-details-marker{display:none}
-  .public-nav-children{position:absolute;z-index:10;top:100%;left:0;min-width:210px;padding:10px;background:#183f5f;box-shadow:0 6px 16px #183f5f35;display:grid;gap:7px}
-  .public-nav-group:not([open]) .public-nav-children{display:none}
   .public-nav a:focus-visible,.public-nav summary:focus-visible{outline:3px solid var(--et-orange);outline-offset:3px}
-  @media(max-width:600px){.public-nav-children{position:static;box-shadow:none}}
 </style>

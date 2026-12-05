@@ -8,6 +8,8 @@ import { splitReview, reviewOwnOffer } from '../../lib/review-sections.mjs';
 import { sectionDetails, overallRating, stars } from '../../lib/review-details.mjs';
 import { plainTitle } from '../../lib/launch-templates.mjs';
 import { exPartnerFor } from '../../lib/ranked-cards.mjs';
+import { ctaHtml } from '../../lib/launch-offers.mjs';
+import { authorReference, people } from '../../lib/schema-refine.mjs';
 
 const { record, body, paths, offers, seo, bookmaker } = Astro.props;
 const review = splitReview(body);
@@ -23,7 +25,7 @@ const brand = offer?.color ?? fileOffer?.brandColor ?? '#17476c';
 const byJp = /^JP\b/.test(record.author?.node?.name ?? '');
 const byline = /seymour/i.test(plainTitle(review.introHtml).slice(0, 800))
   ? { name: 'Seymour Biz', role: 'EveryTip horse racing columnist', image: 'https://www.everytip.co.uk/wp-content/uploads/2025/06/Seymour-Biz-Horse-Racing-Feature-Writer-100x100.png' }
-  : byJp ? { name: 'JP', role: 'Chief Editor, EveryTip.co.uk', image: 'https://www.everytip.co.uk/wp-content/uploads/2025/06/cropped-ET.jpg' }
+  : byJp ? { name: 'JP', role: 'Chief Editor, EveryTip.co.uk', image: people.jp.avatar, href: people.jp.uri }
   : { name: 'the EveryTip team', role: 'Independent bookmaker review', image: 'https://www.everytip.co.uk/wp-content/uploads/2025/06/cropped-ET.jpg' };
 
 // Our own ratings table replaces the old "jump to section" list; reviewer-name headings fold away.
@@ -42,26 +44,25 @@ const bandAfter = (index) => offer && (index + 1) % 3 === 0 && index < sections.
 const reviewSchema = overall ? JSON.stringify({ '@context': 'https://schema.org', '@type': 'Review', name: title, url: seo?.canonical,
   itemReviewed: { '@type': 'Organization', name: bookmaker.name },
   reviewRating: { '@type': 'Rating', ratingValue: overall, bestRating: 5, worstRating: 1 },
-  author: byline.name === 'Seymour Biz' ? { '@type': 'Person', name: 'Seymour Biz' } : byline.name === 'JP' ? { '@type': 'Person', name: 'JP', jobTitle: 'Chief Editor', worksFor: { '@type': 'Organization', name: 'EveryTip', url: 'https://www.everytip.co.uk/' } } : { '@type': 'Organization', name: 'Every Tip', url: 'https://www.everytip.co.uk/' },
+  author: byline.name === 'Seymour Biz' ? { '@type': 'Person', name: 'Seymour Biz' } : authorReference(byJp ? 'JP' : ''),
   datePublished: record.date?.slice(0, 10), dateModified: record.modified?.slice(0, 10) }).replace(/</g, '\\u003c') : null;
 ---
 <BaseLayout title={title} publicPage={true} wide={true} seo={{ ...seo, reviewSchema }} verifiedPublicPaths={paths} offers={offers}>
   <article class="bk-review cms-content" style={`--brand:${brand}`}>
-    {offer && <div class="claim-bar"><strong>New to {bookmaker.name}?</strong><a class="bk-btn bk-btn-light" href={offer.link} rel="nofollow">{offer.label} →</a></div>}
+    {offer && <div class="claim-bar"><strong>New to {bookmaker.name}?</strong><a class="bk-btn bk-btn-light" href={offer.link} rel="nofollow" set:html={ctaHtml(offer.label, bookmaker.name)} /></div>}
 
     <header class="bk-hero">
       <div class="bk-hero-copy">
-        <p class="bk-eyebrow">Independent bookmaker review</p>
         <h1>{title}</h1>
         <p class="bk-deck">Independent review by {byline.name}{byline.name === 'Seymour Biz' ? ', horse racing columnist' : byline.name === 'JP' ? ', Chief Editor of EveryTip.co.uk' : ''}. Last updated {updated}.</p>
         {overall && <p class="bk-rating"><span class="bk-stars" aria-hidden="true">{stars(overall)}</span><strong>Rated {overall} / 5</strong>{verdictLabel && <span> · {verdictLabel}</span>}</p>}
-        {offer && <a class="bk-offer-btn" href={offer.link} rel="nofollow"><strong>{offer.headline} →</strong><span>For new UK customers at {bookmaker.name} only</span></a>}
+        {offer && <a class="bk-offer-btn" href={offer.link} rel="nofollow"><strong>{offer.headline}</strong><span>For new UK customers at {bookmaker.name} only</span></a>}
         {offer?.terms && <p class="bk-terms">{offer.terms}</p>}
       </div>
       {offer?.logo && <div class="bk-hero-logo" style={offer.logoBg ? `background:${offer.logoBg}` : undefined}><img src={offer.logo} alt={bookmaker.name} width="220" height="60" /></div>}
     </header>
 
-    <div class="bk-reviewer"><img src={byline.image} alt={byline.name} width="64" height="64" /><div><strong>Reviewed by {byline.name}</strong><span>{byline.role}</span></div></div>
+    <div class="bk-reviewer"><img src={byline.image} alt={byline.name} width="64" height="64" /><div><strong>Reviewed by {byline.href ? <a href={byline.href}>{byline.name}</a> : byline.name}</strong><span>{byline.role}</span></div></div>
 
     {review.introHtml && <section class="bk-intro" set:html={review.introHtml} />}
 
@@ -70,7 +71,7 @@ const reviewSchema = overall ? JSON.stringify({ '@context': 'https://schema.org'
       <ol>{scored.map((section) => <li><a href={`#${section.anchor}`}>{section.title}</a><span class="bk-row-score">{section.score} / 5 <span class="bk-stars" aria-hidden="true">{stars(section.score)}</span></span></li>)}</ol>
     </section>}
 
-    {offer && <aside class="bk-band"><div><strong>{offer.headline}</strong><span>New UK customers only · 18+ · T&amp;Cs apply</span></div><a class="bk-btn bk-btn-light" href={offer.link} rel="nofollow">{offer.label} →</a></aside>}
+    {offer && <aside class="bk-band"><div><strong>{offer.headline}</strong><span>New UK customers only · 18+ · T&amp;Cs apply</span></div><a class="bk-btn bk-btn-light" href={offer.link} rel="nofollow" set:html={ctaHtml(offer.label, bookmaker.name)} /></aside>}
 
     {review.pros || review.cons ? <section class="bk-pros-cons">
       {review.pros && <div class="pros"><h2>{review.pros.title}</h2><div set:html={review.pros.html} /></div>}
@@ -86,11 +87,11 @@ const reviewSchema = overall ? JSON.stringify({ '@context': 'https://schema.org'
           <div class="bk-prose" set:html={section.html} />
         </div>
       </section>
-      {bandAfter(index) && <aside class="bk-band"><div><strong>{offer.headline}</strong><span>Offer available to new UK customers · Sign up takes 2 minutes</span></div><a class="bk-btn bk-btn-light" href={offer.link} rel="nofollow">{offer.label} →</a></aside>}
+      {bandAfter(index) && <aside class="bk-band"><div><strong>{offer.headline}</strong><span>Offer available to new UK customers · Sign up takes 2 minutes</span></div><a class="bk-btn bk-btn-light" href={offer.link} rel="nofollow" set:html={ctaHtml(offer.label, bookmaker.name)} /></aside>}
     </>)}
 
     {review.verdict && <section class="bk-verdict"><p class="bk-eyebrow">{byline.name === 'Seymour Biz' ? 'Seymour Biz’s' : 'Our'} final verdict</p><h2>{review.verdict.title}</h2>{overall && <p class="bk-rating"><span class="bk-stars" aria-hidden="true">{stars(overall)}</span><strong>{overall} / 5</strong></p>}<div set:html={review.verdict.html} /></section>}
-    {offer && <aside class="bk-band bk-band-final"><div><strong>Ready to claim your {offer.headline.replace(/^bet\s*£\d+,?\s*(get|&)\s*/i, '')}?</strong>{offer.terms && <span class="bk-band-terms">{offer.terms}</span>}</div><a class="bk-btn bk-btn-light" href={offer.link} rel="nofollow">{offer.label} →</a></aside>}
+    {offer && <aside class="bk-band bk-band-final"><div><strong>Ready to claim your {offer.headline.replace(/^bet\s*£\d+,?\s*(get|&)\s*/i, '')}?</strong>{offer.terms && <span class="bk-band-terms">{offer.terms}</span>}</div><a class="bk-btn bk-btn-light" href={offer.link} rel="nofollow" set:html={ctaHtml(offer.label, bookmaker.name)} /></aside>}
     {review.otherOffersHtml && <section class="bk-other" set:html={review.otherOffersHtml} />}
   </article>
   {offer && <ReviewMobileSticky bookmaker={bookmaker.name} offerHref={offer.link} ctaLabel={offer.label} />}
@@ -117,7 +118,7 @@ const reviewSchema = overall ? JSON.stringify({ '@context': 'https://schema.org'
   .bk-reviewer{display:flex;align-items:center;gap:14px;margin:18px 0;padding:14px 18px;background:#eef4ff;border-left:5px solid var(--orange);border-radius:6px}
   .bk-reviewer img{width:56px;height:56px;border-radius:8px;object-fit:cover}
   .bk-reviewer strong,.bk-reviewer span{display:block}
-  .bk-reviewer span{font-size:13px;color:#4a6274}
+  .bk-reviewer span{font-size:13px;color:var(--et-muted)}
   .bk-intro{margin:10px 0 22px}
   .bk-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px;background:var(--blue);color:#fff;border-radius:6px 6px 0 0}
   .bk-bar h2{margin:0;font-size:clamp(18px,2.2vw,23px);color:#fff}

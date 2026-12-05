@@ -77,10 +77,10 @@ const asOf = new Date(`${data.refreshedAt}T12:00:00Z`).toLocaleDateString('en-GB
   .tp-rank { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: #183f60; color: #fff; font-weight: 900; }
   .tp-avatar { width: 64px; height: 64px; border-radius: 12px; object-fit: cover; background: #eef3f7; }
   .tp-head h3 { margin: 0 0 4px; font-size: 18px; color: #183f60; }
-  .tp-head p { margin: 0; font-size: 13px; color: #5d6b78; }
+  .tp-head p { margin: 0; font-size: 13px; color: var(--et-muted); }
   .tp-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 0; }
   .tp-stats div { padding: 8px 10px; border-radius: 10px; background: #f3f7fb; }
-  .tp-stats dt { font-size: 11px; font-weight: 800; color: #5d6b78; text-transform: uppercase; letter-spacing: .03em; }
+  .tp-stats dt { font-size: 11px; font-weight: 800; color: var(--et-muted); text-transform: uppercase; letter-spacing: .03em; }
   .tp-stats dd { margin: 2px 0 0; font-size: 17px; font-weight: 900; color: #183f60; }
   .tp-stats .tp-profit dd { color: #15803d; }
   .tp-cta { text-align: center; }

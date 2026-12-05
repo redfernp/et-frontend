@@ -6,7 +6,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { launchHtml } from '../../lib/builder-cleanup.mjs';
 import { removeExPartnerPromotion } from '../../lib/ranked-cards.mjs';
 import { endpoint } from '../../lib/launch-content.mjs';
-import { renderTopOffers } from '../../lib/launch-offers.mjs';
+import { renderTopOffers, ctaHtml } from '../../lib/launch-offers.mjs';
 
 const { record, paths, offers, seo } = Astro.props;
 const available = new Set(paths);
@@ -66,7 +66,7 @@ const ladder = renderTopOffers('[everytip_top_offers count="3"]').replace(/<h2>T
     {offers[0] && <section class="hub-spotlight" aria-label="Featured bookmaker offer" style={`--spotlight-brand:${offers[0].brandColor}`}>
       <div class="hub-spotlight-logo"><img src={offers[0].logoUrl} alt={offers[0].bookmaker} width="150" height="40" /></div>
       <div class="hub-spotlight-copy"><span>Featured bookmaker · #Ad</span><h2>{offers[0].headline}</h2><p>{offers[0].compactTerms}</p></div>
-      <a class="hub-commercial-cta" href={offers[0].ctaPath} rel="nofollow">{offers[0].ctaLabel}</a>
+      <a class="hub-commercial-cta" href={offers[0].ctaPath} rel="nofollow" set:html={ctaHtml(offers[0].ctaLabel, offers[0].bookmaker)} />
     </section>}
 
     <section class="hub-directory-section" aria-labelledby="racing-directory-title">
@@ -75,7 +75,7 @@ const ladder = renderTopOffers('[everytip_top_offers count="3"]').replace(/<h2>T
       {groups.map((group) => <section class="racing-group" aria-label={group.title}>
         <h3><span>{group.kicker}</span>{group.title}</h3>
         <ul class={group.cards.some((card) => card.note) ? 'racing-cards' : 'racing-cards racing-cards-compact'}>
-          {group.cards.map((card) => <li><a href={card.href}><strong>{card.label}</strong>{card.note && <small>{card.note}</small>}<span class="racing-card-go" aria-hidden="true">→</span></a></li>)}
+          {group.cards.map((card) => <li><a href={card.href}><strong>{card.label}</strong>{card.note && <small>{card.note}</small>}</a></li>)}
         </ul>
       </section>)}
     </section>
@@ -83,7 +83,7 @@ const ladder = renderTopOffers('[everytip_top_offers count="3"]').replace(/<h2>T
     {available.has('/saturday-horse-racing-tips') && <section class="hub-tipster-banners racing-columnist" aria-label="Featured columnist">
       <a class="hub-columnist-card" href="/saturday-horse-racing-tips">
         <img src={`${live}/wp-content/uploads/2025/06/Seymour-Biz-Horse-Racing-Feature-Writer-100x100.png`} alt="" width="100" height="100" />
-        <span><strong>Seymour Biz</strong><small>Saturday horse racing previews &amp; tips</small><em>Read Seymour’s column →</em></span>
+        <span><strong>Seymour Biz</strong><small>Saturday horse racing previews &amp; tips</small><em>Read Seymour’s column</em></span>
       </a>
     </section>}
 
@@ -95,11 +95,11 @@ const ladder = renderTopOffers('[everytip_top_offers count="3"]').replace(/<h2>T
   </div>
 </BaseLayout>
 <style>
-  .racing-breadcrumb{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;font-size:13px;color:#60717e}
+  .racing-breadcrumb{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;font-size:13px;color:var(--et-muted)}
   .racing-breadcrumb a{color:var(--et-blue-ink);font-weight:700}
   .racing-intro{max-width:850px;margin:-10px 0 30px;color:#3b4c5c}
   .racing-intro :global(p){margin:0 0 12px}
-  .racing-directory-lede{margin:4px 0 0;color:#536474}
+  .racing-directory-lede{margin:4px 0 0;color:var(--et-muted)}
   .racing-group{margin:26px 0 0}
   .racing-group h3{display:flex;flex-direction:column;gap:2px;margin:0 0 12px;color:#183f5f;font-size:20px}
   .racing-group h3 span{color:var(--et-orange-ink);text-transform:uppercase;letter-spacing:.08em;font-size:11px;font-weight:800}
@@ -109,7 +109,7 @@ const ladder = renderTopOffers('[everytip_top_offers count="3"]').replace(/<h2>T
   .racing-cards a:hover{background:#e4eef6;border-left-color:var(--et-orange)}
   .racing-cards a:focus-visible{outline:3px solid var(--et-orange);outline-offset:3px}
   .racing-cards strong{font-size:16px;line-height:1.25}
-  .racing-cards small{color:#536474;font-size:13px;line-height:1.4}
+  .racing-cards small{color:var(--et-muted);font-size:13px;line-height:1.4}
   .racing-card-go{position:absolute;right:12px;top:50%;transform:translateY(-50%);color:var(--et-orange);font-weight:900}
   .racing-columnist{grid-template-columns:minmax(0,520px);margin-top:36px}
   .racing-offers{margin:42px auto 0;max-width:960px}

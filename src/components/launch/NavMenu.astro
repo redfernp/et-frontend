@@ -1,20 +1,45 @@
 ---
-// The WordPress primary menu at any depth. Desktop: hover/focus dropdowns with side flyouts.
-// Touch and keyboard: the ▾ toggle opens a submenu (focus-within), so "#" headings still work.
+// The WordPress primary menu at any depth. Mouse: hover dropdowns with side flyouts.
+// Keyboard and touch: each submenu has a disclosure button (aria-expanded), Escape closes it.
 import type { NavigationItem } from '../../lib/menu-tree';
 import MobileNav from './MobileNav.astro';
-interface Props { items: NavigationItem[]; variant: 'bar' | 'home'; depth?: number }
-const { items, variant, depth = 0 } = Astro.props;
+interface Props { items: NavigationItem[]; variant: 'bar' | 'home'; depth?: number; idPrefix?: string }
+const { items, variant, depth = 0, idPrefix = `nav-${variant}` } = Astro.props;
 ---
-<ul class:list={depth === 0 ? ['nav-menu', `nav-${variant}`] : 'nav-sub'}>
-  {items.map((item) => <li class:list={{ 'has-children': item.children.length > 0 }}>
-    {item.href ? <a href={item.href}>{item.label}</a> : <button type="button" class="nav-heading" aria-haspopup="true">{item.label}</button>}
-    {item.children.length > 0 && item.href && <button type="button" class="nav-toggle" aria-label={`Show ${item.label} menu`}>▾</button>}
-    {item.children.length > 0 && !item.href && <span class="nav-caret" aria-hidden="true">▾</span>}
-    {item.children.length > 0 && <Astro.self items={item.children} variant={variant} depth={depth + 1} />}
-  </li>)}
+<ul class:list={depth === 0 ? ['nav-menu', `nav-${variant}`] : 'nav-sub'} id={depth ? idPrefix : undefined}>
+  {items.map((item, index) => {
+    const subId = `${idPrefix}-${index}`;
+    return <li class:list={{ 'has-children': item.children.length > 0 }}>
+      {item.href ? <a href={item.href}>{item.label}</a> : item.children.length > 0
+        ? <button type="button" class="nav-heading" aria-expanded="false" aria-controls={subId}>{item.label}<span class="nav-caret" aria-hidden="true">▾</span></button>
+        : <span class="nav-heading">{item.label}</span>}
+      {item.children.length > 0 && item.href && <button type="button" class="nav-toggle" aria-expanded="false" aria-controls={subId} aria-label={`${item.label} submenu`}><span aria-hidden="true">▾</span></button>}
+      {item.children.length > 0 && <Astro.self items={item.children} variant={variant} depth={depth + 1} idPrefix={subId} />}
+    </li>;
+  })}
 </ul>
 {depth === 0 && <MobileNav items={items} variant={variant} />}
+{depth === 0 && <script>
+  // Disclosure menus: a button toggles its submenu; Escape or a click elsewhere closes it.
+  const closeAll = (except?: Element | null) => document.querySelectorAll('.nav-menu [aria-expanded="true"]').forEach((button) => {
+    if (except && button.closest('li')?.contains(except)) return;
+    button.setAttribute('aria-expanded', 'false');
+    button.closest('li')?.classList.remove('is-open');
+  });
+  document.querySelectorAll<HTMLButtonElement>('.nav-menu button[aria-controls]').forEach((button) => button.addEventListener('click', () => {
+    const open = button.getAttribute('aria-expanded') !== 'true';
+    closeAll(button.closest('li'));
+    button.setAttribute('aria-expanded', String(open));
+    button.closest('li')?.classList.toggle('is-open', open);
+  }));
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape') return;
+    const open = document.activeElement?.closest('.nav-menu li.is-open');
+    closeAll();
+    open?.querySelector<HTMLButtonElement>(':scope > button[aria-controls]')?.focus();
+  });
+  document.addEventListener('click', (event) => { if (!(event.target as Element).closest('.nav-menu')) closeAll(); });
+</script>}
 <style is:global>
   .nav-menu, .nav-menu .nav-sub { list-style: none; margin: 0; padding: 0; }
   .nav-menu { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 22px; }
@@ -23,16 +48,18 @@ const { items, variant, depth = 0 } = Astro.props;
   .nav-menu > li { min-height: 34px; }
   .nav-menu > li > a, .nav-menu > li > .nav-heading { display: inline-flex; align-items: center; min-height: 34px; padding: 0; }
   .nav-menu a, .nav-menu .nav-heading { font: inherit; font-weight: 700; line-height: 1.2; text-decoration: none; background: none; border: 0; padding: 6px 0; cursor: pointer; }
-  .nav-menu .nav-toggle, .nav-menu .nav-caret { font-size: 10px; margin-left: 4px; background: none; border: 0; padding: 4px 2px; cursor: pointer; opacity: .85; color: inherit; }
-  .nav-menu .nav-heading + .nav-caret { margin-left: 3px; }
+  .nav-menu .nav-toggle { display: inline-grid; place-items: center; min-width: 24px; min-height: 24px; font-size: 11px; margin-left: 2px; background: none; border: 0; padding: 0; cursor: pointer; color: inherit; }
+  .nav-menu .nav-caret { font-size: 11px; margin-left: 5px; }
+  .nav-menu button:focus-visible, .nav-menu a:focus-visible { outline: 3px solid var(--et-orange); outline-offset: 2px; }
   /* Submenus */
   .nav-menu .nav-sub { display: none; position: absolute; z-index: 30; top: 100%; left: -12px; min-width: 230px; padding: 8px 0; background: #fff; border-top: 3px solid var(--et-orange); box-shadow: 0 10px 28px #102a4033; }
   .nav-menu .nav-sub .nav-sub { top: -11px; left: 100%; }
-  .nav-menu li:hover > .nav-sub, .nav-menu li:focus-within > .nav-sub { display: block; }
+  .nav-menu li:hover > .nav-sub, .nav-menu li.is-open > .nav-sub { display: block; }
   .nav-menu .nav-sub li { display: flex; justify-content: space-between; }
   .nav-menu .nav-sub a, .nav-menu .nav-sub .nav-heading { display: block; flex: 1; padding: 8px 16px; color: #183f60; font-size: 14px; font-weight: 600; text-align: left; white-space: nowrap; }
   .nav-menu .nav-sub a:hover, .nav-menu .nav-sub .nav-heading:hover { background: #eef5fa; color: var(--et-blue-ink); }
-  .nav-menu .nav-sub .nav-toggle, .nav-menu .nav-sub .nav-caret { color: #183f60; padding-right: 12px; transform: rotate(-90deg); }
+  .nav-menu .nav-sub .nav-toggle { color: #183f60; margin-right: 8px; transform: rotate(-90deg); }
+  .nav-menu .nav-sub .nav-caret { display: inline-block; transform: rotate(-90deg); }
   /* Blue site header */
   .nav-bar > li > a, .nav-bar > li > .nav-heading, .nav-bar > li > .nav-toggle, .nav-bar > li > .nav-caret { color: #fff; font-size: 14px; }
   /* Homepage white header */
@@ -42,13 +69,13 @@ const { items, variant, depth = 0 } = Astro.props;
   @media (max-width: 760px) {
     .nav-menu { gap: 2px 16px; align-items: flex-start; }
     /* An open submenu takes its own full-width row instead of stretching the header. */
-    .nav-menu > li:focus-within { flex-basis: 100%; }
+    .nav-menu > li.is-open { flex-basis: 100%; }
     .nav-menu .nav-sub { background: #fff; border-radius: 4px; }
     .nav-menu li { flex-wrap: wrap; }
     .nav-menu .nav-sub { position: static; min-width: 0; width: 100%; box-shadow: none; padding: 4px 0 8px 10px; }
     .nav-menu .nav-sub .nav-sub { padding-left: 14px; }
     .nav-menu li:hover > .nav-sub { display: none; }
-    .nav-menu li:focus-within > .nav-sub { display: block; }
+    .nav-menu li.is-open > .nav-sub { display: block; }
     .nav-menu .nav-sub a, .nav-menu .nav-sub .nav-heading { white-space: normal; }
   }
 </style>

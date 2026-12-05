@@ -25,6 +25,13 @@ const lineup=active.filter(offer=>offer.lineup!==false).map(offer=>({id:offer.pa
   ctaPath:offer.link,ctaLabel:offer.buttonText}));
 if(!lineup.length)throw new Error('No active offers in src/data/offers.json');
 
+// Button text plus the bookmaker's name for screen readers, so twelve "Claim offer" links
+// on one page are not identical out of context.
+export function ctaHtml(label,bookmaker){
+  const name=bookmaker.replace(/ Sports$/,'');
+  return label.toLowerCase().includes(name.toLowerCase())?escape(label):`${escape(label)}<span class="vh"> at ${escape(name)}</span>`;
+}
+
 // Active offers in ladder order, for the homepage ladder, hubs and the sidebar.
 export function launchOfferLineup(){return lineup;}
 
@@ -36,7 +43,7 @@ function offerCard(offer,reason,rank){
   return `<aside class="rank-card offer-card" data-offer-id="${offer.id}">${rank?`<span class="rank-number" aria-label="Rank ${rank}">${rank}</span>`:''}`
     +`<div class="rank-logo" style="background:${escape(offer.brandColor)}"><a href="${escape(offer.link)}" rel="nofollow"><img src="${escape(offer.logo)}" alt="${escape(offer.bookmaker)}" loading="lazy"></a></div>`
     +`<div class="rank-body"><p class="offer-bookmaker">${escape(offer.bookmaker)}</p><h3>${escape(offer.headline)}</h3>${reason?`<p class="rank-reason">${escape(reason)}</p>`:''}<p class="rank-terms">${escape(offer.terms)}</p></div>`
-    +`<div class="rank-cta"><a href="${escape(offer.link)}" rel="nofollow">${escape(offer.buttonText)}</a></div></aside>`;
+    +`<div class="rank-cta"><a href="${escape(offer.link)}" rel="nofollow">${ctaHtml(offer.buttonText,offer.bookmaker)}</a></div></aside>`;
 }
 export function renderOfferSlots(content){
   const pieces=splitOfferSlots(content);
@@ -69,7 +76,7 @@ export function renderTopOffers(content){
       +`<span class="home-ladder-rank">${rank}</span>`
       +`<a class="home-ladder-logo${offer.logoOnLight===true?' logo-on-light':''}" href="${escape(offer.link)}?pl=${placement}" rel="nofollow"><img src="${escape(offer.logo)}" alt="${escape(offer.bookmaker)}" loading="lazy"></a>`
       +`<div class="home-ladder-copy"><h3>${escape(offer.headline)}</h3><p>${escape(offer.terms)}</p></div>`
-      +`<a class="home-ladder-cta" href="${escape(offer.link)}?pl=${placement}" rel="nofollow">${escape(offer.buttonText)}</a></li>`;
+      +`<a class="home-ladder-cta" href="${escape(offer.link)}?pl=${placement}" rel="nofollow">${ctaHtml(offer.buttonText,offer.bookmaker)}</a></li>`;
     const rows=top.map((offer,index)=>row(offer,index+1,'top')).join('');
     const expand=more.length?`<details class="home-ladder-more"><summary><span class="show-more">View all ${all.length} offers</span><span class="show-less">Show top ${shown} only</span></summary>`
       +`<ol class="home-ladder-list" start="${shown+1}">${more.map((offer,index)=>row(offer,shown+index+1,'more')).join('')}</ol></details>`:'';
@@ -92,7 +99,7 @@ export function renderOfferCards(content){
       +`<span class="home-ladder-rank" aria-hidden="true">★</span>`
       +`<a class="home-ladder-logo${offer.logoOnLight===true?' logo-on-light':''}" href="${escape(offer.link)}?pl=card" rel="nofollow"><img src="${escape(offer.logo)}" alt="${escape(offer.bookmaker)}" loading="lazy"></a>`
       +`<div class="home-ladder-copy"><h3>${escape(offer.headline)}</h3><p>${escape(offer.terms)}</p></div>`
-      +`<a class="home-ladder-cta" href="${escape(offer.link)}?pl=card" rel="nofollow">${escape(offer.buttonText)}</a></li></ol>`
+      +`<a class="home-ladder-cta" href="${escape(offer.link)}?pl=card" rel="nofollow">${ctaHtml(offer.buttonText,offer.bookmaker)}</a></li></ol>`
       +`<p class="home-ladder-foot">Please gamble responsibly · 18+ · BeGambleAware.org</p></section>`;
   });
 }
