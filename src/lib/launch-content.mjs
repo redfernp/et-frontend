@@ -178,6 +178,15 @@ export async function readContent({ query = requestGraphql } = {}) {
   return records;
 }
 
+// JP's author archive is his profile page, with its own title and description instead of
+// WordPress's "EveryTip Editor Posts". The page template and the launch parity check both read this.
+export function authorPageSeo(record) {
+  if (record.kind !== 'archive' || record.archiveBase !== '/author/everyt') return null;
+  return record.page === 1
+    ? { title: 'JP, Chief Editor of EveryTip', description: 'JP is the Chief Editor of EveryTip: horse racing and football previews, bookmaker reviews and betting guides since 2013.' }
+    : { title: `Articles by JP, page ${record.page} | EveryTip` };
+}
+
 export function robotsFor(record) {
   // JP's author page is a real profile now; WordPress still marks author archives noindex. Later pages stay out.
   if (record.kind === 'archive' && record.archiveBase === '/author/everyt') return record.page === 1 ? 'index, follow' : 'noindex, follow';

@@ -12,7 +12,7 @@ import LaunchReview from '../../components/launch/LaunchReview.astro';
 import LaunchNewsletter from '../../components/launch/LaunchNewsletter.astro';
 import LaunchTipsters from '../../components/launch/LaunchTipsters.astro';
 import ColumnistProfile from '../../components/ColumnistProfile.astro';
-import { launchContent, robotsFor, endpoint } from '../../lib/launch-content.mjs';
+import { launchContent, robotsFor, authorPageSeo, endpoint } from '../../lib/launch-content.mjs';
 import { launchOfferLineup, renderTopOffers } from '../../lib/launch-offers.mjs';
 import top3AfterIntro from '../../data/top3-after-intro.json';
 import top3UnderTips from '../../data/top3-under-tips.json';
@@ -47,8 +47,7 @@ const seo = {
 };
 // JP's author archive is his profile page: indexable, with its own title and ProfilePage schema.
 const authorPage = record.kind === 'archive' && record.archiveBase === people.jp.uri;
-if (authorPage && record.page === 1) Object.assign(seo, { title: 'JP, Chief Editor of EveryTip', description: 'JP is the Chief Editor of EveryTip: horse racing and football previews, bookmaker reviews and betting guides since 2013.' });
-if (authorPage && record.page > 1) seo.title = `Articles by JP, page ${record.page} | EveryTip`;
+if (authorPage) Object.assign(seo, authorPageSeo(record));
 // Posts and guides (which can be pages) show the WordPress author, as on the live site.
 const author = authorFor(record);
 const isHome = record.uri === '/';

@@ -4,7 +4,7 @@ import { exPartnerFor } from '../src/lib/ranked-cards.mjs';
 import { launchOfferLineup } from '../src/lib/launch-offers.mjs';
 import { readFile, writeFile } from 'node:fs/promises';
 import { parseDocument, DomUtils } from 'htmlparser2';
-import { robotsFor } from '../src/lib/launch-content.mjs';
+import { robotsFor, authorPageSeo } from '../src/lib/launch-content.mjs';
 import { verifiedLegacyRedirects } from '../src/lib/legacy-redirects.mjs';
 import { workerArchiveRedirects } from '../src/lib/archive-redirects.mjs';
 import { racecourseFor, filterCourseTable } from '../src/lib/racecourse-tips.mjs';
@@ -91,7 +91,7 @@ async function inspect(record) {
   const meta = Object.fromEntries(elements(doc, 'meta').map(node => [node.attribs.name, node.attribs.content]));
   const canonical = elements(doc, 'link').find(node => node.attribs.rel === 'canonical')?.attribs.href ?? '';
   const actual = { title: text(elements(doc, 'title')[0]), description: meta.description ?? '', canonical, robots: meta.robots };
-  const expected = { title: record.seo?.title || text(parseDocument(record.title)), description: record.seo?.metaDesc || '', canonical: canonicalFor(record), robots: robotsFor(record) };
+  const expected = { title: record.seo?.title || text(parseDocument(record.title)), description: record.seo?.metaDesc || '', canonical: canonicalFor(record), robots: robotsFor(record), ...authorPageSeo(record) };
   for (const field of Object.keys(expected)) if (actual[field] !== expected[field]) failures.push({ path: record.uri, field, expected: expected[field], actual: actual[field] });
   const sitemapPath = new URL(record.uri, 'https://www.everytip.co.uk').href.replaceAll('&', '&amp;');
   const included = sitemap.includes(`<loc>${sitemapPath}</loc>`);
