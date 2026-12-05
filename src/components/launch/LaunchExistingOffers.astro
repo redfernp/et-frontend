@@ -1,0 +1,252 @@
+---
+// Existing customer betting offers hub (/existing-customer-betting-offers).
+// The offer cards are the Offer News posts from the last 14 days (older posts are deleted),
+// grouped by day. The intro and the guide below the cards are edited in WordPress: the
+// paragraphs before the first <h2> are the intro, the rest is the guide.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { launchHtml } from '../../lib/builder-cleanup.mjs';
+import { removeExPartnerPromotion } from '../../lib/ranked-cards.mjs';
+import { endpoint } from '../../lib/launch-content.mjs';
+import { withHeadingIds } from '../../lib/launch-templates.mjs';
+import { hubOffers } from '../../lib/offer-hub.mjs';
+
+const { record, records, paths, offers, seo, now = new Date() } = Astro.props;
+const available = new Set(paths);
+const items = hubOffers(records, { days: 14, now });
+
+const content = removeExPartnerPromotion(launchHtml(record.content ?? '', endpoint));
+const firstHeading = content.search(/<h2[\s>]/i);
+const intro = firstHeading > -1 ? content.slice(0, firstHeading) : content;
+const guide = withHeadingIds(firstHeading > -1 ? content.slice(firstHeading) : '', 8);
+
+const london = (d, opts) => new Date(d).toLocaleString('en-GB', { timeZone: 'Europe/London', ...opts });
+const dayKey = (d) => new Date(`${d}Z`).toISOString().slice(0, 10);
+const todayKey = now.toISOString().slice(0, 10);
+const yesterdayKey = new Date(now.getTime() - 86400000).toISOString().slice(0, 10);
+const dayLabel = (key) => key === todayKey ? 'Today' : key === yesterdayKey ? 'Yesterday' : london(`${key}T12:00:00Z`, { weekday: 'long', day: 'numeric', month: 'long' });
+const days = [];
+for (const item of items) {
+  const key = dayKey(item.date);
+  let group = days.find((d) => d.key === key);
+  if (!group) days.push(group = { key, label: dayLabel(key), items: [] });
+  group.items.push(item);
+}
+const sports = [['racing', 'Horse racing'], ['football', 'Football'], ['other', 'Other sports']]
+  .map(([key, label]) => ({ key, label, count: items.filter((i) => i.sport === key).length })).filter((s) => s.count);
+const brandCounts = [...items.reduce((m, i) => i.brand ? m.set(i.brand.key, { ...i.brand, count: (m.get(i.brand.key)?.count ?? 0) + 1 }) : m, new Map()).values()].sort((a, b) => b.count - a.count);
+const todayItems = days[0]?.key === todayKey ? days[0].items : [];
+const sportLabel = (sport) => sport === 'racing' ? 'Horse racing' : sport === 'football' ? 'Football' : 'Sport';
+for (const item of items) item.anchor = `offer-${item.uri.replace(/^\//, '').replace(/\.html$/, '')}`;
+// Today and yesterday show in full; older days open with a button so the page stays short.
+const openDays = days.filter((d) => d.key === todayKey || d.key === yesterdayKey).length || 1;
+const olderCount = days.slice(openDays).reduce((n, d) => n + d.items.length, 0);
+const updated = london(now, { weekday: 'long', day: 'numeric', month: 'long' });
+---
+<BaseLayout title={record.title} wide={true} publicPage={true} seo={seo} verifiedPublicPaths={paths} offers={offers}>
+  <div class="xc">
+    <nav class="xc-crumbs" aria-label="Breadcrumb"><a href="/">EveryTip</a><span aria-hidden="true">›</span><span>Betting offers</span><span aria-hidden="true">›</span><span>Existing customers</span></nav>
+
+    <header class="xc-hero">
+      <div class="xc-hero-copy">
+        <p class="kicker">Updated {updated}</p>
+        <h1>Betting Offers for Existing Customers</h1>
+        <p class="xc-lede">Free bets, refunds, extra places and boosts for people who already have an account. We check the bookmakers’ promotions every morning and add each new offer here with our tip and the key terms.</p>
+        <ul class="xc-facts">
+          <li><strong>{items.length}</strong> offers from the last 14 days</li>
+          <li><strong>{todayItems.length}</strong> added today</li>
+          <li><strong>{brandCounts.length}</strong> {brandCounts.length === 1 ? 'bookmaker' : 'bookmakers'}</li>
+        </ul>
+      </div>
+      <aside class="xc-today" aria-label="Offers added today">
+        <p>Added today</p>
+        {todayItems.length ? <ol>{todayItems.map((item) => <li style={item.brand ? `--brand:${item.brand.color}` : undefined}><a href={`#${item.anchor}`}>
+          <time datetime={item.date}>{london(`${item.date}Z`, { hour: '2-digit', minute: '2-digit' })}</time>
+          {item.brand && <img src={item.brand.logo} alt={item.brand.name} width="70" height="20" loading="lazy" />}
+          <span>{item.type} · {sportLabel(item.sport)}</span>
+        </a></li>)}</ol> : <span class="xc-today-none">Today’s offers go up in the morning. The latest ones are below.</span>}
+        <small>Every offer is for existing customers. Offers older than 14 days are taken down.</small>
+      </aside>
+    </header>
+
+    {intro && <div class="xc-intro cms-content" set:html={intro} />}
+
+    <div class="xc-filters" role="group" aria-label="Filter offers" data-xc-filters>
+      <div class="xc-seg">
+        <button type="button" aria-pressed="true" data-sport="all">All offers <span>{items.length}</span></button>
+        {sports.map((s) => <button type="button" aria-pressed="false" data-sport={s.key}>{s.label} <span>{s.count}</span></button>)}
+      </div>
+      {brandCounts.length > 1 && <div class="xc-brands">
+        <button type="button" aria-pressed="true" data-brand="all">All bookmakers</button>
+        {brandCounts.map((b) => <button type="button" aria-pressed="false" data-brand={b.key}>{b.name}</button>)}
+      </div>}
+    </div>
+
+    <div class="xc-feed" data-xc-feed>
+      {days.map((day, dayIndex) => <section class="xc-day" aria-labelledby={`day-${day.key}`} data-xc-day data-xc-older={dayIndex >= openDays ? '' : undefined} hidden={dayIndex >= openDays}>
+        <h2 id={`day-${day.key}`}><span>{day.label}</span>{day.label !== 'Today' && day.label !== 'Yesterday' ? null : <small>{london(`${day.key}T12:00:00Z`, { day: 'numeric', month: 'long' })}</small>}</h2>
+        <div class="xc-grid">
+          {day.items.map((item, index) => <article id={item.anchor} class:list={['xc-card', { 'xc-card-lead': day.key === todayKey && index === 0 }]} data-sport={item.sport} data-brand={item.brand?.key ?? 'other'} style={item.brand ? `--brand:${item.brand.color}` : undefined}>
+            <div class="xc-card-top">
+              {item.brand ? <span class="xc-logo"><img src={item.brand.logo} alt={item.brand.name} width="110" height="30" loading="lazy" /></span> : <span class="xc-logo xc-logo-text">EveryTip</span>}
+              <span class="xc-tags"><span class="xc-tag">{item.type}</span><span class="xc-tag xc-tag-quiet">{sportLabel(item.sport)}</span></span>
+            </div>
+            <h3><a href={item.uri}>{item.title}</a></h3>
+            {item.summary && <p class="xc-summary">{item.summary}</p>}
+            {item.terms.length > 0 && <div class="xc-terms"><strong>Key terms</strong><ul>{item.terms.map((t) => <li>{t}</li>)}</ul></div>}
+            <div class="xc-card-foot">
+              <time datetime={item.date}>Posted {london(`${item.date}Z`, { hour: '2-digit', minute: '2-digit' })}</time>
+              <a class="xc-read" href={item.uri}>Our tip and full details <span aria-hidden="true">→</span></a>
+            </div>
+          </article>)}
+        </div>
+      </section>)}
+      {olderCount > 0 && <button type="button" class="xc-more" data-xc-more>Show {olderCount} more offers from the last 14 days</button>}
+      <p class="xc-empty" hidden data-xc-empty>No offers match that filter right now. Try another sport or bookmaker.</p>
+    </div>
+
+    {available.has('/bookie-free-bets-bonus-offers') && <a class="xc-switch" href="/bookie-free-bets-bonus-offers">
+      <span><strong>Opening a new account?</strong> Welcome offers are on a separate page, with the full terms for each one.</span>
+      <em>See sign-up offers →</em>
+    </a>}
+
+    {guide.html && <section class="xc-guide" aria-label="Guide to existing customer offers">
+      {guide.toc?.length > 2 && <nav class="xc-toc" aria-label="In this guide"><strong>In this guide</strong>{guide.toc.map((t) => <a href={t.href}>{t.label}</a>)}</nav>}
+      <div class="cms-content" set:html={guide.html} />
+    </section>}
+
+    <footer class="xc-foot">
+      <p><strong>#Ad · How this page earns money.</strong> EveryTip may earn a commission when you join a bookmaker through our links. It never changes the terms you get.</p>
+      <p>18+ · Please gamble responsibly · <a href="https://www.begambleaware.org/" rel="noopener">BeGambleAware.org</a></p>
+    </footer>
+  </div>
+</BaseLayout>
+
+<script>
+  const root = document.querySelector('[data-xc-filters]');
+  if (root) {
+    const state = { sport: 'all', brand: 'all', expanded: false };
+    const apply = () => {
+      let shown = 0;
+      document.querySelectorAll('[data-xc-day]').forEach((day) => {
+        let dayShown = 0;
+        day.querySelectorAll('.xc-card').forEach((card) => {
+          const el = card as HTMLElement;
+          const ok = (state.sport === 'all' || el.dataset.sport === state.sport) && (state.brand === 'all' || el.dataset.brand === state.brand);
+          el.hidden = !ok; if (ok) dayShown++;
+        });
+        const collapsed = !state.expanded && (day as HTMLElement).dataset.xcOlder !== undefined;
+        (day as HTMLElement).hidden = collapsed || dayShown === 0; if (!collapsed) shown += dayShown;
+      });
+      const empty = document.querySelector('[data-xc-empty]') as HTMLElement | null;
+      if (empty) empty.hidden = shown > 0;
+    };
+    root.addEventListener('click', (event) => {
+      const button = (event.target as HTMLElement).closest('button');
+      if (!button) return;
+      const kind = button.dataset.sport ? 'sport' : 'brand';
+      state[kind] = button.dataset[kind] ?? 'all';
+      button.parentElement?.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b === button)));
+      apply();
+    });
+    document.querySelector('[data-xc-more]')?.addEventListener('click', (event) => {
+      state.expanded = true; (event.currentTarget as HTMLElement).remove(); apply();
+    });
+  }
+</script>
+
+<style>
+  .xc{padding:4px 12px 36px;color:#263748}
+  .xc-crumbs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;font-size:13px;color:#60717e}
+  .xc-crumbs a{color:var(--et-blue-ink);font-weight:700}
+
+  .xc-hero{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;align-items:start;padding-bottom:22px;border-bottom:1px solid var(--et-stroke)}
+  .xc-hero .kicker{margin:0 0 6px}
+  .xc-hero h1{margin:0 0 10px;font-size:clamp(28px,3.4vw,40px)}
+  .xc-lede{margin:0;max-width:720px;font-size:17px;color:#45576a}
+  .xc-facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:16px 0 0;padding:0;list-style:none;font-size:14px;color:#536474}
+  .xc-facts strong{color:var(--et-navy);font-size:20px;margin-right:4px;font-variant-numeric:tabular-nums}
+  .xc-today{padding:16px 18px;background:var(--et-soft-blue);border-top:4px solid var(--et-orange)}
+  .xc-today p{margin:0 0 10px;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#536474}
+  .xc-today ol{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+  .xc-today li{--brand:#256dae}
+  .xc-today a{display:grid;grid-template-columns:44px 74px 1fr;align-items:center;gap:8px;padding:7px 9px;background:#fff;border:1px solid var(--et-stroke);border-left:4px solid var(--brand);color:var(--et-navy);text-decoration:none;font-size:13px}
+  .xc-today a:hover{border-color:#b8c9d6;border-left-color:var(--et-orange)}
+  .xc-today time{font-weight:800;font-variant-numeric:tabular-nums}
+  .xc-today img{max-width:70px;height:18px;object-fit:contain;object-position:left;background:var(--brand);padding:2px 4px;border-radius:2px;box-sizing:content-box}
+  .xc-today a span{font-weight:700;color:#3f5a72}
+  .xc-today-none{font-size:14px;color:#45576a}
+  .xc-today small{display:block;margin-top:10px;font-size:12px;color:#5b6b79;line-height:1.45}
+
+  .xc-intro{max-width:860px;margin:20px 0 0;color:#3b4c5c}
+  .xc-intro :global(p){margin:0 0 12px}
+
+  .xc-filters{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;margin:22px -12px 0;padding:12px;background:rgba(255,255,255,.96);border-bottom:1px solid var(--et-stroke)}
+  .xc-seg{display:inline-flex;flex-wrap:wrap;border:1px solid #c9d6e0;border-radius:6px;overflow:hidden}
+  .xc-seg button{padding:8px 14px;border:0;border-right:1px solid #c9d6e0;background:#fff;color:#1d5c8d;font:inherit;font-size:14px;font-weight:800;cursor:pointer}
+  .xc-seg button:last-child{border-right:0}
+  .xc-seg button span{margin-left:4px;color:#7b8b98;font-weight:700;font-variant-numeric:tabular-nums}
+  .xc-seg button[aria-pressed="true"]{background:var(--et-navy);color:#fff}
+  .xc-seg button[aria-pressed="true"] span{color:#b9cde0}
+  .xc-brands{display:flex;flex-wrap:wrap;gap:6px}
+  .xc-brands button{padding:5px 11px;border:1px solid #d4dee6;border-radius:999px;background:#fff;color:#36495a;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+  .xc-brands button[aria-pressed="true"]{border-color:var(--et-orange);background:#fff4e9;color:var(--et-orange-ink)}
+  .xc-filters button:focus-visible{outline:3px solid var(--et-orange);outline-offset:2px}
+
+  .xc-day{margin-top:30px}
+  .xc-day h2{display:flex;align-items:baseline;gap:10px;margin:0 0 14px;font-size:22px;color:var(--et-navy)}
+  .xc-day h2::after{content:'';flex:1;height:1px;background:var(--et-stroke);transform:translateY(-5px)}
+  .xc-day h2 small{font-size:14px;font-weight:700;color:#7b8b98}
+  .xc-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+
+  .xc-card{--brand:#256dae;display:flex;flex-direction:column;padding:18px 20px 16px;background:#fff;border:1px solid var(--et-stroke);border-top:4px solid var(--brand);box-shadow:0 1px 3px #152c3e10}
+  .xc-card[hidden]{display:none}
+  .xc-card-lead{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);column-gap:28px}
+  .xc-card-lead .xc-card-top,.xc-card-lead h3,.xc-card-lead .xc-summary{grid-column:1}
+  .xc-card-lead .xc-terms{grid-column:2;grid-row:1 / span 4;margin-top:0}
+  .xc-card-lead .xc-card-foot{grid-column:1 / -1}
+  .xc-card-lead h3{font-size:24px}
+  .xc-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+  .xc-logo{display:inline-flex;align-items:center;height:34px;padding:4px 8px;background:var(--brand);border-radius:3px}
+  .xc-logo img{max-width:104px;height:24px;object-fit:contain}
+  .xc-logo-text{color:#fff;font-weight:900;font-size:13px}
+  .xc-tags{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+  .xc-tag{padding:3px 8px;border-radius:3px;background:#fff1e2;color:var(--et-orange-ink);font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+  .xc-tag-quiet{background:#edf3f8;color:#3f5a72}
+  .xc-card h3{margin:0 0 8px;font-size:19px;line-height:1.3}
+  .xc-card h3 a{color:var(--et-navy);text-decoration:none}
+  .xc-card h3 a:hover{text-decoration:underline;text-decoration-color:var(--et-orange);text-decoration-thickness:2px;text-underline-offset:3px}
+  .xc-summary{margin:0 0 12px;color:#45576a;font-size:15px;line-height:1.5}
+  .xc-terms{margin:auto 0 0;padding:11px 13px;background:#f6f8fa;border-left:3px solid #c9d6e0;font-size:12.5px;line-height:1.5;color:#4a5a68}
+  .xc-terms strong{display:block;margin-bottom:4px;color:#2f4558;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+  .xc-terms ul{margin:0;padding-left:16px}
+  .xc-terms li{margin:2px 0}
+  .xc-card-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;padding-top:12px;border-top:1px solid #eef1f4}
+  .xc-card-foot time{font-size:12px;color:#7b8b98;font-variant-numeric:tabular-nums}
+  .xc-read{font-weight:800;font-size:14px;color:var(--et-blue-ink);text-decoration:none}
+  .xc-read span{color:var(--et-orange)}
+  .xc-read:hover{text-decoration:underline}
+  .xc-more{display:block;width:100%;margin:22px 0 0;padding:13px;border:1px dashed #9fb6c8;background:#fff;color:var(--et-blue-ink);font:inherit;font-weight:800;cursor:pointer}
+  .xc-more:hover{background:var(--et-soft-blue);border-style:solid}
+  .xc-card{scroll-margin-top:80px}
+  .xc-empty{margin:24px 0;padding:16px;background:var(--et-soft-blue);color:#3f5a72}
+
+  .xc-switch{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:38px 0 0;padding:16px 20px;background:var(--et-navy);color:#e8f0f6;text-decoration:none}
+  .xc-switch strong{color:#fff}
+  .xc-switch em{flex:none;font-style:normal;font-weight:800;color:#ffb469}
+  .xc-switch:hover em{text-decoration:underline}
+
+  .xc-guide{max-width:880px;margin-top:44px;line-height:1.7}
+  .xc-toc{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 8px;padding:16px 18px;background:var(--et-soft-blue);border-left:4px solid var(--et-orange);font-size:14px}
+  .xc-toc strong{width:100%;color:var(--et-navy)}
+  .xc-toc a{font-weight:700}
+  .xc-guide :global(h2){margin-top:36px;scroll-margin-top:70px}
+  .xc-guide :global(h3){margin:22px 0 6px;color:var(--et-navy)}
+  .xc-guide :global(table){display:block;max-width:100%;overflow-x:auto;min-width:0}
+  .xc-guide :global(.xc-example){padding:14px 18px;background:#fff8ee;border-left:4px solid var(--et-orange)}
+
+  .xc-foot{margin-top:40px;padding-top:14px;border-top:1px solid var(--et-stroke);font-size:12.5px;color:#5b6b79}
+  .xc-foot p{margin:4px 0}
+
+  @media(max-width:900px){.xc-hero{grid-template-columns:1fr}.xc-card-lead{display:flex}.xc-card-lead .xc-terms{margin-top:auto}}
+  @media(max-width:700px){.xc{padding:0 0 26px}.xc-grid{grid-template-columns:1fr}.xc-lede{font-size:15px}.xc-filters{margin:18px 0 0;padding:10px 0}.xc-seg{width:100%}.xc-seg button{flex:1;padding:8px 6px;font-size:13px}.xc-brands{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}.xc-brands button{flex:none}.xc-switch{flex-direction:column;align-items:flex-start}.xc-today ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>

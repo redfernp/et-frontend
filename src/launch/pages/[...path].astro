@@ -5,6 +5,7 @@ import LaunchFreeTips from '../../components/launch/LaunchFreeTips.astro';
 import LaunchRacingTips from '../../components/launch/LaunchRacingTips.astro';
 import LaunchFreeBets from '../../components/launch/LaunchFreeBets.astro';
 import LaunchExtraPlaces from '../../components/launch/LaunchExtraPlaces.astro';
+import LaunchExistingOffers from '../../components/launch/LaunchExistingOffers.astro';
 import { extraPlacesCopy } from '../../lib/offer-hub.mjs';
 import LaunchBet365Review from '../../components/launch/LaunchBet365Review.astro';
 import LaunchColumnArchive from '../../components/launch/LaunchColumnArchive.astro';
@@ -136,6 +137,7 @@ const formatDate = (value) => value ? new Date(`${value}T12:00:00Z`).toLocaleDat
  record.uri === '/daily-newsletter' ? <LaunchNewsletter record={record} paths={paths} offers={offers} seo={seo} /> :
  record.uri === '/free-betting-tips' ? <LaunchFreeTips record={record} records={records} paths={paths} offers={offers} seo={seo} /> :
  record.uri === '/free-horse-racing-tips' ? <LaunchRacingTips record={record} paths={paths} offers={offers} seo={seo} /> :
+ record.uri === '/existing-customer-betting-offers' ? <LaunchExistingOffers record={record} records={records} paths={paths} offers={offers} seo={seo} /> :
  record.uri === '/extra-places-today.html' ? <LaunchExtraPlaces record={record} paths={paths} offers={offers} seo={seo} guideHtml={extraPlacesCopy(record.content).guide} /> :
 guide ? <BaseLayout title={record.title} wide={true} publicPage={true} seo={seo} verifiedPublicPaths={paths} offers={offers}>
   <article class="paypal-guide integrated-roundup">

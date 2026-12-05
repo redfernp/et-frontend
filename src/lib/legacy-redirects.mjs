@@ -9,6 +9,7 @@ export const verifiedLegacyRedirects = new Map([
   ['/free-betting-tips-old', '/free-betting-tips'],
   // Moved 5 Dec 2026 to target "extra places today"; same WordPress post (22466), new slug.
   ['/which-bookies-paying-5-places-each-way.html', '/extra-places-today.html'],
+  ['/latest-betting-offers', '/existing-customer-betting-offers'],
   ['/live-streaming-top-bookmakers', '/best-betting-sites-for-live-sports-streaming'],
   ['/william-hill-scratch-of-the-day', '/william-hill-review'],
   ['/william-hill-acca-club', '/acca-insurance/william-hill'],
