@@ -13,7 +13,7 @@ import LaunchReview from '../../components/launch/LaunchReview.astro';
 import LaunchNewsletter from '../../components/launch/LaunchNewsletter.astro';
 import LaunchTipsters from '../../components/launch/LaunchTipsters.astro';
 import ColumnistProfile from '../../components/ColumnistProfile.astro';
-import { launchContent, robotsFor, authorPageSeo, endpoint } from '../../lib/launch-content.mjs';
+import { launchContent, robotsFor, authorPageSeo, authorPersonFor, endpoint } from '../../lib/launch-content.mjs';
 import { launchOfferLineup, renderTopOffers } from '../../lib/launch-offers.mjs';
 import top3AfterIntro from '../../data/top3-after-intro.json';
 import top3UnderTips from '../../data/top3-under-tips.json';
@@ -22,7 +22,6 @@ import { competitionFor, filterCompetitionTables } from '../../lib/league-tips.m
 import { launchHtml } from '../../lib/builder-cleanup.mjs';
 import { rebuildRankedCards, fillEmptyLinkCells, responsiveNinjaTables, polishContent, removeExPartnerPromotion, mergeSplitLinks } from '../../lib/ranked-cards.mjs';
 import LaunchAuthorProfile from '../../components/launch/LaunchAuthorProfile.astro';
-import { people } from '../../lib/site-identity.mjs';
 import { columnistKeyForUri, legacyColumnistPortraitPaths } from '../../lib/columnist-profiles.mjs';
 import { schemaFor, authorFor, socialFor, titleFor, bookmakerReviews, canonicalFor, articleCategory, columnistArchives, launchColumnists, isGuide, withHeadingIds } from '../../lib/launch-templates.mjs';
 
@@ -47,7 +46,8 @@ const seo = {
   ogType: record.kind === 'posts' ? 'article' : 'website',
 };
 // JP's author archive is his profile page: indexable, with its own title and ProfilePage schema.
-const authorPage = record.kind === 'archive' && record.archiveBase === people.jp.uri;
+const authorPerson = authorPersonFor(record);
+const authorPage = Boolean(authorPerson);
 if (authorPage) Object.assign(seo, authorPageSeo(record));
 // Posts and guides (which can be pages) show the WordPress author, as on the live site.
 const author = authorFor(record);
@@ -129,7 +129,7 @@ const formatDate = (value) => value ? new Date(`${value}T12:00:00Z`).toLocaleDat
 ---
 {isHome ? <LaunchHome record={record} records={records} paths={paths} offers={offers} seo={seo} /> :
  record.uri === '/bookie-free-bets-bonus-offers' ? <LaunchFreeBets record={record} paths={paths} offers={offers} seo={seo} /> :
- authorPage ? <LaunchAuthorProfile record={record} paths={paths} offers={offers} seo={seo} person={people.jp} /> :
+ authorPage ? <LaunchAuthorProfile record={record} paths={paths} offers={offers} seo={seo} person={authorPerson} /> :
  archiveColumnist ? <LaunchColumnArchive record={record} records={records} paths={paths} offers={offers} seo={seo} columnist={archiveColumnist} /> :
  bookmakerReviews[record.uri] ? <LaunchReview record={record} body={body} paths={paths} offers={offers} seo={seo} bookmaker={bookmakerReviews[record.uri]} /> :
  record.uri === '/bet365-review' ? <LaunchBet365Review record={record} paths={paths} offers={offers} seo={seo} /> :

@@ -1,8 +1,8 @@
 ---
-// JP's author page: who writes EveryTip, what he covers and his latest articles.
-// The monogram stands in for a photo (JP's choice), drawn in the header's navy and orange.
+// A writer's profile page (JP and the columnists): who they are, what they cover and their latest articles.
+// JP's monogram stands in for a photo (his choice); the columnists keep their WordPress portraits.
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { organization, organizationId } from '../../lib/site-identity.mjs';
+import { organization, organizationId, websiteId } from '../../lib/site-identity.mjs';
 
 const { record, paths, offers, seo, person } = Astro.props;
 const origin = new URL(organization.url).origin;
@@ -15,11 +15,17 @@ const schema = JSON.stringify({
   '@context': 'https://schema.org',
   '@graph': [
     { '@type': 'ProfilePage', '@id': `${pageUrl}#profile`, url: pageUrl, name: seo.title, inLanguage: 'en-GB',
-      isPartOf: { '@id': `${origin}/#website` }, mainEntity: { '@id': person.id },
+      isPartOf: { '@id': websiteId }, mainEntity: { '@id': person.id }, breadcrumb: { '@id': `${pageUrl}#breadcrumb` },
+      primaryImageOfPage: { '@id': `${pageUrl}#image` },
       dateModified: latest[0]?.date?.slice(0, 10) },
     { '@type': 'Person', '@id': person.id, name: person.name, jobTitle: person.jobTitle, description: person.bio, url: pageUrl,
-      image: { '@type': 'ImageObject', url: person.image, contentUrl: person.image, width: 400, height: 400, caption: `${person.name}, ${person.jobTitle}` },
+      image: { '@type': 'ImageObject', '@id': `${pageUrl}#image`, url: person.image, contentUrl: person.image, width: person.imageSize, height: person.imageSize, caption: `${person.name}, ${person.jobTitle}` },
       worksFor: { '@id': organizationId }, knowsAbout: person.knowsAbout, ...(person.sameAs.length ? { sameAs: person.sameAs } : {}) },
+    ...(person.books ?? []).map((book) => ({ '@type': 'Book', '@id': `${book.url}#book`, name: book.name, url: book.url, description: book.description, author: { '@id': person.id } })),
+    { '@type': 'BreadcrumbList', '@id': `${pageUrl}#breadcrumb`, itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: organization.url },
+      { '@type': 'ListItem', position: 2, name: person.name, item: pageUrl } ] },
+    { '@type': 'WebSite', '@id': websiteId, url: organization.url, name: organization.name, alternateName: organization.alternateName, publisher: { '@id': organizationId } },
     { '@type': 'Organization', '@id': organizationId, name: organization.name, url: organization.url,
       ...(policyLive ? { publishingPrinciples: `${origin}${organization.publishingPrinciples}` } : {}) },
   ],
@@ -37,6 +43,8 @@ const schema = JSON.stringify({
         </div>
       </header>
       <p class="author-bio">{person.bio}</p>
+      {person.books?.map((book) => <p class="author-book">My book, <cite>{book.name}</cite>, is {book.description}. <a href={book.url} rel="noopener">Available on Amazon now</a>.</p>)}
+      {person.column && <p class="author-column">Read <a href={person.column.href}>{person.column.label}</a>.</p>}
       <h2>What I write about</h2>
       <ul class="author-topics">{person.knowsAbout.map((topic) => <li>{topic}</li>)}</ul>
       <h2>How we work</h2>
@@ -56,11 +64,14 @@ const schema = JSON.stringify({
 </BaseLayout>
 <style>
   .author-head{display:flex;gap:22px;align-items:center;margin-bottom:20px}
-  .author-mark{flex:none;width:120px;height:120px}
+  .author-mark{flex:none;width:120px;height:120px;object-fit:cover}
   .author-head h1{margin:0 0 4px}
   .author-role{margin:0;font-weight:700;color:#3b4a57}
   .author-contact{margin:6px 0 0;font-size:14px;color:#3b4a57}
   .author-bio{font-size:18px;line-height:1.6;max-width:68ch}
+  .author-column{font-weight:700}
+  .author-book{max-width:68ch}
+  .author-book a{font-weight:700}
   .author-topics{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
   .author-topics li{border:1px solid #c9d6df;padding:5px 10px;font-size:14px}
   .author-posts{list-style:none;padding:0;margin:16px 0}

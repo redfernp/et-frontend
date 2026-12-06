@@ -3,6 +3,7 @@ import { createGraphqlClient } from './graphql-cache.mjs';
 import { launchArchives } from './launch-archives.mjs';
 import { resolveLaunchOffers } from './launch-offers.mjs';
 import { readPartnerDrafts } from './partner-drafts.mjs';
+import { personForUri } from './site-identity.mjs';
 // Default builds are incremental: listings are always fresh, and only new or changed records
 // (plus every record with a tip table) are re-fetched. WPGRAPHQL_FRESH=1 re-fetches everything.
 export const endpoint = import.meta.env?.WPGRAPHQL_ENDPOINT || process.env.WPGRAPHQL_ENDPOINT ||
@@ -178,17 +179,20 @@ export async function readContent({ query = requestGraphql } = {}) {
   return records;
 }
 
-// JP's author archive is his profile page, with its own title and description instead of
-// WordPress's "EveryTip Editor Posts". The page template and the launch parity check both read this.
+// Author archives of EveryTip's own writers are profile pages, with their own title and description
+// instead of WordPress's "Name, Author at Every Tip". The page template and the launch parity check both read this.
+export function authorPersonFor(record) {
+  return record?.kind === 'archive' ? personForUri(record.archiveBase) : null;
+}
+
 export function authorPageSeo(record) {
-  if (record.kind !== 'archive' || record.archiveBase !== '/author/everyt') return null;
-  return record.page === 1
-    ? { title: 'JP, Chief Editor of EveryTip', description: 'JP is the Chief Editor of EveryTip: horse racing and football previews, bookmaker reviews and betting guides since 2013.' }
-    : { title: `Articles by JP, page ${record.page} | EveryTip` };
+  const person = authorPersonFor(record);
+  if (!person) return null;
+  return record.page === 1 ? { ...person.seo } : { title: `Articles by ${person.name}, page ${record.page} | EveryTip` };
 }
 
 export function robotsFor(record) {
-  // JP's author page is a real profile now; WordPress still marks author archives noindex. Later pages stay out.
-  if (record.kind === 'archive' && record.archiveBase === '/author/everyt') return record.page === 1 ? 'index, follow' : 'noindex, follow';
+  // Writer profiles are real pages now; WordPress still marks author archives noindex. Later pages stay out.
+  if (authorPersonFor(record)) return record.page === 1 ? 'index, follow' : 'noindex, follow';
   return [record.seo?.metaRobotsNoindex || 'index', record.seo?.metaRobotsNofollow || 'follow'].join(', ');
 }

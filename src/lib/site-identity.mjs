@@ -29,11 +29,59 @@ export const people = {
     uri: '/author/everyt',
     image: `${origin}/authors/jp.png`,
     avatar: '/authors/jp.svg',
+    imageSize: 400,
     bio: 'I’m JP, Chief Editor of EveryTip. I launched the site in 2013 to round up the best free betting tips in one place. I have over twenty years in the gambling industry, from professional betting to sportsbook trading, and I write our horse racing and football previews, bookmaker reviews and betting guides.',
     knowsAbout: ['Horse racing', 'Football', 'Sportsbook trading', 'Bookmaker promotions', 'Each-way betting'],
     sameAs: [],
+    seo: {
+      title: 'JP, Chief Editor of EveryTip',
+      description: 'JP is the Chief Editor of EveryTip: horse racing and football previews, bookmaker reviews and betting guides since 2013.',
+    },
+  },
+  // The columnists keep the portraits their WordPress profiles already use; the ids match Yoast's.
+  john: {
+    id: `${origin}/#/schema/person/49821cbeae257f0365f7ee05f55a465c`,
+    wpNames: ['John Newsome'],
+    name: 'John Newsome',
+    jobTitle: 'Football Columnist',
+    uri: '/author/jnewsome',
+    image: `${origin}/wp-content/uploads/2025/06/John-Newsome-Everytip-Football-Feature-Writer-300x300.png`,
+    avatar: '/wp-content/uploads/2025/06/John-Newsome-Everytip-Football-Feature-Writer-300x300.png',
+    imageSize: 300,
+    bio: 'I’m John Newsome, EveryTip’s football columnist, author of the book Three Days at Anfield and a lifelong Barnsley FC supporter. My main focus is the Premier League: every game week I preview the fixtures with correct score predictions, using team form, past meetings and managerial changes, and point out where I see value in the goalscorer markets. I also cover international football, from qualifiers to the major tournaments.',
+    knowsAbout: ['Premier League', 'International football', 'Football betting', 'Correct score betting', 'Goalscorer markets'],
+    sameAs: [],
+    books: [{ name: 'Three Days at Anfield', url: 'https://www.amazon.co.uk/dp/B0FHKTVZJ1',
+      description: 'a riotous and heartfelt tribute to Barnsley FC that blends football nostalgia, fan memoir and a love letter to the beautiful game' }],
+    column: { label: 'John’s Premier League predictions', href: '/english-premier-league-predictions-for-saturday' },
+    seo: {
+      title: 'John Newsome, Football Columnist at EveryTip',
+      description: 'John Newsome is EveryTip’s football columnist and author of Three Days at Anfield: weekly Premier League correct score predictions, goalscorer tips and international football.',
+    },
+  },
+  seymour: {
+    id: `${origin}/#/schema/person/960b0d001eac4406f2e1cb836d3c04f7`,
+    wpNames: ['Seymour Biz'],
+    name: 'Seymour Biz',
+    jobTitle: 'Saturday Horse Racing Columnist',
+    uri: '/author/seymourb',
+    image: `${origin}/wp-content/uploads/2025/06/Seymour-Biz-Horse-Racing-Feature-Writer-300x300.png`,
+    avatar: '/wp-content/uploads/2025/06/Seymour-Biz-Horse-Racing-Feature-Writer-300x300.png',
+    imageSize: 300,
+    bio: 'I’m Seymour Biz, EveryTip’s Saturday horse racing columnist. Every week I go through the big Saturday races and big-field handicaps runner by runner and put together my Lucky 15, and I preview the major festivals such as Cheltenham, the Grand National and Royal Ascot.',
+    knowsAbout: ['Horse racing', 'Handicaps', 'Lucky 15 bets', 'Cheltenham Festival', 'Grand National'],
+    sameAs: [],
+    column: { label: 'Seymour’s Saturday racing tips', href: '/saturday-horse-racing-tips' },
+    seo: {
+      title: 'Seymour Biz, Saturday Horse Racing Columnist at EveryTip',
+      description: 'Seymour Biz writes EveryTip’s Saturday horse racing column: runner by runner previews of the big races and a Lucky 15 every week.',
+    },
   },
 };
+
+export function personForUri(uri = '') {
+  return Object.values(people).find((person) => person.uri === uri) ?? null;
+}
 
 // WordPress posts written by the VA under the shared "Everytip" login are the team's work.
 export const teamWpNames = ['Everytip', 'EveryTip Editorial Team'];

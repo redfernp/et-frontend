@@ -30,7 +30,7 @@ export const legacyColumnistPortraitPaths = {
 
 export function normalizeColumnist(key, node) {
   const expected = key === 'seymour' ? { slug: 'seymourb', name: 'Seymour Biz', role: 'Saturday horse racing columnist' }
-    : { slug: 'jnewsome', name: 'John Newsome', role: 'Premier League columnist' };
+    : { slug: 'jnewsome', name: 'John Newsome', role: 'Football columnist' };
   if (node?.slug !== expected.slug || node.name !== expected.name || !node.description?.trim()) {
     throw new Error(`Missing or unexpected ${key} WordPress user profile`);
   }
@@ -62,7 +62,7 @@ export const offlinePreviewProfiles = {
   },
   john: {
     id: 0, name: 'John Newsome', slug: 'jnewsome', uri: '/author/jnewsome',
-    role: 'Premier League columnist',
+    role: 'Football columnist',
     bio: 'John writes weekly Premier League previews and correct-score analysis, drawing on team form and match context.',
     image: `${liveHost}/wp-content/uploads/2025/06/John-Newsome-Everytip-Football-Feature-Writer-100x100.png`,
   },
