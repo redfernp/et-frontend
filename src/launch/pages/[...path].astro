@@ -13,6 +13,7 @@ import LaunchReview from '../../components/launch/LaunchReview.astro';
 import LaunchNewsletter from '../../components/launch/LaunchNewsletter.astro';
 import LaunchTipsters from '../../components/launch/LaunchTipsters.astro';
 import ColumnistProfile from '../../components/ColumnistProfile.astro';
+import GoogleFavourite from '../../components/launch/GoogleFavourite.astro';
 import { launchContent, robotsFor, authorPageSeo, authorPersonFor, endpoint } from '../../lib/launch-content.mjs';
 import { launchOfferLineup, renderTopOffers } from '../../lib/launch-offers.mjs';
 import top3AfterIntro from '../../data/top3-after-intro.json';
@@ -148,6 +149,7 @@ guide ? <BaseLayout title={record.title} wide={true} publicPage={true} seo={seo}
         <h1 set:html={record.title} />
         {seo.description && <p class="paypal-deck">{seo.description}</p>}
         <p class="paypal-byline">By the EveryTip team · Updated {formatDate(modified || published)}</p>
+        <GoogleFavourite />
       </div>
       {quickTip && <aside class="quick-tip" aria-labelledby="quick-tip-title">
         <p class="quick-tip-kicker">Short on time?</p>
@@ -172,6 +174,7 @@ guide ? <BaseLayout title={record.title} wide={true} publicPage={true} seo={seo}
     {record.kind === 'posts' && published && <p class="exact-preview-meta">
       {profile ? `By ${profile.name} · ` : author ? <>By {author.href ? <a href={author.href}>{author.name}</a> : author.name} · </> : ''}Published {formatDate(published)}{modified && modified !== published ? ` · Updated ${formatDate(modified)}` : ''}
     </p>}
+    {record.kind === 'posts' && <GoogleFavourite />}
     {body && <div class="exact-preview-body cms-content" set:html={body} />}
     {postLadder && <div class="cms-content" set:html={postLadder} />}
     {record.posts?.length > 0 && <>
