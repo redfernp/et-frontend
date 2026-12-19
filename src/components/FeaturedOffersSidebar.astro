@@ -2,7 +2,7 @@
 import { ctaHtml } from '../lib/launch-offers.mjs';
 import { featuredOfferPreview } from '../lib/pilot-data';
 import { capturedOfferPreview } from '../lib/offer-preview-capture.mjs';
-const { offers = null } = Astro.props;
+const { offers = null, heading = "Today's top offers" } = Astro.props;
 const live = Array.isArray(offers);
 const capture = live ? null : await capturedOfferPreview();
 const displayOffers = live ? offers : featuredOfferPreview.map((offer) => ({ ...offer,
@@ -11,7 +11,7 @@ const displayOffers = live ? offers : featuredOfferPreview.map((offer) => ({ ...
 }));
 ---
 <section class="featured-offers" aria-labelledby="featured-offers-heading">
-  <h2 id="featured-offers-heading">Today's top offers</h2>
+  <h2 id="featured-offers-heading">{heading}</h2>
   {!live && <p class="featured-offers-intro">The same seven-bookmaker lineup as the homepage ladder. Visual preview only.</p>}
   <ol class="featured-offers-list">
     {displayOffers.map((offer, index) => <li>

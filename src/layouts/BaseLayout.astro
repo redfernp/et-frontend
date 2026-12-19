@@ -27,8 +27,10 @@ interface Props {
   menuItems?: NavigationItem[] | null;
   verifiedPublicPaths?: string[];
   offers?: unknown[] | null;
+  sidebarHeading?: string;
+  stickySidebar?: boolean;
 }
-const { title, sidebar = false, withholdSidebarOffers = false, wide = false, relatedTopic = 'racing', robots = 'noindex,nofollow', previewMessage = 'Template preview only · sample content · no active offers or tips', publicPage = false, previewOnly = false, seo = null, menuItems = null, verifiedPublicPaths = [], offers = null } = Astro.props;
+const { title, sidebar = false, withholdSidebarOffers = false, wide = false, relatedTopic = 'racing', robots = 'noindex,nofollow', previewMessage = 'Template preview only · sample content · no active offers or tips', publicPage = false, previewOnly = false, seo = null, menuItems = null, verifiedPublicPaths = [], offers = null, sidebarHeading = undefined, stickySidebar = false } = Astro.props;
 const resolvedTitle = seo?.title?.trim() ? seo.title : (publicPage ? title : `${title} | EveryTip template preview`);
 const resolvedRobots = resolvePreviewRobots({ previewOnly, publicPage, robots, seoRobots: seo?.robots });
 const publicItems = publicNavigation(menuItems ?? await launchMenuItems(), verifiedPublicPaths);
@@ -76,8 +78,8 @@ const publicPaths = new Set(verifiedPublicPaths);
     </header>
     <div class:list={['wrap', 'page-shell', { 'with-sidebar': sidebar, 'wide-page': wide }]}>
       <main id="content" tabindex="-1"><slot /></main>
-      {sidebar && <aside class="sidebar" aria-label="Related content">
-        {withholdSidebarOffers ? <section class="sidebar-card"><h2>Offers withheld</h2><p>Bookmaker headlines, terms and prices are not part of this dated article preview. Check current verified offers separately.</p><a href="/english-premier-league-predictions-for-saturday">John Newsome’s column →</a><a href="/free-betting-tips">Browse free tips →</a></section> : <FeaturedOffersSidebar offers={offers} />}
+      {sidebar && <aside class:list={['sidebar', { 'sidebar-sticky': stickySidebar }]} aria-label="Related content">
+        {withholdSidebarOffers ? <section class="sidebar-card"><h2>Offers withheld</h2><p>Bookmaker headlines, terms and prices are not part of this dated article preview. Check current verified offers separately.</p><a href="/english-premier-league-predictions-for-saturday">John Newsome’s column →</a><a href="/free-betting-tips">Browse free tips →</a></section> : <FeaturedOffersSidebar offers={offers} heading={sidebarHeading} />}
       </aside>}
     </div>
     <SiteFooter preview={!publicPage} verifiedPublicPaths={verifiedPublicPaths} />
@@ -85,5 +87,7 @@ const publicPaths = new Set(verifiedPublicPaths);
   </body>
 </html>
 <style>
+  /* Bridge pages: the single offer follows the reader down the page on desktop. */
+  @media(min-width:851px){.sidebar-sticky{position:sticky;top:20px;align-self:start}}
   .public-nav a:focus-visible,.public-nav summary:focus-visible{outline:3px solid var(--et-orange);outline-offset:3px}
 </style>

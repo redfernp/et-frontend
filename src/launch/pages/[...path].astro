@@ -15,7 +15,7 @@ import LaunchTipsters from '../../components/launch/LaunchTipsters.astro';
 import ColumnistProfile from '../../components/ColumnistProfile.astro';
 import GoogleFavourite from '../../components/launch/GoogleFavourite.astro';
 import { launchContent, robotsFor, authorPageSeo, authorPersonFor, endpoint } from '../../lib/launch-content.mjs';
-import { launchOfferLineup, renderTopOffers } from '../../lib/launch-offers.mjs';
+import { launchOfferLineup, renderTopOffers, bridgeOfferFor, renderBridgeOffer } from '../../lib/launch-offers.mjs';
 import top3AfterIntro from '../../data/top3-after-intro.json';
 import top3UnderTips from '../../data/top3-under-tips.json';
 import { racecourseFor, filterCourseTable, racecourseHistoryHtml } from '../../lib/racecourse-tips.mjs';
@@ -57,6 +57,8 @@ const archiveColumnist = record.posts?.length ? Object.keys(columnistArchives).f
 const columnist = columnistKeyForUri(record.uri);
 const profile = columnist ? (await launchColumnists())[columnist] : null;
 const category = articleCategory(record);
+// Newsletter bridge pages show only their own offer: no ladder of other bookmakers, no extras.
+const bridge = bridgeOfferFor(record);
 let body = record.content ? removeExPartnerPromotion(polishContent(responsiveNinjaTables(fillEmptyLinkCells(rebuildRankedCards(mergeSplitLinks(launchHtml(record.content, endpoint))))))) : '';
 // Columnist posts carry an old portrait banner that the author box replaces.
 if (columnist) for (const path of legacyColumnistPortraitPaths[columnist]) {
@@ -95,21 +97,21 @@ if (quickTipMatch) body = body.replace(quickTipMatch[0], '');
 // sidebar like the live site, with responsive Ninja tables.
 // Posts end with today's top 3 offers (replaces live's Betfred banner) unless the post already shows them.
 // Old posts that had the Beaver "Top Bookies" table show them after the intro paragraph instead, where the table sat.
-let postLadder = record.kind === 'posts' && body && !body.includes('post-ladder') ? `<div class="template-offers" data-template-offers>${renderTopOffers('[everytip_top_offers count="3"]')}</div>` : null;
-if (postLadder && top3AfterIntro.uris.includes(record.uri) && body.includes('</p>')) {
+let postLadder = record.kind === 'posts' && body && !body.includes('post-ladder') ? `<div class="template-offers" data-template-offers>${bridge ? renderBridgeOffer(bridge) : renderTopOffers('[everytip_top_offers count="3"]')}</div>` : null;
+if (postLadder && !bridge && top3AfterIntro.uris.includes(record.uri) && body.includes('</p>')) {
   body = body.replace('</p>', `</p>${postLadder}`);
   postLadder = null;
 }
 // Tip pages show the Top 3 straight under the first tip table, headed for the bet being tipped.
 // Racecourse pages keep only that course's rows from the daily table, then list previous meetings.
-const racecourse = racecourseFor(record);
+const racecourse = bridge ? null : racecourseFor(record);
 if (racecourse) body = filterCourseTable(body, racecourse);
 // Competition pages (Champions League, Premier League, World Cup) keep only that competition's rows.
-const competition = competitionFor(record);
+const competition = bridge ? null : competitionFor(record);
 if (competition) body = filterCompetitionTables(body, competition);
 const londonToday = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(new Date());
 const racecourseHistory = racecourse ? racecourseHistoryHtml(racecourse, londonToday) : '';
-const betType = top3UnderTips.betTypes[record.uri] ?? (racecourse ? `${racecourse.name} bet` : null);
+const betType = bridge ? null : top3UnderTips.betTypes[record.uri] ?? (racecourse ? `${racecourse.name} bet` : null);
 // A table left empty by the filter is replaced by a note; when that note comes first, anchor to it, not to a later table.
 const firstNote = body.search(/class="racecourse-no-racing"/);
 const firstTable = body.indexOf('data-ninja_table_instance');
@@ -166,7 +168,7 @@ guide ? <BaseLayout title={record.title} wide={true} publicPage={true} seo={seo}
     </aside>}
   </article>
 </BaseLayout> :
-<BaseLayout title={record.title} publicPage={true} seo={seo} verifiedPublicPaths={paths} sidebar={!hasTipTable} wide={hasTipTable} offers={offers}>
+<BaseLayout title={record.title} publicPage={true} seo={seo} verifiedPublicPaths={paths} sidebar={!hasTipTable} wide={hasTipTable} offers={bridge ? bridge.lineup : offers} sidebarHeading={bridge ? 'Today’s Best Free Bet Offer' : undefined} stickySidebar={Boolean(bridge)}>
   <article class="exact-preview launch-article">
     {category ? <p class="kicker"><a href={category.href}>{category.label}</a></p> : null}
     <h1 set:html={record.title} />
@@ -174,7 +176,7 @@ guide ? <BaseLayout title={record.title} wide={true} publicPage={true} seo={seo}
     {record.kind === 'posts' && published && <p class="exact-preview-meta">
       {profile ? `By ${profile.name} · ` : author ? <>By {author.href ? <a href={author.href}>{author.name}</a> : author.name} · </> : ''}Published {formatDate(published)}{modified && modified !== published ? ` · Updated ${formatDate(modified)}` : ''}
     </p>}
-    {record.kind === 'posts' && <GoogleFavourite />}
+    {record.kind === 'posts' && !bridge && <GoogleFavourite />}
     {body && <div class="exact-preview-body cms-content" set:html={body} />}
     {postLadder && <div class="cms-content" set:html={postLadder} />}
     {record.posts?.length > 0 && <>

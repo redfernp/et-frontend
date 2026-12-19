@@ -103,6 +103,29 @@ export function renderOfferCards(content){
       +`<p class="home-ladder-foot">Please gamble responsibly · 18+ · BeGambleAware.org</p></section>`;
   });
 }
+// Newsletter bridge pages (e.g. /nap-of-the-day-soldier-reeves-free-bets-19-december.html): one tip,
+// one offer, no other bookmakers. The page's own /go/ link (e.g. /go/betfred-nl-horses, a tracked link
+// used only on that page) names the offer, and every offer button on the page uses that link.
+const bridgeSlug=/-free-bets-\d{1,2}-(?:january|february|march|april|may|june|july|august|september|october|november|december)(?:\.html)?\/?$/;
+export function bridgeOfferFor(record){
+  if(record?.kind!=='posts'||!bridgeSlug.test(record.uri??''))return null;
+  const link=(record.content??'').match(/\/go\/[a-z0-9-]+/)?.[0];
+  if(!link)return null;
+  const offer=active.filter(o=>o.lineup!==false&&(link===o.link||link.startsWith(`${o.link}-`))).sort((a,b)=>b.link.length-a.link.length)[0];
+  if(!offer)return null;
+  const card=lineup.find(item=>item.offerId===offer.id);
+  return {link,offer,lineup:[{...card,ctaPath:link}]};
+}
+export function renderBridgeOffer({link,offer}){
+  return `<section class="home-ladder post-ladder" aria-label="Today’s best free bet offer"><div class="home-ladder-heading"><div><h2>Today’s Best Free Bet Offer</h2>`
+    +`<p>New customers · 18+ · T&amp;Cs apply</p></div></div>`
+    +`<ol class="home-ladder-list"><li class="home-ladder-row" data-offer-id="${offer.id}" style="--ladder-brand:${escape(offer.brandColor)}">`
+    +`<span class="home-ladder-rank" aria-hidden="true">★</span>`
+    +`<a class="home-ladder-logo${offer.logoOnLight===true?' logo-on-light':''}" href="${escape(link)}" rel="nofollow"><img src="${escape(offer.logo)}" alt="${escape(offer.bookmaker)}" loading="lazy"></a>`
+    +`<div class="home-ladder-copy"><h3>${escape(offer.headline)}</h3><p>${escape(offer.terms)}</p></div>`
+    +`<a class="home-ladder-cta" href="${escape(link)}" rel="nofollow">${ctaHtml(offer.buttonText,offer.bookmaker)}</a></li></ol>`
+    +`<p class="home-ladder-foot">Please gamble responsibly · 18+ · BeGambleAware.org</p></section>`;
+}
 export async function resolveLaunchOffers(records){
   for(const record of records){
     if(record.content?.includes('data-everytip-offer-slot'))record.content=renderOfferSlots(record.content);
