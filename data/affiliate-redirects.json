@@ -242,6 +242,14 @@
       "status": 302,
       "location": "https://bfpartners.click/o/t9b-WJ?lpage=dRMZ-2&site_id=54649"
     },
+    "/go/betfred-nl-football": {
+      "status": 302,
+      "location": "https://bfpartners.click/o/t9b-WJ?site_id=54649&s1=nlcounciltestfootball"
+    },
+    "/go/betfred-nl-horses": {
+      "status": 302,
+      "location": "https://bfpartners.click/o/t9b-WJ?site_id=54649&s1=nlcounciltesthorses&lpage=dRMZ-2"
+    },
     "/go/betfred-lucky-bonus": {
       "status": 302,
       "location": "https://bfpartners.click/o/kiUxMU?lpage=DQpyky&site_id=54649"
