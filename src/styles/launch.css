@@ -178,16 +178,16 @@ html .page-shell:not(.with-sidebar) .cms-content p, html .page-shell:not(.with-s
 .cms-content .racecourse-meeting[open] summary::after { transform: rotate(-135deg); }
 .cms-content .racecourse-meeting-count { margin-left: auto; color: var(--et-muted); font-size: 13px; font-weight: 700; }
 .cms-content .racecourse-meeting-body { padding: 0 12px 12px; overflow-x: auto; }
-.cms-content .racecourse-meeting table { width: 100%; min-width: 0; border-collapse: collapse; font-size: 14px; }
-.cms-content .racecourse-meeting th { background: #17476c; color: #fff; padding: 8px 10px; text-align: left; }
-.cms-content .racecourse-meeting td { padding: 8px 10px; border-bottom: 1px solid #e3e9ee; vertical-align: top; }
-.cms-content .racecourse-meeting td span { display: block; color: var(--et-muted); font-size: 12px; }
-.cms-content .racecourse-meeting th, .cms-content .racecourse-meeting td:nth-child(1) { white-space: nowrap; }
+.cms-content .racecourse-meeting table:not(.hub-table) { width: 100%; min-width: 0; border-collapse: collapse; font-size: 14px; }
+.cms-content .racecourse-meeting table:not(.hub-table) th { background: #17476c; color: #fff; padding: 8px 10px; text-align: left; }
+.cms-content .racecourse-meeting table:not(.hub-table) td { padding: 8px 10px; border-bottom: 1px solid #e3e9ee; vertical-align: top; }
+.cms-content .racecourse-meeting table:not(.hub-table) td span { display: block; color: var(--et-muted); font-size: 12px; }
+.cms-content .racecourse-meeting table:not(.hub-table) th, .cms-content .racecourse-meeting table:not(.hub-table) td:nth-child(1) { white-space: nowrap; }
 @media (max-width: 700px) {
-  .cms-content .racecourse-meeting thead { display: none; }
-  .cms-content .racecourse-meeting tr { display: grid; grid-template-columns: 60px 1fr; gap: 2px 10px; padding: 10px 0; border-bottom: 1px solid #e3e9ee; }
-  .cms-content .racecourse-meeting td { border: 0; padding: 0; }
-  .cms-content .racecourse-meeting td:nth-child(n+3) { grid-column: 2; }
+  .cms-content .racecourse-meeting table:not(.hub-table) thead { display: none; }
+  .cms-content .racecourse-meeting table:not(.hub-table) tr { display: grid; grid-template-columns: 60px 1fr; gap: 2px 10px; padding: 10px 0; border-bottom: 1px solid #e3e9ee; }
+  .cms-content .racecourse-meeting table:not(.hub-table) td { border: 0; padding: 0; }
+  .cms-content .racecourse-meeting table:not(.hub-table) td:nth-child(n+3) { grid-column: 2; }
 }
 
 /* Offer explainer card (e.g. the Betfred sign-up offer page): hero + numbered
@@ -213,11 +213,14 @@ html .page-shell:not(.with-sidebar) .cms-content p, html .page-shell:not(.with-s
   .cms-content .et-offer-hero { flex-direction: column; align-items: flex-start; }
 }
 /* Tissue Hub tips tables (Daily Top Rated, Dark Horses, racecourse pages) */
-.hub-tips td strong, .hub-tips td .hub-sub { display: block; }
-.hub-tips td .hub-sub { color: var(--et-muted); font-size: 13px; font-weight: 500; }
-.hub-tips td.hub-price strong { font-size: 16px; }
+.cms-content .table-scroll.hub-tips .hub-table { width: 100%; min-width: 0; border-collapse: collapse; font-size: 14px; line-height: 1.3; }
+.cms-content .table-scroll.hub-tips .hub-table :is(th, td) { padding: 5px 8px; text-align: left; vertical-align: middle; white-space: normal; }
+.cms-content .table-scroll.hub-tips .hub-table th { background: #17476c; color: #fff; }
+.cms-content .table-scroll.hub-tips .hub-table :is(.hub-time, .hub-price, .hub-date) { white-space: nowrap; }
+.cms-content .table-scroll.hub-tips .hub-table td.hub-price { font-weight: 700; }
+.cms-content .table-scroll.hub-tips .hub-table td.hub-people { color: var(--et-muted); font-size: 13px; }
 .hub-tips tr.hub-row-won td { background: #eaf6ee; }
-.hub-tips .hub-won, .hub-tips .hub-placed, .hub-tips .hub-lost, .hub-tips .hub-void, .hub-tips .hub-pending { display: inline-block; padding: 2px 9px; border-radius: 20px; font-size: 13px; font-weight: 800; white-space: nowrap; }
+.hub-tips .hub-won, .hub-tips .hub-placed, .hub-tips .hub-lost, .hub-tips .hub-void, .hub-tips .hub-pending { display: inline-block; padding: 1px 8px; border-radius: 20px; font-size: 12px; font-weight: 800; white-space: nowrap; }
 .hub-tips .hub-won { background: #1f7a44; color: #fff !important; }
 .hub-tips .hub-placed { background: #dff1e6; color: #1f5f38; }
 .hub-tips .hub-lost { background: #eef2f5; color: #4c5a67; }
@@ -225,19 +228,36 @@ html .page-shell:not(.with-sidebar) .cms-content p, html .page-shell:not(.with-s
 .hub-record { padding: 10px 14px; border-radius: 8px; background: #f3f7fa; }
 .hub-day { margin-top: 24px; }
 
-/* Hub tip tables and course fixtures: fit the column on phones; tips become stacked cards. */
-.cms-content .hub-tips table, .cms-content .course-fixtures table { width: 100%; min-width: 0; }
+/* Hub tip tables stay one compact table on phones: jockey and trainer are left out there,
+   and past results also leave out our price and the time. */
+.cms-content .course-fixtures table { width: 100%; min-width: 0; }
 @media (max-width: 640px) {
-  .cms-content .hub-tips thead { display: none; }
-  .cms-content .hub-tips table, .cms-content .hub-tips tbody { display: block; }
-  .cms-content .hub-tips tr { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px 12px; padding: 12px; border-bottom: 1px solid #e3e9ee; }
-  .cms-content .hub-tips tr.hub-row-won { background: #eaf6ee; }
-  .cms-content .hub-tips td, .cms-content .hub-tips tr.hub-row-won td { display: block; padding: 0; border: 0; background: none; }
-  .cms-content .hub-tips td[data-label="Selection"], .cms-content .hub-tips td[data-label="Jockey / trainer"] { grid-column: 1 / -1; }
-  .cms-content .hub-tips td[data-label="Selection"] { order: -2; }
-  .cms-content .hub-tips td[data-label="Date"], .cms-content .hub-tips td[data-label="Time"], .cms-content .hub-tips td[data-label="Course"] { order: -3; font-weight: 700; }
-  .cms-content .hub-tips td[data-label="Our price"]::before, .cms-content .hub-tips td[data-label="Forecast SP"]::before, .cms-content .hub-tips td[data-label="Result"]::before { content: attr(data-label); display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--et-muted); }
+  .cms-content .table-scroll.hub-tips .hub-table { font-size: 13px; }
+  .cms-content .table-scroll.hub-tips .hub-table :is(th, td) { padding: 5px 3px; font-size: 12px; }
+  .cms-content .table-scroll.hub-tips .hub-table td.hub-horse { min-width: 62px; overflow-wrap: anywhere; }
+  .cms-content .table-scroll.hub-results .hub-table :is(.hub-ours, .hub-time) { display: none; }
+  .cms-content .table-scroll.hub-tips .hub-table .hub-people, .cms-content .table-scroll.hub-dated .hub-table .hub-time { display: none; }
+  .cms-content .hub-tips :is(.hub-won, .hub-placed, .hub-lost, .hub-void, .hub-pending) { padding: 1px 4px; font-size: 11px; }
 }
+
+/* Treble and Lucky 15 calculator */
+.cms-content .bet-calc { margin: 20px 0; padding: 14px clamp(10px, 3vw, 16px); border: 1px solid #d5e2ea; border-radius: 8px; background: #f3f7fa; font-size: 14px; }
+.cms-content .bet-calc h2 { margin: 0 0 4px; font-size: 20px; }
+.cms-content .bet-calc p { margin: 0 0 10px; }
+.bet-calc-leg { display: grid; grid-template-columns: minmax(0, 1fr) 68px 106px; gap: 8px; align-items: center; padding: 4px 0; }
+.bet-calc-head { font-size: 12px; font-weight: 700; color: var(--et-muted); }
+.bet-calc :is(input:not([type="checkbox"]), select) { box-sizing: border-box; min-height: 36px; padding: 4px 8px; border: 1px solid #9fb2c1; border-radius: 4px; background: #fff; color: var(--et-ink); font: inherit; font-size: 16px; }
+.bet-calc-leg :is(input, select) { width: 100%; }
+.bet-calc input[aria-invalid="true"] { border-color: #b3261e; }
+.bet-calc-options { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; margin: 10px 0; font-weight: 700; }
+.bet-calc-options input[type="number"] { width: 84px; }
+.cms-content .bet-calc .bet-calc-error { color: #b3261e; font-weight: 700; }
+.cms-content .bet-calc-totals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0 0 12px; }
+.bet-calc-totals div { padding: 8px; border-radius: 6px; background: #fff; }
+.bet-calc-totals dt { font-size: 12px; color: var(--et-muted); }
+.bet-calc-totals dd { margin: 0; font-size: clamp(14px, 4.2vw, 18px); white-space: nowrap; font-weight: 800; color: var(--et-navy); }
+.cms-content .bet-calc-cta a { display: block; padding: 12px 16px; border-radius: 6px; background: var(--et-commercial); color: #fff; font-weight: 900; text-align: center; text-decoration: none; }
+.cms-content .bet-calc .bet-calc-note { margin: 0; font-size: 12px; color: var(--et-muted); }
 
 /* /racecourses: the course directory, in columns. */
 .cms-content ul.racecourse-directory { list-style: none; padding: 0; margin: 0 0 28px; columns: 3 200px; column-gap: 28px; }

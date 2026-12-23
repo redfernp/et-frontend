@@ -129,6 +129,8 @@ if (hubDarkHorses) body = replaceTipTable(body, darkHorsesHtml(hubDarkHorses, lo
 // Daily Treble, Lucky 15 and Templegate (our Top Rated under Templegate's tips).
 const hubTips = await hubTipPage(record.uri, londonToday);
 if (hubTips) body = replaceTipTable(datedHeadings(body, londonToday), hubTips);
+// The calculator has its own Betfred button, so the older "Back this at Betfred" line under the table goes.
+if (hubTips?.includes('data-bet-calc')) body = body.replace(/<p>\s*<a [^>]*\/go\/betfred[^>]*>\s*Back this at Betfred[^<]*<\/a>\s*<\/p>/i, '');
 // Competition pages (Champions League, Premier League, World Cup) keep only that competition's rows.
 const competition = bridge ? null : competitionFor(record);
 if (competition) body = filterCompetitionTables(body, competition);
@@ -228,6 +230,10 @@ guide ? <BaseLayout title={record.title} wide={true} publicPage={true} seo={seo}
   </article>
 </BaseLayout>}
 <script>
+  // Treble and Lucky 15 calculator, loaded only where there is one.
+  const calculators = document.querySelectorAll('form[data-bet-calc]');
+  if (calculators.length) import('../../lib/multiple-calculator.mjs').then(({ initMultipleCalculator }) => calculators.forEach(initMultipleCalculator));
+
   // "+" expander for Ninja tip-table columns hidden at the current width (as on the live site).
   // Date / Country / League dropdowns, as on the live site, for tables Ninja flags as filterable.
   function addFilters(table, refresh) {

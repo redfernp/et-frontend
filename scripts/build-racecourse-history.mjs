@@ -1,5 +1,5 @@
 // Past racecourse tips for the "Previous tips" accordion on each racecourse page, from the
-// tissue tracker (one top-rated horse per race). Only the selection is kept: no tissue price,
+// tissue tracker (one top-rated horse per race). Never the official race name: we have no rights to use it. Only the selection is kept: no tissue price,
 // value rating or race check (nothing shows how the picks are chosen) and no results, which
 // have no reliable feed.
 // Usage: node scripts/build-racecourse-history.mjs [path/to/top-rated-tracker.csv]
@@ -39,7 +39,7 @@ for (const line of lines) {
   if (!course || !get('Date')) continue;
   const meetings = courses[course] ??= {};
   (meetings[get('Date')] ??= []).push({
-    time: get('Time'), race: get('Race'), horse: get('Horse'), jockey: get('Jockey'), trainer: get('Trainer'),
+    time: get('Time'), horse: get('Horse'), jockey: get('Jockey'), trainer: get('Trainer'),
   });
 }
 

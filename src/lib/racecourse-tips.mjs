@@ -72,7 +72,7 @@ export function racecourseHistoryHtml(course, today, limit = 12) {
   const meetings = (history.courses[course.id] ?? []).filter((meeting) => meeting.date < today).slice(0, limit);
   if (!meetings.length) return '';
   const items = meetings.map(({ date, races }) => {
-    const rows = races.map((race) => `<tr><td data-label="Time">${escape(race.time)}</td><td data-label="Selection"><strong>${escape(race.horse)}</strong><span>${escape(race.race)}</span></td><td data-label="Jockey / trainer">${escape(race.jockey)}<span>${escape(race.trainer)}</span></td></tr>`).join('');
+    const rows = races.map((race) => `<tr><td data-label="Time">${escape(race.time)}</td><td data-label="Selection"><strong>${escape(race.horse)}</strong></td><td data-label="Jockey / trainer">${escape(race.jockey)}<span>${escape(race.trainer)}</span></td></tr>`).join('');
     return `<details class="racecourse-meeting"><summary><span>${longDate(date)}</span><span class="racecourse-meeting-count">${races.length} ${races.length === 1 ? 'selection' : 'selections'}</span></summary><div class="racecourse-meeting-body"><table><thead><tr><th scope="col">Time</th><th scope="col">Selection</th><th scope="col">Jockey / trainer</th></tr></thead><tbody>${rows}</tbody></table></div></details>`;
   }).join('');
   return `<section class="racecourse-history" aria-labelledby="racecourse-history-title"><h2 id="racecourse-history-title">Our previous ${escape(course.name)} tips</h2><p>Our selection for every race at recent ${escape(course.name)} meetings. Open a meeting to see each tip.</p>${items}</section>`;

@@ -66,7 +66,7 @@ const seo = {
       {week.selections > 0 && <p class="hub-record"><strong>Last 7 days:</strong> {recordLine(week)}.</p>}
       {pastDays.map((day) => <details class="racecourse-meeting">
         <summary><span>{longDate(day.date)}</span><span class="racecourse-meeting-count">{day.record.selections} selections, {day.record.won} won</span></summary>
-        <div class="racecourse-meeting-body" set:html={tipsTable(day.tips)} />
+        <div class="racecourse-meeting-body" set:html={tipsTable(day.tips, { showResult: true })} />
       </details>)}
     </section>}
 

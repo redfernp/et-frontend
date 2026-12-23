@@ -83,12 +83,12 @@ const toc = [
         <p>Every Top Rated tip at recent {name} meetings, and how it finished. Open a meeting to see each race.</p>
         {meetings.slice(0, 12).map(({ date, tips }) => <details class="racecourse-meeting">
           <summary><span>{longDate(date)}</span><span class="racecourse-meeting-count">{tips.length} tips, {tips.filter((tip) => tip.won === 'Y').length} won, {tips.filter((tip) => tip.placed === 'Y').length} placed</span></summary>
-          <div class="racecourse-meeting-body" set:html={tipsTable([...tips].sort((a, b) => a.time.localeCompare(b.time)), { showCourse: false })} />
+          <div class="racecourse-meeting-body" set:html={tipsTable([...tips].sort((a, b) => a.time.localeCompare(b.time)), { showCourse: false, showResult: true })} />
         </details>)}
       </>}
       {recentDarkHorses.length > 0 && <>
         <h3>Recent Dark Horses at {name}</h3>
-        <Fragment set:html={tipsTable(recentDarkHorses.map((pick) => ({ ...pick, tissue_frac: pick.tissue, forecast_frac: pick.forecast_sp })), { showCourse: false, showDate: true })} />
+        <Fragment set:html={tipsTable(recentDarkHorses.map((pick) => ({ ...pick, tissue_frac: pick.tissue, forecast_frac: pick.forecast_sp })), { showCourse: false, showDate: true, showResult: true })} />
       </>}
     </section>
 

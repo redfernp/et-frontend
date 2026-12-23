@@ -49,28 +49,32 @@ export function recordLine(record, noun = 'selections') {
 const londonDay = () => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(new Date());
 const ordinal = (n) => `${n}${[11, 12, 13].includes(n % 100) ? 'th' : ({ 1: 'st', 2: 'nd', 3: 'rd' })[n % 10] ?? 'th'}`;
 const result = (tip) => {
-  if (!tip.finish) return `<span class="hub-pending">${tip.date < londonDay() ? 'Result to come' : tip.date > londonDay() ? 'To run' : 'Runs today'}</span>`;
+  if (!tip.finish) return `<span class="hub-pending">${tip.date < londonDay() ? 'Result to come' : tip.date > londonDay() ? 'To run' : 'Today'}</span>`;
   if (tip.finish === 'Void') return '<span class="hub-void">Non-runner</span>';
   if (tip.won === 'Y') return '<span class="hub-won">Won</span>';
   if (tip.placed === 'Y') return `<span class="hub-placed">Placed ${esc(tip.finish)}</span>`;
   return `<span class="hub-lost">${/^\d+$/.test(tip.finish) ? ordinal(Number(tip.finish)) : esc(tip.finish)}</span>`;
 };
-const price = (frac, dec) => (frac ? `<strong>${esc(frac)}</strong>${dec ? `<span class="hub-sub">${Number(dec).toFixed(2)}</span>` : ''}` : '<span class="hub-sub">SP</span>');
+const price = (frac) => (frac ? esc(frac) : 'SP');
 
-/** Top-rated tips as a table: Time, Course?, Selection, Jockey / trainer, Our price, Forecast SP, Result. */
-export function tipsTable(tips, { showCourse = true, showDate = false } = {}) {
-  const head = [showDate && 'Date', 'Time', showCourse && 'Course', 'Selection', 'Jockey / trainer', 'Our price', 'Forecast SP', 'Result'].filter(Boolean);
-  const rows = tips.map((t) => `<tr${t.won === 'Y' ? ' class="hub-row-won"' : ''}>${[
-    showDate && `<td data-label="Date">${esc(shortDate(t.date))}</td>`,
-    `<td data-label="Time">${esc(t.time)}</td>`,
-    showCourse && `<td data-label="Course">${esc(t.course)}</td>`,
-    `<td data-label="Selection"><strong>${esc(t.horse)}</strong><span class="hub-sub">${esc(t.race ?? '')}</span></td>`,
-    `<td data-label="Jockey / trainer">${esc(t.jockey ?? '')}<span class="hub-sub">${esc(t.trainer ?? '')}</span></td>`,
-    `<td data-label="Our price" class="hub-price">${price(t.tissue_frac ?? t.tissue, t.tissue_decimal ?? (t.tissue_frac ? t.tissue : null))}</td>`,
-    `<td data-label="Forecast SP" class="hub-price">${price(t.forecast_frac ?? t.forecast_sp, t.forecast_sp_decimal ?? (t.forecast_frac ? t.forecast : null))}</td>`,
-    `<td data-label="Result">${result(t)}</td>`,
+/** Never show the official race name anywhere on the site: we have no rights to use it.
+ * Tips as one compact table, a line per tip, ordered by racecourse then time (newest day first when dated). Results are for past days only. */
+export function tipsTable(tips, { showCourse = true, showDate = false, showResult = false } = {}) {
+  const head = [showDate && 'Date', showCourse && 'Course', 'Time', 'Horse', 'Jockey / trainer', 'Our price', 'Forecast', showResult && 'Result'].filter(Boolean);
+  const ordered = [...tips].sort((a, b) => (showDate ? b.date.localeCompare(a.date) : 0)
+    || (a.course ?? '').localeCompare(b.course ?? '') || a.time.localeCompare(b.time));
+  const rows = ordered.map((t) => `<tr${t.won === 'Y' ? ' class="hub-row-won"' : ''}>${[
+    showDate && `<td class="hub-date">${esc(new Date(`${t.date}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' }))}</td>`,
+    showCourse && `<td>${esc((t.course ?? '').replace(/ \(AW\)$/, ''))}</td>`,
+    `<td class="hub-time">${esc(t.time)}</td>`,
+    `<td class="hub-horse"><strong>${esc(t.horse)}</strong></td>`,
+    `<td class="hub-people">${esc([t.jockey, t.trainer].filter(Boolean).join(' / '))}</td>`,
+    `<td class="hub-price hub-ours">${price(t.tissue_frac ?? t.tissue)}</td>`,
+    `<td class="hub-price">${price(t.forecast_frac ?? t.forecast_sp)}</td>`,
+    showResult && `<td>${result(t)}</td>`,
   ].filter(Boolean).join('')}</tr>`).join('');
-  return `<div class="table-scroll hub-tips"><table data-stack><thead><tr>${head.map((h) => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>`;
+  const th = (h) => `<th scope="col"${h === 'Jockey / trainer' ? ' class="hub-people"' : h === 'Our price' ? ' class="hub-ours"' : h === 'Time' ? ' class="hub-time"' : ''}>${h}</th>`;
+  return `<div class="table-scroll hub-tips${showDate ? ' hub-dated' : ''}${showResult && showCourse ? ' hub-results' : ''}"><table class="hub-table"><thead><tr>${head.map(th).join('')}</tr></thead><tbody>${rows}</tbody></table></div>`;
 }
 
 /** Racecourse page: today's (and upcoming) Top Rated tips at this course, or a no-racing note. */
@@ -93,7 +97,7 @@ export function courseHistoryHtml(feed, courseName, limit = 20) {
   }
   const items = meetings.slice(0, limit).map(({ date, tips }) => {
     const won = tips.filter((t) => t.won === 'Y').length;
-    return `<details class="racecourse-meeting"><summary><span>${esc(longDate(date))}</span><span class="racecourse-meeting-count">${tips.length} ${tips.length === 1 ? 'selection' : 'selections'}, ${won} won</span></summary><div class="racecourse-meeting-body">${tipsTable([...tips].sort((a, b) => a.time.localeCompare(b.time)), { showCourse: false })}</div></details>`;
+    return `<details class="racecourse-meeting"><summary><span>${esc(longDate(date))}</span><span class="racecourse-meeting-count">${tips.length} ${tips.length === 1 ? 'selection' : 'selections'}, ${won} won</span></summary><div class="racecourse-meeting-body">${tipsTable([...tips].sort((a, b) => a.time.localeCompare(b.time)), { showCourse: false, showResult: true })}</div></details>`;
   }).join('');
   const dh = feed.darkHorses?.length
     ? `<p class="hub-record"><strong>Dark Horses at ${esc(courseName)}:</strong> ${esc(recordLine(feed.darkHorsesRecord, 'Dark Horses'))}. <a href="/value-bet-tips-dark-horses.html">See today’s Dark Horses</a></p>` : '';
@@ -112,7 +116,7 @@ export function darkHorsesHtml(feed, today) {
     ? `<h2 class="hub-day">Today’s Dark Horses, ${esc(longDate(today))}</h2>${tipsTable(todays.map(map))}`
     : `<p class="racecourse-no-racing">Today’s Dark Horses appear here once the day’s tips are published. Here is how our recent picks did.</p>`;
   const record = feed.record?.selections ? `<p class="hub-record"><strong>Last 15 days:</strong> ${esc(recordLine(feed.record, 'Dark Horses'))}.</p>` : '';
-  return `${now}<!--hub-tips-end-->${record}${past.length ? `<h2 class="hub-day">Recent Dark Horses and results</h2>${tipsTable(past.map(map), { showDate: true })}` : ''}`;
+  return `${now}<!--hub-tips-end-->${record}${past.length ? `<h2 class="hub-day">Recent Dark Horses and results</h2>${tipsTable(past.map(map), { showDate: true, showResult: true })}` : ''}`;
 }
 
 /** Swap the first Ninja tip table (with its wrapper) for hub HTML. */
@@ -140,6 +144,26 @@ const TEMPLEGATE = '/templegates-tips.html';
 /** Pages whose WordPress tip table is replaced by the hub (racecourse pages are matched by their guide). */
 export const hubTipUris = new Set([...Object.keys(multiples), TEMPLEGATE, '/value-bet-tips-dark-horses.html']);
 
+/** Calculator with the day's picks and forecast prices filled in, then the Betfred link. */
+function calculatorHtml(picks, page) {
+  const treble = page.feed === 'daily-treble';
+  const options = [['won', 'Won'], ['placed', 'Placed'], ['lost', 'Lost'], ['nr', 'Non-runner']]
+    .map(([value, label]) => `<option value="${value}">${label}</option>`).join('');
+  const rows = picks.map((pick) => `<div class="bet-calc-leg" data-leg><span><strong>${esc(pick.horse)}</strong> ${esc(pick.time)}</span>`
+    + `<input type="text" autocomplete="off" value="${esc(pick.forecast_frac ?? '')}" aria-label="Odds for ${esc(pick.horse)}">`
+    + `<select autocomplete="off" aria-label="Result for ${esc(pick.horse)}">${options}</select></div>`).join('');
+  return `<form class="bet-calc" data-bet-calc="${treble ? 'treble' : 'lucky-15'}" autocomplete="off"><h2>${page.name} calculator</h2>`
+    + `<p>Today’s picks are filled in at their forecast prices. Change the odds, stake or results to see what the bet would return.</p>`
+    + `<div class="bet-calc-leg bet-calc-head" aria-hidden="true"><span>Horse</span><span>Odds</span><span>Result</span></div>${rows}`
+    + `<div class="bet-calc-options"><label>${treble ? 'Stake' : 'Stake per bet'} (£) <input type="number" name="stake" min="0.01" step="0.01" value="${treble ? '1.00' : '0.10'}" inputmode="decimal"></label>`
+    + `<label><input type="checkbox" name="eachway"${treble ? '' : ' checked'}> Each way</label>`
+    + `<label>Place terms <select name="terms"><option value="0.2">1/5 odds</option><option value="0.25">1/4 odds</option></select></label></div>`
+    + `<p class="bet-calc-error" data-out="error" role="alert" hidden>Enter a stake, and odds for every horse such as 11/4 or 3.75.</p>`
+    + `<dl class="bet-calc-totals" aria-live="polite"><div><dt>Total stake</dt><dd data-out="staked">-</dd></div><div><dt>Total return</dt><dd data-out="returns">-</dd></div><div><dt>Profit</dt><dd data-out="profit">-</dd></div></dl>`
+    + `<p class="bet-calc-cta"><a href="/go/betfred-horse-racing?pl=calc" rel="nofollow">Bet this ${page.bet} with Betfred</a></p>`
+    + `<p class="bet-calc-note">#Ad. 18+. GambleAware.org. A guide only: starts with every horse set to win, and leaves out bookmaker bonuses. Prices change, so check the odds and place terms before you bet.</p></form>`;
+}
+
 /** Hub HTML for one of these pages, or null when it is another page or the hub cannot be reached. */
 export async function hubTipPage(uri, today) {
   if (uri === TEMPLEGATE) {
@@ -157,13 +181,13 @@ export async function hubTipPage(uri, today) {
   const todays = feed.picks.filter((pick) => pick.date === today);
   const days = [...feed.picks.filter((pick) => pick.date < today)
     .reduce((map, pick) => map.set(pick.date, [...(map.get(pick.date) ?? []), pick]), new Map())];
-  const now = todays.length ? tipsTable(todays)
+  const now = todays.length ? tipsTable(todays) + calculatorHtml(todays, page)
     : `<p class="racecourse-no-racing">Today’s ${page.bet} appears here once the day’s tips are published. There is no ${page.bet} on days with no racing.</p>`;
   if (!days.length) return `${now}<!--hub-tips-end-->`;
   const past = days.map(([date, picks]) => {
     const won = picks.filter((pick) => pick.won === 'Y').length;
     const settled = picks.every((pick) => pick.finish);
-    return `<details class="racecourse-meeting"><summary><span>${esc(longDate(date))}</span><span class="racecourse-meeting-count">${settled ? `${won} of ${picks.length} won` : 'Results to come'}</span></summary><div class="racecourse-meeting-body">${tipsTable(picks)}</div></details>`;
+    return `<details class="racecourse-meeting"><summary><span>${esc(longDate(date))}</span><span class="racecourse-meeting-count">${settled ? `${won} of ${picks.length} won` : 'Results to come'}</span></summary><div class="racecourse-meeting-body">${tipsTable(picks, { showResult: true })}</div></details>`;
   }).join('');
   const record = feed.record.selections ? `<p class="hub-record"><strong>Last 30 days:</strong> ${esc(recordLine(feed.record))}.</p>` : '';
   return `${now}<!--hub-tips-end--><section class="racecourse-history"><h2 class="hub-day">${page.name} results</h2>${record}${past}</section>`;
