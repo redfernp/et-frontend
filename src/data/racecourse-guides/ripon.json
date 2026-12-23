@@ -1,0 +1,61 @@
+{
+  "name": "Ripon",
+  "updated": "2026-12-12",
+  "kicker": "Ripon racing tips, results and course guide",
+  "seoTitle": "Ripon Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Ripon, with results and our record, plus a guide to the sharp right-handed track, the Great St Wilfrid and the free shuttle bus.",
+  "intro": "Our Top Rated tip for every race at Ripon, Yorkshire's Garden Racecourse and home of the Great St Wilfrid, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Ripon stages Flat racing only, on a <strong>right-handed, undulating oval of about 1m5f</strong>. A sharp bend leads into a <strong>five-furlong home straight</strong>, one of the longer straights in the country, and a chute gives a separate <strong>straight six-furlong course</strong> for the sprints.",
+    "Despite that long straight, the cramped bends and the undulations in the straight make Ripon a sharp track. On good ground it is widely seen as a <strong>front-runner's course</strong>, particularly over the sprint trips.",
+    "The draw over six furlongs is often discussed, especially in big-field handicaps like the Great St Wilfrid. Some guides favour high stalls on good or faster ground, others find little in it, and rail movements can change things from meeting to meeting. Check how the early races on the day are being run before leaning on the draw."
+  ],
+  "trackFacts": [
+    ["Direction", "Right-handed"],
+    ["Shape", "Undulating oval, sharp bends"],
+    ["Circuit", "About 1m5f"],
+    ["Home straight", "5 furlongs, plus a 6f straight course"],
+    ["Racing", "Flat only, April to September"],
+    ["Suits", "Front-runners on good ground"]
+  ],
+  "bigRaces": [
+    "<strong>William Hill Great St Wilfrid Handicap</strong>, Ripon's most prestigious race, a big-field six-furlong sprint on Saturday 14 August 2027. Past winners include Pipalong (1999) and Dakota Gold (2019).",
+    "<strong>Ripon Champion Two Year Old Trophy</strong>, a Listed six-furlong race traditionally run on August Bank Holiday Monday (30 August in 2027), which Invincible Spirit won in 1999.",
+    "<strong>Go Racing in Yorkshire Summer Festival</strong> day on Saturday 17 July 2027, and <strong>Ladies' Day</strong> on Thursday 17 June 2027."
+  ],
+  "going": [
+    ["Getting there", "The course is on Boroughbridge Road, Ripon, postcode HG4 1UG. From the south, leave the A1(M) at Junction 48 and follow the brown signs for Ripon Cathedral; the course is on the left after a narrow bridge. From the north, leave at Junction 50 onto the Ripon bypass. Ripon has no railway station: the nearest are Harrogate and Thirsk (both 11 miles) and York (27 miles). Bus 36 runs every 20 minutes from Leeds via Harrogate, the 70 from Northallerton via Thirsk, and the 142 and 143 from York. A <strong>free shuttle bus</strong> runs from the coach park opposite Ripon Bus Station, starting 60 minutes before the first race, with no need to book."],
+    ["Parking", "The main car park, for the Club and Paddock enclosures, is free. Car to Course parking in the Course Enclosure, for a car with up to four adults, costs £22 in advance on standard days in 2027 (£25 on the day, more on feature days)."],
+    ["Tickets and enclosures", "There are three enclosures. The <strong>Club</strong> has a covered seated stand facing the winning post, the Club Dining Room and the St Wilfrid Bar overlooking the parade ring. The <strong>Paddock</strong> gives the parade ring, the main betting ring, bars and the Fountains Café. The <strong>Course Enclosure</strong> is by the finish line, with a bar, food and limited cover. 2027 advance prices on a standard day are £26 Club, £19 Paddock and £7 Course, rising to £29, £21 and £8 on the day; feature days cost a little more and evenings less. Advance prices switch to gate prices three days before each meeting."],
+    ["What to wear", "The Club Enclosure asks everyone to dress smartly: smart jeans and smart trainers are fine, but not T-shirts, sportswear or sports trainers, and jeans must not be ripped. The Paddock and Course enclosures have no formal dress code, though you are asked to dress with taste and decency."],
+    ["Food and drink", "In the Club, the Club Dining Room serves lunch or afternoon tea, the Garden Oasis does cakes and tea, and the St Wilfrid Bar overlooks the parade ring. In the Paddock, the Fountains Café serves home comforts and there is freshly cooked fish and chips. Picnics are allowed in the Paddock (no alcohol) and Course enclosures (up to four cans each, no glass); no barbecues anywhere. There are no cash machines on site."],
+    ["Families and accessibility", "Accompanied under-18s go free at every meeting, and the course runs several family days with free children's entertainment. Only assistance dogs are allowed in the enclosures. A limited number of accessible spaces are near the Paddock and Club entrances, a mobility buggy runs from the back of the car park, and there are ramped viewing points in the Paddock and a lift in the Club Stand. Free companion tickets are available through the Nimbus Access Card scheme."]
+  ],
+  "facts": [
+    "Ripon claims Britain's first race for women riders, in 1723. It was sponsored by Lady Judith Aislabie, who also won it.",
+    "The present course on Boroughbridge Road staged its first meeting on 6 August 1900. During the First World War, part of it became a base for the Royal Flying Corps.",
+    "The Racegoers' Club voted Ripon the Best Small Racecourse in the North in 2011, 2014 and 2015."
+  ],
+  "home": [
+    "Ripon's media rights are managed by Arena Racing Company and its racing is shown on <strong>Sky Sports Racing</strong>.",
+    "There are 16 meetings in 2027, from mid-April to late September, mostly afternoons with a handful of summer evening fixtures. Our tips go up in the morning, so you can check them before racing and then watch on Sky Sports Racing or a bookmaker's live stream. Bookmaker streams usually need a funded account or a bet on the race, so read the terms before you count on one."
+  ],
+  "fixtures": [
+    {"date": "2027-04-15", "session": "Afternoon", "note": "Season Opener"},
+    {"date": "2027-06-17", "session": "Afternoon", "note": "Ladies' Day"},
+    {"date": "2027-07-17", "session": "Afternoon", "note": "Go Racing in Yorkshire Summer Festival"},
+    {"date": "2027-08-14", "session": "Afternoon", "note": "William Hill Great St Wilfrid"},
+    {"date": "2027-08-30", "session": "Afternoon", "note": "Bank Holiday Family Day"},
+    {"date": "2027-09-25", "session": "Afternoon", "note": "Season Finale"}
+  ],
+  "fixturesSource": "https://ripon-races.co.uk/fixtures-times/",
+  "sources": [
+    ["Ripon Races FAQs", "https://ripon-races.co.uk/faqs/"],
+    ["Tickets", "https://ripon-races.co.uk/tickets/"],
+    ["Contact and directions", "https://ripon-races.co.uk/contact/"],
+    ["History", "https://ripon-races.co.uk/history/"],
+    ["Wikipedia", "https://en.wikipedia.org/wiki/Ripon_Racecourse"],
+    ["British Racecourses guide (track and draw)", "https://www.britishracecourses.org/ripon/"],
+    ["Arena Racing Company: media rights", "https://arenaracingcompany.co.uk/media-and-international"]
+  ]
+}

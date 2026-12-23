@@ -1,0 +1,136 @@
+{
+  "name": "Nottingham",
+  "updated": "2026-12-12",
+  "kicker": "Nottingham racing tips, results and course guide",
+  "seoTitle": "Nottingham Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Nottingham, with results and our record, plus a guide to the inner and outer tracks, Ladies Day and getting to Colwick Park.",
+  "intro": "Our Top Rated tip for every race at Nottingham, the Flat course at Colwick Park where Oh So Sharp won her maiden, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Nottingham is a <strong>left-handed Flat course</strong> at Colwick Park, about two miles from the city centre. Since jump racing ended in 1996 it has had two tracks, one inside the other, each about a mile and a half round: the <strong>inner course</strong> is used in spring and autumn and the <strong>outer course</strong> in high summer. The inner course has a five-furlong straight and the outer a six-furlong straight.",
+    "The turns are fairly easy and the gradients minor, but the home turn is quite sharp. That makes it a fair track that suits a well-balanced horse more than a big, long-striding one.",
+    "On the draw, course guides disagree, especially over 5f and 6f, where both low and high stalls have been said to hold an edge at different times. Treat any draw angle here with caution: horses win from all stalls."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Left-handed"
+    ],
+    [
+      "Layout",
+      "Inner and outer courses, one inside the other"
+    ],
+    [
+      "Circuit",
+      "About 1m4f"
+    ],
+    [
+      "Home straight",
+      "5f (inner), 6f (outer)"
+    ],
+    [
+      "Racing",
+      "Flat only, April to November"
+    ],
+    [
+      "Suits",
+      "Well-balanced horses"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Season Opener Raceday</strong>, Wednesday 7 April 2027.",
+    "<strong>Ladies Day</strong>, Saturday 8 May 2027, billed by the course as the biggest and most glamorous gathering in Nottingham, with a Premier Enclosure and a new Trackside Lawn Enclosure."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "The course is at Colwick Park on the east side of Nottingham. Use the A60 or A612 from the north, the A60 or A453 from the south, or the A52 from the east or west, then follow the brown signs or the yellow park and ride signs. Postcode NG2 4BE. Nottingham station is about two miles away, a 10 to 15 minute taxi ride. The number 44 bus runs from King Street in the city centre, and the Ecolink stops on Parliament Street and Collins Street. The city's park and ride is next to the racecourse."
+    ],
+    [
+      "Parking",
+      "Free, in the Car Park and Ride, with separate spaces for coaches and minibuses. Free Blue Badge spaces near the entrances are limited and first come, first served."
+    ],
+    [
+      "Tickets and enclosures",
+      "On most days there is a single <strong>General Admission</strong> enclosure, with views of the parade ring, the track and the winner's enclosure. Ladies Day adds a <strong>Premier Enclosure</strong> with a trackside VIP lawn, the Centenary Bar and the Robin Hood Bar, and, new for 2027, a Trackside Lawn Enclosure at £100 a head including food and Prosecco. Early fixtures in 2027 include £5 and £12 evening meetings. Under-18s go free with an adult on most days, up to three per adult."
+    ],
+    [
+      "What to wear",
+      "The course's only rule is to come dressed to feel your best. Fancy dress is fine if it is not offensive, but team kits are discouraged. Much of the course is uncovered, so bring layers and an umbrella."
+    ],
+    [
+      "Food and drink",
+      "The Champions Bar on the ground floor of the Grandstand is open every race day, with the Paddock Bar and Future Champions Bar on selected days. The Winning Plaice and Ann's Tea Room serve hot and cold food, and Sherwoods Restaurant is the sit-down option. The course is cashless and there is no cash machine, so bring cash if you want to bet with the bookmakers. Picnics are not allowed except on the family fun raceday."
+    ],
+    [
+      "Families and accessibility",
+      "There are accessible viewing ramps at the track and the parade ring, lifts in the Centenary and Grandstand buildings, and four accessible toilets (Radar key). Food, drink and betting for general admission are all on the ground floor. For a personal assistant ticket, email the course on the day you buy your own."
+    ]
+  ],
+  "facts": [
+    "Oh So Sharp won her maiden at Nottingham before winning the Fillies' Triple Crown, and Derby winners Slip Anchor and Oath also won maidens here.",
+    "In 1971 Stan Mellor became the first jump jockey to ride 1,000 winners, at Nottingham, on a horse called Ouzo.",
+    "The last jump race at Nottingham, before the course went Flat-only in 1996, was won by Timmy Murphy, then an apprentice, who later won the Grand National."
+  ],
+  "home": [
+    "Nottingham is a Jockey Club course, so its racing is shown on <strong>Racing TV</strong>. In 2008, while Epsom built a new stand, Nottingham staged Epsom's spring meeting, with the feature races live on BBC Television.",
+    "The season runs from April to early November, with a mix of afternoon cards and spring and summer evening meetings. Our tips go up in the morning, so you can have a look before an evening card after work. To watch away from the course, use Racing TV or a bookmaker's live stream; most bookmakers need a funded account or a bet on the race, so check the terms."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-04-07",
+      "session": "Afternoon",
+      "note": "Season Opener Raceday"
+    },
+    {
+      "date": "2027-04-14",
+      "session": "Evening",
+      "note": "£5 Evening Racing"
+    },
+    {
+      "date": "2027-04-17",
+      "session": "Evening",
+      "note": "£12 Saturday Evening Racing"
+    },
+    {
+      "date": "2027-04-25",
+      "session": "Afternoon",
+      "note": "Four-Legged Friends Raceday"
+    },
+    {
+      "date": "2027-05-08",
+      "session": "Afternoon",
+      "note": "Ladies Day"
+    }
+  ],
+  "fixturesSource": "https://www.thejockeyclub.co.uk/nottingham/the-racing/",
+  "sources": [
+    [
+      "Nottingham Racecourse FAQs (The Jockey Club)",
+      "https://www.thejockeyclub.co.uk/nottingham/visitor-info/faqs/"
+    ],
+    [
+      "Directions and parking",
+      "https://www.thejockeyclub.co.uk/nottingham/visitor-info/directions-and-parking/"
+    ],
+    [
+      "Enclosures",
+      "https://www.thejockeyclub.co.uk/nottingham/plan-your-day/enclosures/"
+    ],
+    [
+      "Ladies Day 2027",
+      "https://www.thejockeyclub.co.uk/nottingham/events-tickets/ladies-day/"
+    ],
+    [
+      "Nottingham history",
+      "https://www.thejockeyclub.co.uk/nottingham/about/history/"
+    ],
+    [
+      "British Racecourses guide",
+      "https://www.britishracecourses.org/nottingham/"
+    ],
+    [
+      "Wikipedia: Nottingham Racecourse",
+      "https://en.wikipedia.org/wiki/Nottingham_Racecourse"
+    ]
+  ]
+}

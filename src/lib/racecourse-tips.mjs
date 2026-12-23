@@ -1,6 +1,8 @@
 import { parseDocument, DomUtils } from 'htmlparser2';
 import { render } from 'dom-serializer';
+import { readdirSync, readFileSync } from 'node:fs';
 import history from '../data/racecourse-history.json' with { type: 'json' };
+import fixtures from '../data/racecourse-fixtures.json' with { type: 'json' };
 
 // Racecourse tips pages: /racecourses/kempton-racing-tips, plus a few at the top level
 // (/ascot-racing-tips). The slug names the course; a few differ from the tracker's course ID.
@@ -8,6 +10,28 @@ const courseIds = { 'chelmsford-city': 'chelmsford', 'hamilton-park': 'hamilton'
 const squash = (value) => value.toLowerCase().replace(/\(aw\)/g, '').replace(/[^a-z]/g, '');
 const text = (node) => DomUtils.textContent(node).replace(/\s+/g, ' ').trim();
 const escape = (value) => String(value).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+
+const slugFor = (id) => Object.keys(courseIds).find((slug) => courseIds[slug] === id) ?? id;
+
+// Course guides, one per file: src/data/racecourse-guides/{tracker course id}.json. Read from
+// disk (builds run from the project root) so the page, the sitemap and the launch checks agree.
+let guides;
+export function racecourseGuides() {
+  const dir = 'src/data/racecourse-guides';
+  return guides ??= Object.fromEntries(readdirSync(dir).filter((file) => file.endsWith('.json'))
+    .map((file) => [file.replace(/\.json$/, ''), JSON.parse(readFileSync(`${dir}/${file}`, 'utf8'))]));
+}
+
+// A course with a guide but no WordPress page still gets its page, /racecourses/{slug}-racing-tips,
+// built from the guide and the tracker alone.
+export function guideOnlyRacecourseRecords(records) {
+  const covered = new Set(records.map(racecourseFor).filter(Boolean).map((course) => course.id));
+  return Object.entries(racecourseGuides()).filter(([id]) => !covered.has(id)).map(([id, guide]) => ({
+    kind: 'pages', guideOnly: true, databaseId: `racecourse-${id}`, uri: `/racecourses/${slugFor(id)}-racing-tips`,
+    title: `${guide.name} Racing Tips`, content: '', status: 'publish', date: `${guide.updated}T09:00:00`, modified: `${guide.updated}T09:00:00`,
+    seo: { title: guide.seoTitle, metaDesc: guide.seoDescription },
+  }));
+}
 
 export function racecourseFor(record) {
   const match = record.kind === 'pages' && record.uri.match(/^\/(?:racecourses\/)?([a-z-]+)-racing-tips$/);
@@ -52,4 +76,17 @@ export function racecourseHistoryHtml(course, today, limit = 12) {
     return `<details class="racecourse-meeting"><summary><span>${longDate(date)}</span><span class="racecourse-meeting-count">${races.length} ${races.length === 1 ? 'selection' : 'selections'}</span></summary><div class="racecourse-meeting-body"><table><thead><tr><th scope="col">Time</th><th scope="col">Selection</th><th scope="col">Jockey / trainer</th></tr></thead><tbody>${rows}</tbody></table></div></details>`;
   }).join('');
   return `<section class="racecourse-history" aria-labelledby="racecourse-history-title"><h2 id="racecourse-history-title">Our previous ${escape(course.name)} tips</h2><p>Our selection for every race at recent ${escape(course.name)} meetings. Open a meeting to see each tip.</p>${items}</section>`;
+}
+
+// /racecourses: every course page, built from the routes, so a new course page is listed the day
+// it is built. Britain and Ireland follow the official fixture lists (Northern Ireland is with HRI).
+export function racecourseDirectoryHtml(records) {
+  const guideFor = racecourseGuides();
+  const courses = records.map((record) => ({ record, course: racecourseFor(record) })).filter(({ course }) => course)
+    .map(({ record, course }) => ({ uri: record.uri, id: course.id, name: guideFor[course.id]?.name ?? course.name }))
+    .sort((a, b) => a.name.replace(/^The /, '').localeCompare(b.name.replace(/^The /, '')));
+  const list = (items) => `<ul class="racecourse-directory">${items.map((c) => `<li><a href="${c.uri}">${escape(c.name)} tips</a></li>`).join('')}</ul>`;
+  const irish = new Set(fixtures.ireland);
+  return `<p>Every course we tip, with our Top Rated tip for each race on race days, our results there and a guide to the course: how it rides, getting there and watching from home.</p>`
+    + `<h2>Britain</h2>${list(courses.filter((c) => !irish.has(c.id)))}<h2>Ireland</h2>${list(courses.filter((c) => irish.has(c.id)))}`;
 }

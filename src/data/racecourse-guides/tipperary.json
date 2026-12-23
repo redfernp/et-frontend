@@ -1,0 +1,118 @@
+{
+  "name": "Tipperary",
+  "updated": "2026-12-12",
+  "kicker": "Tipperary racing tips, results and course guide",
+  "seoTitle": "Tipperary Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Tipperary, with results, plus a guide to the new all-weather track opening in October 2027, the station next door and more.",
+  "intro": "Our Top Rated tip for every race at Tipperary, the Limerick Junction course being rebuilt as Ireland's second all-weather track, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Tipperary is <strong>closed until October 2027</strong> while Horse Racing Ireland, which owns it, builds an <strong>all-weather track</strong> there, the second in Ireland after Dundalk. The first meeting on the new surface is scheduled for <strong>Saturday 23 October 2027</strong>, with nine fixtures in 2027.",
+    "Before the rebuild, Tipperary was a <strong>left-handed, flat track of about 1m2f</strong>, with a 5f sprint course joining the main track at the start of the straight, and it staged both Flat and jump racing from spring to autumn.",
+    "The layout, surface and lighting of the new all-weather track have not been published in the sources we checked, so we are not guessing how it will ride. Once it opens, early results will show what suits it, and we will update this guide."
+  ],
+  "trackFacts": [
+    [
+      "Status",
+      "Closed for rebuild until October 2027"
+    ],
+    [
+      "New track",
+      "All-weather, Ireland's second after Dundalk"
+    ],
+    [
+      "Old turf course",
+      "Left-handed, flat, about 1m2f"
+    ],
+    [
+      "Sprint course",
+      "5f, joining at the start of the straight"
+    ],
+    [
+      "2027 fixtures",
+      "Nine, from 23 October"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Opening all-weather meeting</strong> on Saturday 23 October 2027, the first of nine fixtures between October and December 2027.",
+    "Before the rebuild, the course's biggest day was <strong>Super Sunday</strong> on the first Sunday of October, the only meeting to stage Graded jump races and a Group race on the Flat on the same card."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "The course is on the main Limerick to Waterford road (N24), 2 miles from Tipperary town. The course says it is the only racecourse in Ireland next to a railway station: Limerick Junction station is a five-minute walk away. Bus Éireann also serves the area."
+    ],
+    [
+      "Parking",
+      "Free on site, with a limited number of disabled spaces close to the main entrance."
+    ],
+    [
+      "Tickets and enclosures",
+      "These details describe the course before the rebuild, so check the website nearer reopening. A General Enclosure ticket covered the whole course, including the Istabraq Bar and both grandstands, with student, OAP and online prices. Under-18s got in free with a paying adult. Gates opened about 90 minutes before the first race."
+    ],
+    [
+      "Food and drink",
+      "You cannot bring your own food or drink. Before the rebuild there was the Istabraq Bar, a self-service restaurant and the High Chaparral Room, a first-floor restaurant in the Limerick stand overlooking the parade ring, the home straight and the Silvermine Mountains."
+    ],
+    [
+      "Families and accessibility",
+      "Before the rebuild there was accessible entry and toilets, a wheelchair viewing area in front of the parade ring, and the Istabraq Bar, self-service restaurant and betting facilities on the ground floor. The High Chaparral restaurant and the Members Bar had no disabled access."
+    ]
+  ],
+  "facts": [
+    "The first recorded Tipperary meeting was on 27 March 1848, at the Barronstown course.",
+    "Racing moved to the present site in September 1916, and the course was called Limerick Junction until it was renamed Tipperary in 1986.",
+    "Tipperary's Super Sunday was the only meeting in Ireland to stage Graded jump races and a Group race on the Flat on the same card."
+  ],
+  "home": [
+    "When racing returns, Tipperary will be shown on <strong>Racing TV</strong>, which broadcasts every Irish meeting in Ireland and the UK.",
+    "All nine 2027 fixtures on the official list are evening meetings, between Saturday 23 October and Tuesday 21 December 2027. You can watch on Racing TV or through a bookmaker's live stream; bookmakers usually ask for a funded account or a bet on the race, so check the terms first."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-10-23",
+      "session": "Evening",
+      "note": "First all-weather meeting"
+    },
+    {
+      "date": "2027-11-10",
+      "session": "Evening",
+      "note": "All-weather"
+    },
+    {
+      "date": "2027-11-15",
+      "session": "Evening",
+      "note": "All-weather"
+    }
+  ],
+  "fixturesSource": "https://www.tipperaryraces.ie/upcoming-meetings",
+  "sources": [
+    [
+      "Tipperary Racecourse",
+      "https://www.tipperaryraces.ie/"
+    ],
+    [
+      "About Tipperary Racecourse",
+      "https://www.tipperaryraces.ie/about-us"
+    ],
+    [
+      "Directions and parking",
+      "https://www.tipperaryraces.ie/directions-and-parking"
+    ],
+    [
+      "FAQ",
+      "https://www.tipperaryraces.ie/faq"
+    ],
+    [
+      "Ticket types and hospitality",
+      "https://www.tipperaryraces.ie/ticket-types-and-hospitality"
+    ],
+    [
+      "2027 fixtures and Tipperary opening (Irish Examiner)",
+      "https://www.irishexaminer.com/sport/racing/arid-41915482.html"
+    ],
+    [
+      "Tipperary Racecourse (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Tipperary_Racecourse"
+    ]
+  ]
+}

@@ -7,7 +7,8 @@ import { parseDocument, DomUtils } from 'htmlparser2';
 import { robotsFor, authorPageSeo } from '../src/lib/launch-content.mjs';
 import { verifiedLegacyRedirects } from '../src/lib/legacy-redirects.mjs';
 import { workerArchiveRedirects } from '../src/lib/archive-redirects.mjs';
-import { racecourseFor, filterCourseTable } from '../src/lib/racecourse-tips.mjs';
+import { racecourseFor, filterCourseTable, racecourseGuides } from '../src/lib/racecourse-tips.mjs';
+import { hubTipUris } from '../src/lib/tissue-hub.mjs';
 import { competitionFor, filterCompetitionTables } from '../src/lib/league-tips.mjs';
 const source = JSON.parse(await readFile('outputs/launch-source.json', 'utf8'));
 const origin = process.argv.find(arg=>arg.startsWith('--origin='))?.slice('--origin='.length);
@@ -77,7 +78,9 @@ async function inspect(record) {
   // Racecourse pages show only their own course's rows from the daily tips table, by design.
   const course = racecourseFor(record);
   const competition = competitionFor(record);
-  const filtered = course ? filterCourseTable(record.content || '', course) : competition ? filterCompetitionTables(record.content || '', competition) : record.content || '';
+  // Course pages with a guide use the racecourse template: tips come from the tracker, not WordPress tables.
+  const guidePage = course && racecourseGuides()[course.id];
+  const filtered = guidePage || hubTipUris.has(record.uri) ? '' : course ? filterCourseTable(record.content || '', course) : competition ? filterCompetitionTables(record.content || '', competition) : record.content || '';
   const sourceTables = elements(parseDocument(filtered), 'table').filter(node => /ninja/i.test(JSON.stringify(node.attribs)));
   for (const table of sourceTables) {
     const built = elements(doc, 'table').find(node => node.attribs.id === table.attribs.id);
@@ -92,6 +95,8 @@ async function inspect(record) {
   const canonical = elements(doc, 'link').find(node => node.attribs.rel === 'canonical')?.attribs.href ?? '';
   const actual = { title: text(elements(doc, 'title')[0]), description: meta.description ?? '', canonical, robots: meta.robots };
   const expected = { title: record.seo?.title || text(parseDocument(record.title)), description: record.seo?.metaDesc || '', canonical: canonicalFor(record), robots: robotsFor(record), ...authorPageSeo(record) };
+  // Course pages with a guide take their title and description from it.
+  if (guidePage) Object.assign(expected, { title: guidePage.seoTitle, description: guidePage.seoDescription });
   for (const field of Object.keys(expected)) if (actual[field] !== expected[field]) failures.push({ path: record.uri, field, expected: expected[field], actual: actual[field] });
   const sitemapPath = new URL(record.uri, 'https://www.everytip.co.uk').href.replaceAll('&', '&amp;');
   const included = sitemap.includes(`<loc>${sitemapPath}</loc>`);

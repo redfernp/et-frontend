@@ -1,0 +1,132 @@
+{
+  "name": "Wincanton",
+  "updated": "2026-12-12",
+  "kicker": "Wincanton racing tips, results and course guide",
+  "seoTitle": "Wincanton Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Wincanton today, with results, plus a guide to the Kingwell Hurdle, Boxing Day racing and the free raceday buses.",
+  "intro": "Our Top Rated tip for every race at Wincanton, the Somerset jumps course whose Kingwell Hurdle is a recognised Champion Hurdle trial, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Wincanton is a <strong>right-handed jumps course</strong> with a circuit of about 1m3f. The Racing Post describes it as mainly flat and a fair test, and the course calls itself a safe and fair galloping track.",
+    "A fair, galloping track tends to reward a sound jumper with a good cruising speed rather than a specialist, and the course says it is close to many of the leading jumps trainers, so it often attracts better-quality horses than its size suggests. Form from other right-handed tracks is worth a look when a horse has a clear preference for going that way round.",
+    "The season runs from October to May, with 17 fixtures. Most of the racing is in winter and early spring, so be ready for soft ground."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Right-handed"
+    ],
+    [
+      "Shape",
+      "Oval, mainly flat"
+    ],
+    [
+      "Circuit",
+      "About 1m3f"
+    ],
+    [
+      "Fixtures",
+      "17 a season"
+    ],
+    [
+      "Racing",
+      "Jumps only, October to May"
+    ],
+    [
+      "Character",
+      "Fair, galloping test"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Kingwell Hurdle</strong> (Grade 2, 2m), a trial for the Champion Hurdle at Cheltenham. In 2027 Kingwell Hurdle Day is on <strong>Saturday 20 February</strong>.",
+    "<strong>Fitzdares Boxing Day Racing</strong> on Saturday 26 December 2026, a family favourite that includes the Lord Stalbridge Memorial Handicap Chase.",
+    "<strong>Badger Beers Chase Day</strong> in November, built around a handicap chase first run in 1962."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "The nearest station is Templecombe, on the London Waterloo to Exeter line, and a free raceday bus meets trains before racing and takes you back afterwards; check the fixture page for times. Castle Cary (about 8 miles), Bruton (about 4 miles) and Gillingham (about 9 miles) are other options, and the course says every raceday has a complimentary bus from local stations. By car, the course is on the B3081 between Wincanton and Bruton, just off the A303. Postcode BA9 8BJ."
+    ],
+    [
+      "Parking",
+      "Free at every meeting, with spaces for disabled drivers in all car parks. Parking is on grass, and traffic can build up at peak times, so arrive early for the big meetings."
+    ],
+    [
+      "Tickets and enclosures",
+      "There are three enclosures: Premier and Grandstand, both with views of the parade ring, and the Course Enclosure, which does not have parade ring access. Upcoming racedays start at £13 for Boxing Day 2026 and £20 for Kingwell Hurdle Day 2027 (general admission), and Premier on Boxing Day is already sold out. Under-18s go free with an adult on most racedays, up to three per adult."
+    ],
+    [
+      "What to wear",
+      "There is no formal dress code; the course publishes style ideas rather than rules. It is an exposed country course and most fixtures are in winter, so a warm coat and sturdy shoes are sensible."
+    ],
+    [
+      "Food and drink",
+      "There are restaurants and bars on site, and the Chasers Restaurant offers hospitality packages. The course is cashless apart from the on-course bookmakers, and there is no cash machine, though the Tote offers cash back with a bet. Outside food and drink are not allowed in the main enclosure and stands, except baby food and for medical needs; on Boxing Day picnics are allowed in the Course Enclosure only."
+    ],
+    [
+      "Families and accessibility",
+      "Dogs are welcome on a lead at all fixtures (not in hospitality, and only in the Course Enclosure on Boxing Day). Under-15s must stay with their adult. There is an elevated viewing platform by the winning post in the Premier Enclosure, wheelchair space in the Hatherleigh Viewing Area, a raised viewing area in the Grandstand Enclosure and lifts to all restaurants and boxes. A free personal assistant ticket is available; phone the course on the day you buy your ticket."
+    ]
+  ],
+  "facts": [
+    "Wincanton's first meeting was held at Hatherleigh Farm on 1 August 1867. Racing moved to the present course at Kingwell Farm in 1927.",
+    "In 1966 Wincanton became the second racecourse, after Cheltenham, to join what is now Jockey Club Racecourses.",
+    "Golden Ace won the 2025 Kingwell Hurdle and went on to win the Champion Hurdle at Cheltenham the following month."
+  ],
+  "home": [
+    "Wincanton is a Jockey Club course, so its racing is shown on <strong>Racing TV</strong>.",
+    "Racing at Wincanton is in the afternoon, from late October to April, and the course races on Boxing Day each year. Have a look at our tips above before the first race, then watch on Racing TV or through a bookmaker's live stream. Bookmaker streams usually need a funded account or a bet on the race, so check the terms."
+  ],
+  "fixtures": [
+    {
+      "date": "2026-12-13",
+      "session": "Afternoon",
+      "note": "Christmas Jumper Raceday"
+    },
+    {
+      "date": "2026-12-26",
+      "session": "Afternoon",
+      "note": "Fitzdares Boxing Day Racing"
+    },
+    {
+      "date": "2027-01-21",
+      "session": "Afternoon",
+      "note": "Somerset National Raceday"
+    },
+    {
+      "date": "2027-02-20",
+      "session": "Afternoon",
+      "note": "Kingwell Hurdle Day"
+    }
+  ],
+  "fixturesSource": "https://www.thejockeyclub.co.uk/wincanton/the-racing/",
+  "sources": [
+    [
+      "Wincanton Racecourse (The Jockey Club)",
+      "https://www.thejockeyclub.co.uk/wincanton/the-racing/"
+    ],
+    [
+      "Kingwell Hurdle Day",
+      "https://www.thejockeyclub.co.uk/wincanton/events-tickets/kingwell-hurdle-day"
+    ],
+    [
+      "Transport options",
+      "https://www.thejockeyclub.co.uk/wincanton/visitor-info/transport-options/"
+    ],
+    [
+      "Directions and parking",
+      "https://www.thejockeyclub.co.uk/wincanton/visitor-info/directions-and-parking/"
+    ],
+    [
+      "FAQs",
+      "https://www.thejockeyclub.co.uk/wincanton/visitor-info/faqs/"
+    ],
+    [
+      "History",
+      "https://www.thejockeyclub.co.uk/wincanton/about/history/"
+    ],
+    [
+      "Racing Post course map",
+      "https://www.racingpost.com/profile/course/90/wincanton/course-map/"
+    ]
+  ]
+}

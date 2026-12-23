@@ -1,0 +1,153 @@
+{
+  "name": "Southwell",
+  "updated": "2026-12-12",
+  "kicker": "Southwell racing tips, results and course guide",
+  "seoTitle": "Southwell Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Southwell today, with results, plus a guide to the Tapeta track, the station by the course, picnics and watching from home.",
+  "intro": "Our Top Rated tip for every race at Southwell, the Nottinghamshire course with its own station next door, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Southwell is mainly an <strong>all-weather Flat course</strong>, and it also stages jump racing on turf. The all-weather track is a <strong>left-handed oval of about 1m2f on Tapeta</strong>, with a home straight of about three furlongs, and it is floodlit.",
+    "The Tapeta surface replaced the old Fibresand in December 2021, and it came through the Storm Babet floods of October 2023 well enough for racing to resume within weeks. That matters for form study: Fibresand was a deep, slow surface with its own specialists, so results from before late 2021 are a poor guide to how a horse handles the track now.",
+    "Sprints over 5f are run on a straight course rather than round a bend. On the jumps cards the going on the turf comes into play, so check the going report and look for form on similar ground."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Left-handed"
+    ],
+    [
+      "Surface",
+      "Tapeta (since December 2021), floodlit"
+    ],
+    [
+      "Circuit",
+      "About 1m2f oval"
+    ],
+    [
+      "Home straight",
+      "About 3 furlongs"
+    ],
+    [
+      "Sprints",
+      "5f on a straight course"
+    ],
+    [
+      "Racing",
+      "Flat (all-weather) and jumps (turf)"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Churchill Stakes</strong> (Listed, about 1m3f) and <strong>Golden Rose Stakes</strong> (Listed, 6f), both all-weather races in November.",
+    "<strong>New Year's Day Raceday</strong> on Friday 1 January 2027, an afternoon of all-weather Flat racing.",
+    "<strong>Easter Sunday Family Festival Raceday</strong> on 28 March 2027 and <strong>Ladies Day</strong> on Sunday 15 August 2027."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "Rolleston station, on the Nottingham to Newark and Lincoln line, is right next to the course, and extra trains call there on race days to fit the race times; not every weekday service stops, so check before you travel. From Nottingham, bus 26 runs to Southwell, about two miles from the course. By car, use the A46 and A617 from the M1 or the A1 at Newark, then Racecourse Road; the sat-nav postcode is NG25 0FT. On Sundays and at floodlit meetings you cannot use Occupation Lane and Station Road in Rolleston, so follow the yellow diversion signs."
+    ],
+    [
+      "Parking",
+      "There is on-site parking, with accessible spaces in car parks A and B and allocated coach parking (coach drivers get in free)."
+    ],
+    [
+      "Tickets and enclosures",
+      "General admission is the Grandstand enclosure, which covers the pre-parade ring, parade ring and all the public bars, food outlets and betting. For dining, the Seasons Restaurant and Minster Suite are on the first floor. Book online for the cheapest prices. Children 17 and under go free with an adult, up to three per adult."
+    ],
+    [
+      "What to wear",
+      "Casual: the only rules are no sports team shirts and no offensive fancy dress. Smart jeans and a collared shirt are suggested in the restaurant areas. Dress for the weather, as most of the day is outdoors."
+    ],
+    [
+      "Food and drink",
+      "Unusually, you can bring a picnic on any race day and eat it in the outdoor areas, though not alcohol, glass or metal knives. Free drinking water is available at the bars. The site is cashless with no cash machines, but the bookmakers and britbet take cash."
+    ],
+    [
+      "Families and accessibility",
+      "The whole ground floor, including the Grandstand enclosure, is accessible, with lifts to the first floor. There are wheelchair viewing ramps by the track near the winning post and over the parade ring, accessible toilets in the betting hall and food court, and free entry for a personal assistant with proof of need."
+    ]
+  ],
+  "facts": [
+    "When Doncaster was closed for redevelopment in 2007, Southwell staged the Great Yorkshire Chase.",
+    "Southwell switched from Fibresand to Tapeta in December 2021, ending the Fibresand era that made its all-weather track unlike any other in Britain.",
+    "Jockey Hayley Turner grew up locally and had her first racing job with a trainer based next to the track."
+  ],
+  "home": [
+    "Southwell is part of Arena Racing Company, so every meeting is live on <strong>Sky Sports Racing</strong>, and the course points to Sky Sports for replays.",
+    "There is racing here through most of the year: afternoon cards in winter, often running into the floodlights, plus evening meetings. Check our tips before the first race and follow the action on TV or a bookmaker's live stream. Most bookmakers only let you stream if your account is funded or you have a bet on the race, so check the conditions first."
+  ],
+  "fixtures": [
+    {
+      "date": "2026-12-13",
+      "session": "Afternoon",
+      "note": "Christmas Jumper Raceday (Jumps)"
+    },
+    {
+      "date": "2026-12-16",
+      "session": "Afternoon",
+      "note": "All-weather"
+    },
+    {
+      "date": "2026-12-18",
+      "session": "Afternoon",
+      "note": "Christmas Party Raceday (All-weather)"
+    },
+    {
+      "date": "2026-12-28",
+      "session": "Twilight",
+      "note": "All-weather"
+    },
+    {
+      "date": "2027-01-01",
+      "session": "Afternoon",
+      "note": "New Year's Day Raceday (All-weather)"
+    },
+    {
+      "date": "2027-01-02",
+      "session": "Floodlit evening"
+    },
+    {
+      "date": "2027-01-05",
+      "session": "Afternoon"
+    },
+    {
+      "date": "2027-01-07",
+      "session": "Afternoon"
+    }
+  ],
+  "fixturesSource": "https://www.southwell-racecourse.co.uk/whats-on",
+  "sources": [
+    [
+      "Southwell Racecourse: getting here",
+      "https://www.southwell-racecourse.co.uk/raceday-experience/get-here"
+    ],
+    [
+      "FAQs",
+      "https://www.southwell-racecourse.co.uk/raceday-experience/faqs"
+    ],
+    [
+      "All-Weather Championships at Southwell",
+      "https://www.southwell-racecourse.co.uk/racing-highlights/all-weather-championships"
+    ],
+    [
+      "Southwell 2027 fixture list (PDF)",
+      "https://www.southwell-racecourse.co.uk/downloads/Southwell%20Racecourse%202027%20Fixtures.pdf"
+    ],
+    [
+      "Racing Post course profile",
+      "https://www.racingpost.com/profile/course/394/southwell-aw/course-map/"
+    ],
+    [
+      "Wikipedia: Southwell Racecourse",
+      "https://en.wikipedia.org/wiki/Southwell_Racecourse"
+    ],
+    [
+      "British Racecourses guide",
+      "https://www.britishracecourses.org/southwell/"
+    ],
+    [
+      "Racing Post: Southwell to race again after storm damage",
+      "https://www.racingpost.com/news/britain/storm-damaged-southwell-to-stage-racing-again-next-friday-after-coming-through-trials-meeting-a5xuj4H1xn71/"
+    ]
+  ]
+}

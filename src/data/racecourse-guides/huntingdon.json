@@ -1,0 +1,132 @@
+{
+  "name": "Huntingdon",
+  "updated": "2026-12-12",
+  "kicker": "Huntingdon racing tips, results and course guide",
+  "seoTitle": "Huntingdon Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Huntingdon, with results and our record, plus a guide to the flat, fast track, the Peterborough Chase and getting there.",
+  "intro": "Our Top Rated tip for every race at Huntingdon, the flat, right-handed jumps track just off the A14 that stages the Peterborough Chase, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Huntingdon is a <strong>right-handed oval of about 1m3f</strong> that stages jump racing only. The Jockey Club describes it as flat, with no undulations. There are nine fences a circuit on the chase course, with an open ditch in front of the grandstand, and five flights a circuit on the hurdles course. The water jump was removed in 2008.",
+    "With easy bends and no hills, course guides describe it as a fast track that favours speed over stamina. Horses with Flat form or plenty of tactical pace tend to be seen to best effect, and a horse that needs a slog in the mud may find things happen too quickly here.",
+    "Keep an eye on the going in midwinter, though. The course sits on the floodplain of Alconbury Brook and has lost meetings to flooding, so after heavy rain it can ride softer than its fast reputation suggests."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Right-handed"
+    ],
+    [
+      "Shape",
+      "Flat oval, easy bends"
+    ],
+    [
+      "Circuit",
+      "About 1m3f"
+    ],
+    [
+      "Fences",
+      "Nine per circuit, open ditch in front of the stands"
+    ],
+    [
+      "Racing",
+      "Jumps only, October to May"
+    ],
+    [
+      "Suits",
+      "Speed and tactical pace"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Sky Bet Peterborough Chase</strong> (Grade 2, about 2m4f), the course's biggest race, run in early December. Past winners include One Man, Best Mate and Edredon Bleu.",
+    "<strong>Sidney Banks Memorial Novices' Hurdle</strong> (Listed, about 2m3½f), run each February.",
+    "<strong>Festive Fiver Fixture</strong> on Monday 21 December 2026, with tickets from £5, and the <strong>£10 Beat the Blues Raceday</strong> on Monday 4 January 2027."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "The racecourse is on Thrapston Road at Brampton, a short distance from the A1/A14 Brampton Hut interchange: take the B1514 turn-off from the A141. It is about 20 miles north-west of Cambridge via the A14 and about 22 miles south of Peterborough via the A1. The course warns that local roads have changed, so make sure your sat-nav is up to date. Postcode PE28 4NL. The nearest station is Huntingdon, on the line from London King's Cross, about 2.5 miles away. The station shuttle bus is not running, so book a taxi."
+    ],
+    [
+      "Parking",
+      "Free. Blue Badge spaces are outside the main entrances and in the annual members' car park."
+    ],
+    [
+      "Tickets and enclosures",
+      "There is one main enclosure, which gives access to all public facilities, bars and food outlets. Prices vary by fixture: the Festive Fiver on 21 December 2026 and the Fiver Friday on 15 January 2027 start at £5, the Beat the Blues Raceday on 4 January 2027 at £10, and standard afternoon meetings at £14. Under-18s go free at most fixtures with an adult, up to three per adult."
+    ],
+    [
+      "What to wear",
+      "There is no formal dress code; the course simply advises dressing for the weather, which on a flat, open site in winter means warm layers. Restaurant and hospitality guests should dress smart casual, without ripped denim or trainers."
+    ],
+    [
+      "Food and drink",
+      "The Peterborough Chase Restaurant offers a three-course meal and afternoon tea package. Otherwise there is Sharps Bar, Bevans bar and a range of food outlets. The course is cashless, but the Tote and on-course bookmakers take cash and there is no cash machine on site, so bring some if you want a bet. Outside food and drink are not allowed, and picnics are only permitted on Bank Holiday feature days."
+    ],
+    [
+      "Families and accessibility",
+      "Well-behaved dogs are welcome, though not in hospitality areas, public bars or the parade ring. There are elevated viewing platforms on the front lawn and overlooking the parade ring, and baby changing on the first floor of the Goodliff stand. A ticket for a personal assistant is free, but you need to phone the course on the day you buy your own ticket."
+    ]
+  ],
+  "facts": [
+    "Racing at Huntingdon began at an Easter meeting in 1886, opening with a three-mile steeplechase won by a horse called Catherine The Great.",
+    "Edredon Bleu won the Peterborough Chase four years running, from 1998 to 2001. His trainer Henrietta Knight won the race eight times in all, including with Best Mate in 2002.",
+    "Part of the course is a Site of Special Scientific Interest, home to the largest population of green-winged orchids in the UK."
+  ],
+  "home": [
+    "Huntingdon is a Jockey Club course, so its meetings are shown on <strong>Racing TV</strong>. The big day of the season, the Peterborough Chase in December, has had <strong>ITV</strong> coverage, as it did on 6 December 2026.",
+    "Racing here is in the afternoon, from October to May, with a handful of weekend and Bank Holiday dates and one spring evening meeting. Our tips go up in the morning, so you can check them before the first race and follow the card on TV or a bookmaker's live stream. Most bookmakers need a funded account or a bet on the race before they let you watch, so read the terms first."
+  ],
+  "fixtures": [
+    {
+      "date": "2026-12-21",
+      "session": "Afternoon",
+      "note": "Festive Fiver Fixture"
+    },
+    {
+      "date": "2027-01-04",
+      "session": "Afternoon",
+      "note": "£10 Beat the Blues Raceday"
+    },
+    {
+      "date": "2027-01-15",
+      "session": "Afternoon",
+      "note": "Fiver Friday Raceday"
+    },
+    {
+      "date": "2027-02-12",
+      "session": "Afternoon",
+      "note": "Weatherbys Hearts & Horses Raceday"
+    }
+  ],
+  "fixturesSource": "https://www.thejockeyclub.co.uk/huntingdon/the-racing/",
+  "sources": [
+    [
+      "Huntingdon Racecourse FAQs (The Jockey Club)",
+      "https://www.thejockeyclub.co.uk/huntingdon/visitor-info/faqs/"
+    ],
+    [
+      "Directions and parking",
+      "https://www.thejockeyclub.co.uk/huntingdon/visitor-info/directions-and-parking/"
+    ],
+    [
+      "Racecourse map and track",
+      "https://www.thejockeyclub.co.uk/huntingdon/plan-your-day/racecourse-map/"
+    ],
+    [
+      "Huntingdon history",
+      "https://www.thejockeyclub.co.uk/huntingdon/about/history/"
+    ],
+    [
+      "Peterborough Chase previous winners",
+      "https://www.thejockeyclub.co.uk/huntingdon/events-tickets/peterborough-chase/previous-winners/"
+    ],
+    [
+      "British Racecourses guide",
+      "https://www.britishracecourses.org/huntingdon/"
+    ],
+    [
+      "Wikipedia: Huntingdon Racecourse",
+      "https://en.wikipedia.org/wiki/Huntingdon_Racecourse"
+    ]
+  ]
+}

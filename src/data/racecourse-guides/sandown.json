@@ -1,0 +1,144 @@
+{
+  "name": "Sandown",
+  "updated": "2026-12-12",
+  "kicker": "Sandown Park racing tips, results and course guide",
+  "seoTitle": "Sandown Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Sandown today, with results and our Sandown record, plus a guide to the uphill finish, the Railway fences and parking.",
+  "intro": "Our Top Rated tip for every race at Sandown Park, with the result of every past tip, plus a guide to the Railway fences and the uphill finish for racegoers and home viewers.",
+  "track": [
+    "Sandown is a <strong>right-handed oval of about 1m5f</strong>, used for both Flat and jump racing, with a <strong>stiff uphill run-in of about 4 furlongs</strong>. It is essentially a galloping track, and the climb to the line finds out any horse that does not truly stay. A separate 5f sprint course runs diagonally across the middle, and it climbs too.",
+    "The chase course has 11 fences. Down the back straight are the three <strong>Railway fences</strong>, set close together, which test a horse's jumping rhythm and, later, the Pond fence. After the last fence there is a stiff climb of about 300 yards to the line.",
+    "The course is on sandy soil and drains well. For betting, favour accurate jumpers over fences and horses that have proved they stay up a hill."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Right-handed"
+    ],
+    [
+      "Shape",
+      "Oval, galloping"
+    ],
+    [
+      "Circuit",
+      "About 1m5f"
+    ],
+    [
+      "Run-in",
+      "About 4f, uphill (Flat)"
+    ],
+    [
+      "Sprint course",
+      "Separate diagonal 5f, uphill"
+    ],
+    [
+      "Racing",
+      "Flat and jumps"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Imperial Cup Day</strong>, <strong>Saturday 13 March 2027</strong>, with the Imperial Cup handicap hurdle.",
+    "<strong>bet365 Jump Finale</strong>, <strong>Saturday 24 April 2027</strong>, with the bet365 Gold Cup and the Grade 1 Celebration Chase.",
+    "<strong>Coral-Eclipse</strong> (Group 1, about 1m2f), <strong>Saturday 3 July 2027</strong>.",
+    "<strong>Betfair Tingle Creek Festival</strong> in early December, headed by the Grade 1 Tingle Creek Chase."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "Esher station is about a 10 minute walk from the course, with trains to London Waterloo from about 25 minutes; a free shuttle bus also runs between the station and the Main Entrance on racedays. By car from London, take the A3 and then the A307; from the M25, leave at Junction 10 and follow the A3 towards London, then the A307. The postcode is KT10 9AJ, but for the main car park enter 'Portsmouth Road' in your satnav."
+    ],
+    [
+      "Parking",
+      "£10 in the main car park off Portsmouth Road (card only). Parking in the centre of the course, reached from the More Lane entrance, is free. Blue badge holders park free in allocated bays in the main car park."
+    ],
+    [
+      "Tickets and enclosures",
+      "There are two public enclosures: the Grandstand Enclosure, with the betting ring in front, and the Premier Enclosure. Children go free with an adult ticket but still need a ticket of their own."
+    ],
+    [
+      "What to wear",
+      "No formal dress code: dress to feel your best. On a winter jumps day, bring layers and a coat."
+    ],
+    [
+      "Food and drink",
+      "Food and drink outlets include a Food Court and the Sports Bar patio. Picnics are allowed only in the Picnic Area in front of the Grandstand, and alcohol is not allowed in picnics. The course is cashless with no cash machines; cash is only for betting with the on-course bookmakers and the Tote."
+    ],
+    [
+      "Families and accessibility",
+      "Each adult (21 or over, or a parent) can bring up to three under-18s. There is ramp access, disabled parking near the entrance, accessible toilets and low-level counters in the bars and Food Court, plus viewing platforms (subject to availability). A free personal assistant ticket is available if you ask on the day you buy your ticket."
+    ]
+  ],
+  "facts": [
+    "Sandown opened in 1875 and was the first English course with a members' enclosure.",
+    "The first sponsored jumps race in Britain was run here in 1957: the Whitbread Gold Cup, now the bet365 Gold Cup.",
+    "The Prince of Wales, later Edward VII, won the Eclipse Stakes with Persimmon in 1897."
+  ],
+  "home": [
+    "Sandown is a Jockey Club course, so day-to-day racing is on <strong>Racing TV</strong>. Big days are on <strong>ITV</strong>: the Betfair Tingle Creek Chase on 5 December 2026 was shown live on both.",
+    "Sandown races all year, with jumps in the winter and Flat racing from late April, including summer evening meetings with live music after racing. Read our tips above in the morning and watch on Racing TV or a bookmaker's live stream; many bookmakers only stream to customers with a funded account or a bet on the race, so check the terms."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-01-02",
+      "session": "Afternoon",
+      "note": "Veterans' Chase Day"
+    },
+    {
+      "date": "2027-02-06",
+      "session": "Afternoon",
+      "note": "Virgin Bet Scilly Isles Saturday"
+    },
+    {
+      "date": "2027-02-18",
+      "session": "Afternoon",
+      "note": "Royal Artillery Gold Cup Day"
+    },
+    {
+      "date": "2027-03-11",
+      "session": "Afternoon",
+      "note": "Grand Military Gold Cup Day"
+    },
+    {
+      "date": "2027-03-13",
+      "session": "Afternoon",
+      "note": "Imperial Cup Day"
+    },
+    {
+      "date": "2027-04-23",
+      "session": "Afternoon",
+      "note": "bet365 Flat Season Opener"
+    },
+    {
+      "date": "2027-04-24",
+      "session": "Afternoon",
+      "note": "bet365 Jump Finale"
+    }
+  ],
+  "fixturesSource": "https://www.thejockeyclub.co.uk/sandown/the-racing/",
+  "sources": [
+    [
+      "Sandown Park (The Jockey Club)",
+      "https://www.thejockeyclub.co.uk/sandown/the-racing/"
+    ],
+    [
+      "Sandown FAQs",
+      "https://www.thejockeyclub.co.uk/sandown/visitor-info/faqs/"
+    ],
+    [
+      "Directions and parking",
+      "https://www.thejockeyclub.co.uk/sandown/visitor-info/directions-and-parking/"
+    ],
+    [
+      "bet365 Jump Finale",
+      "https://www.thejockeyclub.co.uk/sandown/events-tickets/jump-finale/"
+    ],
+    [
+      "Racing Post course map",
+      "https://www.racingpost.com/profile/course/54/sandown/course-map/"
+    ],
+    [
+      "Wikipedia: Sandown Park Racecourse",
+      "https://en.wikipedia.org/wiki/Sandown_Park_Racecourse"
+    ]
+  ]
+}

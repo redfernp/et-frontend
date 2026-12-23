@@ -18,7 +18,10 @@ import { launchContent, robotsFor, authorPageSeo, authorPersonFor, endpoint } fr
 import { launchOfferLineup, renderTopOffers, bridgeOfferFor, renderBridgeOffer } from '../../lib/launch-offers.mjs';
 import top3AfterIntro from '../../data/top3-after-intro.json';
 import top3UnderTips from '../../data/top3-under-tips.json';
-import { racecourseFor, filterCourseTable, racecourseHistoryHtml } from '../../lib/racecourse-tips.mjs';
+import { courseFixtures } from '../../lib/racecourse-fixtures.mjs';
+import { racecourseFor, filterCourseTable, racecourseHistoryHtml, racecourseGuides, racecourseDirectoryHtml } from '../../lib/racecourse-tips.mjs';
+import LaunchRacecourse from '../../components/launch/LaunchRacecourse.astro';
+import { overallRecord, hubEnabled, courseFeed, courseFailed, darkHorses, courseTipsHtml, courseHistoryHtml, darkHorsesHtml, replaceTipTable, hubTipPage, datedHeadings } from '../../lib/tissue-hub.mjs';
 import { competitionFor, filterCompetitionTables } from '../../lib/league-tips.mjs';
 import { launchHtml } from '../../lib/builder-cleanup.mjs';
 import { rebuildRankedCards, fillEmptyLinkCells, responsiveNinjaTables, polishContent, removeExPartnerPromotion, mergeSplitLinks } from '../../lib/ranked-cards.mjs';
@@ -64,6 +67,7 @@ let body = record.content ? removeExPartnerPromotion(polishContent(responsiveNin
 if (columnist) for (const path of legacyColumnistPortraitPaths[columnist]) {
   body = body.replace(new RegExp(`<img[^>]*${path.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[^>]*>`, 'g'), '');
 }
+if (record.uri === '/racecourses') body = racecourseDirectoryHtml(records);
 const guide = isGuide(record) ? withHeadingIds(body) : null;
 if (guide) body = guide.html;
 // Header cells in WordPress tables name their column for screen readers.
@@ -105,24 +109,49 @@ if (postLadder && !bridge && top3AfterIntro.uris.includes(record.uri) && body.in
 // Tip pages show the Top 3 straight under the first tip table, headed for the bet being tipped.
 // Racecourse pages keep only that course's rows from the daily table, then list previous meetings.
 const racecourse = bridge ? null : racecourseFor(record);
-if (racecourse) body = filterCourseTable(body, racecourse);
+const londonToday = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(new Date());
+// Tissue Hub: EveryTip's own Top Rated tips and results replace the old daily Ninja table.
+const hubCourse = racecourse && hubEnabled ? await courseFeed(racecourse.id) : null;
+// Course pages with a checked guide use the new racecourse template.
+// A course the tracker has not tipped yet (Tipperary) still gets the template, without a record.
+const guideSource = racecourse && hubEnabled ? racecourseGuides()[racecourse.id] : null;
+const courseGuide = guideSource ? { ...guideSource, name: guideSource.name ?? racecourse.name } : null;
+if (courseGuide) {
+  const { fixtures, source } = courseFixtures(racecourse.id, courseGuide.fixtures);
+  Object.assign(courseGuide, { fixtures }, source ? { fixturesSource: source.url, fixturesLabel: source.label } : {});
+}
+const hubOverall = courseGuide ? await overallRecord() : null;
+if (courseGuide) Object.assign(seo, { title: courseGuide.seoTitle, description: courseGuide.seoDescription });
+const hubDarkHorses = record.uri === '/value-bet-tips-dark-horses.html' && hubEnabled ? await darkHorses(15) : null;
+if (hubCourse) body = replaceTipTable(body, courseTipsHtml(hubCourse, racecourse.name));
+else if (racecourse) body = filterCourseTable(body, racecourse);
+if (hubDarkHorses) body = replaceTipTable(body, darkHorsesHtml(hubDarkHorses, londonToday));
+// Daily Treble, Lucky 15 and Templegate (our Top Rated under Templegate's tips).
+const hubTips = await hubTipPage(record.uri, londonToday);
+if (hubTips) body = replaceTipTable(datedHeadings(body, londonToday), hubTips);
 // Competition pages (Champions League, Premier League, World Cup) keep only that competition's rows.
 const competition = bridge ? null : competitionFor(record);
 if (competition) body = filterCompetitionTables(body, competition);
-const londonToday = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(new Date());
-const racecourseHistory = racecourse ? racecourseHistoryHtml(racecourse, londonToday) : '';
+const racecourseHistory = hubCourse ? courseHistoryHtml(hubCourse, racecourse.name) : racecourse ? racecourseHistoryHtml(racecourse, londonToday) : '';
 const betType = bridge ? null : top3UnderTips.betTypes[record.uri] ?? (racecourse ? `${racecourse.name} bet` : null);
+// Hub tables end with a marker: the Top 3 goes straight after today's tips, then the history.
+const hubEnd = body.indexOf('<!--hub-tips-end-->');
+if (hubEnd > -1) {
+  const ladder = betType ? `<div class="template-offers" data-template-offers>${renderTopOffers('[everytip_top_offers count="3"]').replace(/<h2>Today’s Top \d+ Betting Offers<\/h2>/, `<h2>Recommended bookies to place your ${betType}</h2>`)}</div>` : '';
+  body = `${body.slice(0, hubEnd)}${ladder}${racecourseHistory}${body.slice(hubEnd + '<!--hub-tips-end-->'.length)}`;
+  if (ladder) postLadder = null;
+}
 // A table left empty by the filter is replaced by a note; when that note comes first, anchor to it, not to a later table.
-const firstNote = body.search(/class="racecourse-no-racing"/);
+const firstNote = hubEnd > -1 ? -1 : body.search(/class="racecourse-no-racing"/);
 const firstTable = body.indexOf('data-ninja_table_instance');
 const noRacingEnd = firstNote > -1 && (firstTable < 0 || firstNote < firstTable) ? body.indexOf('</p>', firstNote) : -1;
-const tipTableEnd = betType && noRacingEnd < 0 && !body.includes('post-ladder') ? body.indexOf('</table>', body.indexOf('data-ninja_table_instance')) : -1;
+const tipTableEnd = betType && hubEnd < 0 && noRacingEnd < 0 && !body.includes('post-ladder') ? body.indexOf('</table>', body.indexOf('data-ninja_table_instance')) : -1;
 if ((tipTableEnd > -1 && body.indexOf('data-ninja_table_instance') > -1) || noRacingEnd > -1) {
   const end = tipTableEnd > -1 ? tipTableEnd + body.slice(tipTableEnd).match(/^<\/table>\s*(?:<\/div>)?/)[0].length : noRacingEnd + 4;
   const ladder = renderTopOffers('[everytip_top_offers count="3"]').replace(/<h2>Today’s Top \d+ Betting Offers<\/h2>/, `<h2>Recommended bookies to place your ${betType}</h2>`);
   body = `${body.slice(0, end)}<div class="template-offers" data-template-offers>${ladder}</div>${racecourseHistory}${body.slice(end)}`;
   postLadder = null;
-} else if (racecourseHistory) {
+} else if (racecourseHistory && hubEnd < 0) {
   body += racecourseHistory;
 }
 const hasTipTable = record.kind === 'pages' && /<table/i.test(record.content ?? '');
@@ -130,7 +159,8 @@ const published = record.date?.slice(0, 10);
 const modified = record.modified?.slice(0, 10);
 const formatDate = (value) => value ? new Date(`${value}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
 ---
-{isHome ? <LaunchHome record={record} records={records} paths={paths} offers={offers} seo={seo} /> :
+{courseGuide ? <LaunchRacecourse record={record} paths={paths} offers={offers} seo={seo} guide={courseGuide} feed={hubCourse} feedFailed={courseFailed(racecourse.id)} overall={hubOverall} today={londonToday} /> :
+ isHome ? <LaunchHome record={record} records={records} paths={paths} offers={offers} seo={seo} /> :
  record.uri === '/bookie-free-bets-bonus-offers' ? <LaunchFreeBets record={record} paths={paths} offers={offers} seo={seo} /> :
  authorPage ? <LaunchAuthorProfile record={record} paths={paths} offers={offers} seo={seo} person={authorPerson} /> :
  archiveColumnist ? <LaunchColumnArchive record={record} records={records} paths={paths} offers={offers} seo={seo} columnist={archiveColumnist} /> :

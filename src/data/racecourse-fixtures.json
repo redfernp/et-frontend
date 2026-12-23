@@ -1,0 +1,9012 @@
+{
+ "year": 2027,
+ "sources": {
+  "uk": "https://www.britishhorseracing.com/racing/fixtures/",
+  "ireland": "https://www.hri.ie/fixtures"
+ },
+ "ireland": [
+  "ballinrobe",
+  "bellewstown",
+  "clonmel",
+  "cork",
+  "curragh",
+  "down-royal",
+  "downpatrick",
+  "dundalk",
+  "fairyhouse",
+  "galway",
+  "gowran-park",
+  "kilbeggan",
+  "killarney",
+  "laytown",
+  "leopardstown",
+  "limerick",
+  "listowel",
+  "naas",
+  "navan",
+  "punchestown",
+  "roscommon",
+  "sligo",
+  "thurles",
+  "tipperary",
+  "tramore",
+  "wexford"
+ ],
+ "courses": {
+  "aintree": [
+   {
+    "date": "2027-04-08",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   },
+   {
+    "date": "2027-04-09",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   },
+   {
+    "date": "2027-04-10",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   },
+   {
+    "date": "2027-05-14",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-24",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-06",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-04",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-26",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "ascot": [
+   {
+    "date": "2027-01-23",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   },
+   {
+    "date": "2027-02-20",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   },
+   {
+    "date": "2027-04-04",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-30",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-07",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-08",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-15",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-06-16",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-06-17",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-06-18",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-06-19",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-07-09",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-10",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-23",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-24",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-08-07",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-03",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-04",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-01",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-02",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-16",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-10-30",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-19",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-20",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-17",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-18",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   }
+  ],
+  "ayr": [
+   {
+    "date": "2027-01-02",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-19",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-16",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-01",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-13",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-16",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-17",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   },
+   {
+    "date": "2027-04-26",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-19",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-08",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-18",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-19",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-04",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-05",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-12",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-19",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-26",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-07",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-09",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-16",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-17",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-18",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-28",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-07",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-19",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-30",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-10",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-29",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-20",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "ballinrobe": [
+   {
+    "date": "2027-04-16",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-05-07",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-05-21",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-05-22",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-21",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-19",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-20",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-09",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-23",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-09-10",
+    "session": "Evening"
+   }
+  ],
+  "bangor-on-dee": [
+   {
+    "date": "2027-01-16",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-31",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-12",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-03",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-28",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-17",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-15",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-01",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-25",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-03",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-11",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-26",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-10",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-27",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-10",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "bath": [
+   {
+    "date": "2027-03-26",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-16",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-26",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-03",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-12",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-21",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-12",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-21",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-30",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-14",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-30",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-14",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-27",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-01",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-11",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-12",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-28",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-07",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-18",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-28",
+    "session": "Afternoon",
+    "note": "Flat"
+   }
+  ],
+  "bellewstown": [
+   {
+    "date": "2027-04-10",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-04-17",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-07-01",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-02",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-03",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-24",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-25",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-09-29",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-09-30",
+    "session": "Afternoon"
+   }
+  ],
+  "beverley": [
+   {
+    "date": "2027-04-14",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-22",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-03",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-11",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-26",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-29",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-15",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-22",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-02",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-03",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-13",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-19",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-27",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-11",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-12",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-28",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-29",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-15",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-21",
+    "session": "Afternoon",
+    "note": "Flat"
+   }
+  ],
+  "brighton": [
+   {
+    "date": "2027-04-24",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-27",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-28",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-11",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-18",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-28",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-10",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-27",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-01",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-06",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-04",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-05",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-06",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-22",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-23",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-31",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-27",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-05",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-14",
+    "session": "Afternoon",
+    "note": "Flat"
+   }
+  ],
+  "carlisle": [
+   {
+    "date": "2027-02-22",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-03",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-27",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-04",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-17",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-27",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-28",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-07",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-23",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-03",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-08",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-05",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-18",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-26",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-09",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-14",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-21",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-31",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-08",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-16",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-28",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-12",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "cartmel": [
+   {
+    "date": "2027-05-29",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-31",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-02",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-25",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-27",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-07-17",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-07-19",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-08-28",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-08-30",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "catterick": [
+   {
+    "date": "2027-01-01",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-15",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-27",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-05",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-15",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-02",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-10",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-07",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-21",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-27",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-10",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-20",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-29",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-09",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-07",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-14",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-21",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-03",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-16",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-25",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-06",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-29",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-16",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-27",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-11-19",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-14",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-28",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "chelmsford": [
+   {
+    "date": "2027-01-07",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-21",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-28",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-04",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-11",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-25",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-04",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-18",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-25",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-30",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-08",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-29",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-06-11",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-07-09",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-16",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-23",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-07",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-14",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-01",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-25",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-02",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-09",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-16",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   }
+  ],
+  "cheltenham": [
+   {
+    "date": "2027-01-01",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-30",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   },
+   {
+    "date": "2027-03-16",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   },
+   {
+    "date": "2027-03-17",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   },
+   {
+    "date": "2027-03-18",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   },
+   {
+    "date": "2027-03-19",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   },
+   {
+    "date": "2027-04-14",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-15",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-30",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-22",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-23",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-12",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-13",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   },
+   {
+    "date": "2027-11-14",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   },
+   {
+    "date": "2027-12-10",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-11",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   }
+  ],
+  "chepstow": [
+   {
+    "date": "2027-01-10",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-02",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-16",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-27",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-10",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-21",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-01",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-10",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-23",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-28",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-05",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-14",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-16",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-26",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-07",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-15",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-23",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-02",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-08",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-17",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-30",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-08",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-09",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-10",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-03",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-19",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-04",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-28",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   }
+  ],
+  "chester": [
+   {
+    "date": "2027-05-05",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-06",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-07",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-29",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-11",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-12",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-26",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-09",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-10",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-24",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-01",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-21",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-10",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-11",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-18",
+    "session": "Afternoon",
+    "note": "Flat"
+   }
+  ],
+  "clonmel": [
+   {
+    "date": "2027-01-07",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-02-09",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-04",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-25",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-03-30",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-04-13",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-05-13",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-11",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-09-01",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-09-30",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-21",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-11-04",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-12-09",
+    "session": "Afternoon"
+   }
+  ],
+  "cork": [
+   {
+    "date": "2027-01-02",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-15",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-27",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-28",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-29",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-04-23",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-05-02",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-05-08",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-05-18",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-13",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-07-09",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-23",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-02",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-08-13",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-29",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-09-08",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-09-28",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-10",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-31",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-11-21",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-12-05",
+    "session": "Afternoon"
+   }
+  ],
+  "curragh": [
+   {
+    "date": "2027-03-20",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-26",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-04-03",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-04-18",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-05-03",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-05-22",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-05-23",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-06-02",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-25",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-26",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-06-27",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-07-17",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-07-18",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-08-08",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-08-14",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-08-21",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-08-28",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-09-12",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-09-25",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-09-26",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-03",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-14",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-19",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-31",
+    "session": "Afternoon"
+   }
+  ],
+  "doncaster": [
+   {
+    "date": "2027-01-13",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-29",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-30",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-10",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-05",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-06",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-19",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-03",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-04",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-23",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-24",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-01",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-15",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-04",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-05",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-13",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-25",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-26",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-01",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-02",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-08",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-17",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-31",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-14",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-09",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-10",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-11",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-09-12",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-22",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-23",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-11-06",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-11-26",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-27",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-10",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-11",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-29",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "down-royal": [
+   {
+    "date": "2027-01-25",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-17",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-04-11",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-05-03",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-06-04",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-18",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-19",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-07-23",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-27",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-09-03",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-09-27",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-29",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-30",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-12-26",
+    "session": "Afternoon"
+   }
+  ],
+  "downpatrick": [
+   {
+    "date": "2027-04-04",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-05-07",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-05-21",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-12",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-06-13",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-07-13",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-08-08",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-08-30",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-09-17",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-08",
+    "session": "Afternoon"
+   }
+  ],
+  "dundalk": [
+   {
+    "date": "2027-01-08",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-01-12",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-01-15",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-01-22",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-01-27",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-01-29",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-02-05",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-02-10",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-02-12",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-02-19",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-02-26",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-03-05",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-03-12",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-03-19",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-03-24",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-04-02",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-04-09",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-04-22",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-05-25",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-12",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-08-15",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-09-17",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-09-24",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-10-01",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-10-08",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-10-15",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-10-22",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-10-27",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-29",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-11-03",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-11-05",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-11-12",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-11-17",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-11-19",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-11-26",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-12-01",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-12-03",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-12-10",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-12-15",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-12-17",
+    "session": "Evening"
+   }
+  ],
+  "epsom": [
+   {
+    "date": "2027-04-20",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-04",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-06-05",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-07-08",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-15",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-29",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-13",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-30",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-09",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-26",
+    "session": "Afternoon",
+    "note": "Flat"
+   }
+  ],
+  "exeter": [
+   {
+    "date": "2027-01-01",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-11",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-20",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-03",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-14",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-26",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-14",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-25",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-30",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-06",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-16",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-19",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-05",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-15",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-21",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-03",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-16",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "fairyhouse": [
+   {
+    "date": "2027-01-03",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-01-09",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-01-14",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-02-06",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-02-16",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-02-27",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-27",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-28",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-29",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-05-28",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-01",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-11",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-30",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-07",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-09-20",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-10-04",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-09",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-11-02",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-11-09",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-11-27",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-11-28",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-12-11",
+    "session": "Afternoon"
+   }
+  ],
+  "fakenham": [
+   {
+    "date": "2027-01-03",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-24",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-19",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-19",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-29",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-05",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-03",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-23",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-15",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-27",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-06",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-19",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "ffos-las": [
+   {
+    "date": "2027-03-07",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-28",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-11",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-19",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-04",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-24",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-07",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-28",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-07-05",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-12",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-13",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-26",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-03",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-11",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-20",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-25",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-26",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-07",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-21",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-26",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-13",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-28",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-07",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-16",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-30",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-16",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "fontwell": [
+   {
+    "date": "2027-01-08",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-31",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-28",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-10",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-20",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-07",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-23",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-06",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-13",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-30",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-09",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-14",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-08-20",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-05",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-20",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-02",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-20",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-05",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-14",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-07",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-26",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "galway": [
+   {
+    "date": "2027-07-26",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-27",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-28",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-29",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-07-30",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-31",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-08-01",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-09-06",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-09-07",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-10-05",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-23",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-24",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-25",
+    "session": "Afternoon"
+   }
+  ],
+  "goodwood": [
+   {
+    "date": "2027-04-30",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-05-01",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-21",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-05-22",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-04",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-06",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-11",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-18",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-27",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-07-28",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-07-29",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-07-30",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-07-31",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-08-27",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-08-28",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-29",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-07",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-22",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-10",
+    "session": "Afternoon",
+    "note": "Flat"
+   }
+  ],
+  "gowran-park": [
+   {
+    "date": "2027-01-28",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-02-20",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-13",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-04-08",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-04-12",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-04-21",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-05-04",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-05-19",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-05-28",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-07",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-07-24",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-08-06",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-11",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-31",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-09-18",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-01",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-02",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-18",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-11-06",
+    "session": "Afternoon"
+   }
+  ],
+  "hamilton": [
+   {
+    "date": "2027-05-02",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-14",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-23",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-26",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-03",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-09",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-16",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-24",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-10",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-15",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-16",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-31",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-10",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-20",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-01",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-19",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-20",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-27",
+    "session": "Afternoon",
+    "note": "Flat"
+   }
+  ],
+  "haydock": [
+   {
+    "date": "2027-01-23",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-20",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-12",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-27",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-24",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-08",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-20",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-21",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-22",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-28",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-29",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-19",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-01",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-02",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-03",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-16",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-17",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-06",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-07",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-28",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-02",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-03",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-04",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-24",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-25",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-15",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-11-20",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   },
+   {
+    "date": "2027-12-01",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-18",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-30",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "hereford": [
+   {
+    "date": "2027-01-18",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-04",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-17",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-28",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-13",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-29",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-08",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-15",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-14",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-26",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-09",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-24",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-18",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-27",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "hexham": [
+   {
+    "date": "2027-03-18",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-25",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-12",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-01",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-08",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-18",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-05",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-12",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-20",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-01",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-09",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-25",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-05",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-17",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-08",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "huntingdon": [
+   {
+    "date": "2027-01-04",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-15",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-28",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-12",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-25",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-07",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-17",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-27",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-12",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-06",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-09",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-31",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-05",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-12",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-31",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-09",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-20",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-05",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-22",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "kelso": [
+   {
+    "date": "2027-01-17",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-29",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-19",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-06",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-03",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-19",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-05",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-30",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-15",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-03",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-23",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-06",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-15",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-05",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-29",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "kempton": [
+   {
+    "date": "2027-01-06",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-09",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-13",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-20",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-25",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-27",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-03",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-08",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-10",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-17",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-22",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-24",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-27",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-03",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-10",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-15",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-20",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-22",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-24",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-29",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-01",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-03",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-07",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-12",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-14",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-19",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-22",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-26",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-29",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-05-03",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-05-05",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-05-06",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-05-10",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-05-19",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-05-28",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-06-02",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-06-09",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-06-23",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-06-30",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-07-05",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-07-07",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-08-04",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-08-06",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-08-09",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-08-11",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-08-13",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-08-18",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-08-25",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-01",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-03",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-04",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-22",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-29",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-04",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-06",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-08",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-13",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-17",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-20",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-27",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-01",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-03",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-08",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-15",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-17",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-22",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-24",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-29",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-01",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-06",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-08",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-15",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-26",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   },
+   {
+    "date": "2027-12-27",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "kilbeggan": [
+   {
+    "date": "2027-04-23",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-05-14",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-06",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-06-14",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-09",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-16",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-07",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-20",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-09-03",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-09-04",
+    "session": "Afternoon"
+   }
+  ],
+  "killarney": [
+   {
+    "date": "2027-05-09",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-05-10",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-05-11",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-12",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-13",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-14",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-15",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-16",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-08-19",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-20",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-21",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-03",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-04",
+    "session": "Afternoon"
+   }
+  ],
+  "laytown": [
+   {
+    "date": "2027-09-13",
+    "session": "Evening"
+   }
+  ],
+  "leicester": [
+   {
+    "date": "2027-01-12",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-26",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-03",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-19",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-02",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-12",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-01",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-09",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-24",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-08",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-31",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-01",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-07",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-12",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-24",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-03",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-15",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-21",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-28",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-08",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-07",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-08",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-20",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-05",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-12",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-25",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-11-28",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-08",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-28",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "leopardstown": [
+   {
+    "date": "2027-01-30",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-01-31",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-07",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-08",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-04-04",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-04-07",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-05-09",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-05-14",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-03",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-10",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-17",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-08",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-15",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-22",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-05",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-19",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-09-11",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-16",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-17",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-12-26",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-12-27",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-12-28",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-12-29",
+    "session": "Afternoon"
+   }
+  ],
+  "limerick": [
+   {
+    "date": "2027-02-02",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-18",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-21",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-04-06",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-04-15",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-04-24",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-05-20",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-05-27",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-09",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-18",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-01",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-10",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-10-16",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-17",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-11-16",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-12-26",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-12-27",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-12-28",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-12-29",
+    "session": "Afternoon"
+   }
+  ],
+  "lingfield": [
+   {
+    "date": "2027-01-02",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-04",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-06",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-08",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-09",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-11",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-14",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-16",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-19",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-22",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-23",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-25",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-27",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-30",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-04",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-06",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-11",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-13",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-20",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-21",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-23",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-26",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-27",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-03",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-05",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-06",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-09",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-11",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-12",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-26",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-02",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-21",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-05-08",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-11",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-17",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-20",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-22",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-25",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-05-26",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-01",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-05",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-14",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-17",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-06-19",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-22",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-29",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-20",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-07-21",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-24",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-31",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-07",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-10",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-08-12",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-17",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-19",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-08-21",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-26",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-31",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-02",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-08",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-11",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-12",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-02",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-12",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-18",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-20",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-21",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-23",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-25",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-30",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-02",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-11",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-13",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-16",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-19",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-21",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-26",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-31",
+    "session": "Afternoon",
+    "note": "All-weather"
+   }
+  ],
+  "listowel": [
+   {
+    "date": "2027-06-05",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-06-06",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-06-07",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-09-20",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-09-21",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-09-22",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-09-23",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-09-24",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-09-25",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-09-26",
+    "session": "Afternoon"
+   }
+  ],
+  "ludlow": [
+   {
+    "date": "2027-10-21",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-04",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-22",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-01",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-15",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "market-rasen": [
+   {
+    "date": "2027-01-14",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-22",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-07",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-23",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-09",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-25",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-12",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-20",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-07",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-22",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-03",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-18",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-07-04",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-07-17",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-17",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-25",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-07",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-16",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-11",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-25",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-02",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-26",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "musselburgh": [
+   {
+    "date": "2027-01-01",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-05",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-31",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-06",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-21",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-04",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-27",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-02",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-13",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-28",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-04",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-16",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-04",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-05",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-17",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-29",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-20",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-30",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-06",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-24",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-11",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-29",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-11",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-11-01",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-11-26",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-06",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-21",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "naas": [
+   {
+    "date": "2027-01-10",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-02-07",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-02-13",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-02-28",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-14",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-21",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-04-20",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-04-26",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-05-08",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-05-16",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-06-23",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-03",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-07-21",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-02",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-08-22",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-09-16",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-09",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-10",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-11-07",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-12-13",
+    "session": "Afternoon"
+   }
+  ],
+  "navan": [
+   {
+    "date": "2027-01-23",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-02-14",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-06",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-13",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-31",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-04-24",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-05-15",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-05-30",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-07-10",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-08-26",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-09-02",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-09-18",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-06",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-20",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-11-13",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-11-14",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-12-04",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-12-12",
+    "session": "Afternoon"
+   }
+  ],
+  "newbury": [
+   {
+    "date": "2027-01-20",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-13",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   },
+   {
+    "date": "2027-02-25",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-05",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-06",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-02",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-03",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-16",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-17",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-14",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-15",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-06-10",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-22",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-01",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-08",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-16",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-17",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-22",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-13",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-14",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-19",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-17",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-18",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-22",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-23",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-11-04",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-26",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-27",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   },
+   {
+    "date": "2027-12-15",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-29",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "newcastle": [
+   {
+    "date": "2027-01-01",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-08",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-09",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-12",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-14",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-16",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-21",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-25",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-28",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-30",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-02",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-05",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-07",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-09",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-11",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-13",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-19",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-22",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-24",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-27",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-02",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-04",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-06",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-09",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-11",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-13",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-17",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-18",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-20",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-22",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-26",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-31",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-10",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-19",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-30",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-06-24",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-06-25",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-06-26",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-07-24",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-07-30",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-02",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-04",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-18",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-24",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-30",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-01",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-12",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-15",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-19",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-23",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-04",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-05",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-18",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-20",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-22",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-24",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-27",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-04",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-09",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-11",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-13",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-14",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-17",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-18",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-22",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-28",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   }
+  ],
+  "newmarket": [
+   {
+    "date": "2027-04-13",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-14",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-15",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-30",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-01",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-02",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-14",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-15",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-18",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-19",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-24",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-25",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-08",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-07-09",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-07-10",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-07-16",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-17",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-29",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-30",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-31",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-05",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-06",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-07",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-13",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-14",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-20",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-21",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-18",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-23",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-24",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-25",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-10-02",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-08",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-09",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-10-20",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-21",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-29",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-30",
+    "session": "Afternoon",
+    "note": "Flat"
+   }
+  ],
+  "newton-abbot": [
+   {
+    "date": "2027-03-27",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-13",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-05",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-12",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-26",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-02",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-11",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-22",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-07-02",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-07-12",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-07-18",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-08-14",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-08-21",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-08-26",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-07",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-27",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-16",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-27",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "nottingham": [
+   {
+    "date": "2027-04-07",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-14",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-17",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-25",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-08",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-13",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-18",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-23",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-02",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-10",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-24",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-03",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-13",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-16",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-29",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-10",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-30",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-06",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-13",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-26",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-11-03",
+    "session": "Afternoon",
+    "note": "Flat"
+   }
+  ],
+  "perth": [
+   {
+    "date": "2027-04-21",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-22",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-23",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-12",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-13",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-06",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-07-01",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-07-11",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-08-14",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-06",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-22",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-23",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "plumpton": [
+   {
+    "date": "2027-01-03",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-18",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-01",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-15",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-01",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-15",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-28",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-29",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-11",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-09",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-19",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-18",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-01",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-15",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-13",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-20",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "pontefract": [
+   {
+    "date": "2027-04-06",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-20",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-28",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-21",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-08",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-20",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-28",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-06",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-16",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-25",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-04",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-15",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-16",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-23",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-04",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-18",
+    "session": "Afternoon",
+    "note": "Flat"
+   }
+  ],
+  "punchestown": [
+   {
+    "date": "2027-01-17",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-01-18",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-01-19",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-02-01",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-02-21",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-02-24",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-04-27",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-04-28",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-04-29",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-04-30",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-05-01",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-05-12",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-05-29",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-05-30",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-09-14",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-12",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-13",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-11-08",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-11-20",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-11-21",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-12-07",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-12-31",
+    "session": "Afternoon"
+   }
+  ],
+  "redcar": [
+   {
+    "date": "2027-03-29",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-19",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-29",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-17",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-31",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-01",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-19",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-28",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-18",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-28",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-07",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-17",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-23",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-08",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-14",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-22",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-02",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-15",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-25",
+    "session": "Afternoon",
+    "note": "Flat"
+   }
+  ],
+  "ripon": [
+   {
+    "date": "2027-04-15",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-24",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-07",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-16",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-27",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-02",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-16",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-17",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-05",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-17",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-02",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-10",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-14",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-30",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-31",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-25",
+    "session": "Afternoon",
+    "note": "Flat"
+   }
+  ],
+  "roscommon": [
+   {
+    "date": "2027-05-10",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-05-17",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-05-31",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-29",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-05",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-03",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-17",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-30",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-09-27",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-11",
+    "session": "Afternoon"
+   }
+  ],
+  "salisbury": [
+   {
+    "date": "2027-05-02",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-13",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-22",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-08",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-13",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-23",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-10",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-20",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-24",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-11",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-12",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-20",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-02",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-10",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-30",
+    "session": "Afternoon",
+    "note": "Flat"
+   }
+  ],
+  "sandown": [
+   {
+    "date": "2027-01-02",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-06",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-18",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-11",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-13",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-23",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-24",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   },
+   {
+    "date": "2027-05-27",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-11",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-12",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-02",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-03",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-07-22",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-23",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-28",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-05",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-27",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-28",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-10",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-15",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-11-07",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-03",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-04",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Jumps)"
+   }
+  ],
+  "sedgefield": [
+   {
+    "date": "2027-01-26",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-12",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-25",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-16",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-24",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-01",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-09",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-08-27",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-13",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-28",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-06",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-17",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-03",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-18",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-07",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-22",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "sligo": [
+   {
+    "date": "2027-05-02",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-05-11",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-08",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-11",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-08-04",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-05",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-18",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-09-29",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-22",
+    "session": "Afternoon"
+   }
+  ],
+  "southwell": [
+   {
+    "date": "2027-01-01",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-02",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-05",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-07",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-09",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-12",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-15",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-19",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-23",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-27",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-29",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-01",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-05",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-06",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-08",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-11",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-14",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-18",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-20",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-24",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-27",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-08",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-09",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-12",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-16",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-17",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-19",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-20",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-22",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-23",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-28",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-31",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-02",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-03",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-06",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-10",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-13",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-22",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-27",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-28",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-05-03",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-10",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-25",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-08",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-07-26",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-08-15",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-08-30",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-01",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-02",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-13",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-14",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-21",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-25",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-28",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-30",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-02",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-05",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-09",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-16",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-21",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-25",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-28",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-30",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-02",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-04",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-06",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-12",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-19",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-23",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-26",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-27",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-30",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-01",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-07",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-08",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-12",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-15",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-17",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-29",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   }
+  ],
+  "stratford": [
+   {
+    "date": "2027-03-15",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-03",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-18",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-16",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-28",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-29",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-15",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-29",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-07-11",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-07-18",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-08-19",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-08-24",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-04",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-04",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-16",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-28",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-10",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "taunton": [
+   {
+    "date": "2027-01-07",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-13",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-23",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-09",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-18",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-04",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-15",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-31",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-08",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-21",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-11",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-25",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-09",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-20",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-30",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "thirsk": [
+   {
+    "date": "2027-04-17",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-01",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-15",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-24",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-04",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-15",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-21",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-30",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-11",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-23",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-31",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-06",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-13",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-27",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-04",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-13",
+    "session": "Afternoon",
+    "note": "Flat"
+   }
+  ],
+  "thurles": [
+   {
+    "date": "2027-01-24",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-02-04",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-02-11",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-02-25",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-03-11",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-07",
+    "session": "Afternoon",
+    "note": "To be confirmed"
+   },
+   {
+    "date": "2027-11-11",
+    "session": "Afternoon",
+    "note": "To be confirmed"
+   },
+   {
+    "date": "2027-11-18",
+    "session": "Afternoon",
+    "note": "To be confirmed"
+   },
+   {
+    "date": "2027-11-25",
+    "session": "Afternoon",
+    "note": "To be confirmed"
+   },
+   {
+    "date": "2027-12-02",
+    "session": "Afternoon",
+    "note": "To be confirmed"
+   },
+   {
+    "date": "2027-12-18",
+    "session": "Afternoon",
+    "note": "To be confirmed"
+   }
+  ],
+  "tipperary": [
+   {
+    "date": "2027-10-23",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-11-01",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-11-10",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-11-15",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-11-24",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-11-29",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-12-08",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-12-16",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-12-21",
+    "session": "Evening"
+   }
+  ],
+  "tramore": [
+   {
+    "date": "2027-01-01",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-04-18",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-04-19",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-04",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-05",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-06",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-12",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-13",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-14",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-15",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-07",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-11-23",
+    "session": "Afternoon"
+   }
+  ],
+  "uttoxeter": [
+   {
+    "date": "2027-01-30",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-13",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-20",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-17",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-01",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-15",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-30",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-03",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-12",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-27",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-07-06",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-07-14",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-07-23",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-07-25",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-08",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-14",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-03",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-15",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-29",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-13",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-03",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-17",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-31",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "warwick": [
+   {
+    "date": "2027-01-16",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-21",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-05",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-13",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-26",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-14",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-23",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-31",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-22",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-08",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-19",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-26",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-21",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-29",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-02",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-11",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-18",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-09",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-31",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "wetherby": [
+   {
+    "date": "2027-01-06",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-16",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-28",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-06",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-17",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-08",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-30",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-25",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-18",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-03",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-10",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-13",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-29",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-30",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-13",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-24",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-04",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-26",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-27",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "wexford": [
+   {
+    "date": "2027-03-14",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-04-09",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-05-06",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-05-15",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-05-26",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-06-29",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-07-02",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-07-21",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-07-22",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-06",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-08-07",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-08-27",
+    "session": "Evening"
+   },
+   {
+    "date": "2027-10-24",
+    "session": "Afternoon"
+   },
+   {
+    "date": "2027-10-25",
+    "session": "Afternoon"
+   }
+  ],
+  "wincanton": [
+   {
+    "date": "2027-01-09",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-21",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-04",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-10",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-20",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-02-24",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-02",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-11",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-03-24",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-05",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-04-18",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-24",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-06",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-17",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-11-23",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-02",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-14",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-12-26",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "windsor": [
+   {
+    "date": "2027-01-01",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-22",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-01-24",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-10",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-17",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-20",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-24",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-29",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-31",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-07",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-14",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-21",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-26",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-28",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-12",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-19",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-26",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-02",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-09",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-12",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-16",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-23",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-28",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-06",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-13",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-11-13",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "wolverhampton": [
+   {
+    "date": "2027-01-02",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-04",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-05",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-08",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-10",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-11",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-15",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-17",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-18",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-22",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-26",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-01-29",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-01",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-02",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-08",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-09",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-12",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-15",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-16",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-23",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-02-26",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-01",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-05",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-08",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-13",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-16",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-19",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-21",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-23",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-27",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-29",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-03-30",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-05",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-09",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-12",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-16",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-20",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-04-26",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-05-04",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-05-07",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-05-10",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-05-17",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-05-24",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-05-25",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-06-15",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-06-18",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-07-05",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-07-06",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-07-13",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-07-20",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-07-27",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-07-30",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-08-03",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-08-24",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-08-31",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-10",
+    "session": "Evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-17",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-20",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-09-27",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-01",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-11",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-18",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-22",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-26",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-10-29",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-02",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-16",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-22",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-23",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-29",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-11-30",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-03",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-06",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-07",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-10",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-11",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-13",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-14",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-18",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-20",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-21",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-26",
+    "session": "Afternoon",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-27",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   },
+   {
+    "date": "2027-12-30",
+    "session": "Floodlit evening",
+    "note": "All-weather"
+   }
+  ],
+  "worcester": [
+   {
+    "date": "2027-05-11",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-21",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-05-27",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-05",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-16",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-23",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-06-30",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-07-09",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-07-15",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-07-22",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-08-16",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-08-22",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-03",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-09",
+    "session": "Evening",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-09-24",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-06",
+    "session": "Afternoon",
+    "note": "Jumps"
+   },
+   {
+    "date": "2027-10-20",
+    "session": "Afternoon",
+    "note": "Jumps"
+   }
+  ],
+  "yarmouth": [
+   {
+    "date": "2027-04-10",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-21",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-04-29",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-12",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-19",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-27",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-09",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-10",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-25",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-07",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-14",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-27",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-01",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-04",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-13",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-18",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-29",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-14",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-15",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-09-16",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-04",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-11",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-19",
+    "session": "Afternoon",
+    "note": "Flat"
+   }
+  ],
+  "york": [
+   {
+    "date": "2027-05-12",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-05-13",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-05-14",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-05-22",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-11",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-12",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-06-26",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-09",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-10",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-23",
+    "session": "Evening",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-07-24",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-08-18",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-08-19",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-08-20",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-08-21",
+    "session": "Afternoon",
+    "note": "Premier Raceday (Flat)"
+   },
+   {
+    "date": "2027-09-05",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-08",
+    "session": "Afternoon",
+    "note": "Flat"
+   },
+   {
+    "date": "2027-10-09",
+    "session": "Afternoon",
+    "note": "Flat"
+   }
+  ]
+ }
+}

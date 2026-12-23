@@ -1,0 +1,137 @@
+{
+  "name": "Ludlow",
+  "updated": "2026-12-12",
+  "kicker": "Ludlow racing tips, results and course guide",
+  "seoTitle": "Ludlow Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Ludlow, with results and our record, plus a guide to the sharp right-handed track, its October 2027 return and getting there.",
+  "intro": "Our Top Rated tip for every race at Ludlow, the Shropshire jumps course returning in October 2027 after a drought, with the result of every past tip.",
+  "track": [
+    "<strong>Ludlow is not racing until October 2027.</strong> After an exceptionally hot, dry summer left the ground unfit, Ludlow announced on 12 November 2026, after a BHA inspection, that the rest of the 2026/27 season would be lost, and 12 fixtures were moved to other courses. Racing returns on Thursday 21 October 2027, after work on the track and the weighing room.",
+    "When it is racing, Ludlow is a <strong>sharp, flat, right-handed oval</strong> used for jump racing only. The chase course has nine fences, including a water jump in front of the stands, and the hurdles course runs along the outside of it with easier turns and slight undulations. The run-in from the last fence is short, at about 250 yards.",
+    "The track is built on gravel (roughly 70% gravel and 30% loam), so it drains quickly and firm ground has long been a problem here. On a sharp, flat track like this, horses that travel and jump neatly tend to be better suited than out-and-out stayers who need a stiff finish. Ludlow Golf Club fills the middle of the course, and the B4365 crosses the track in three places, so traffic is stopped while the races are run."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Right-handed"
+    ],
+    [
+      "Shape",
+      "Sharp, flat oval"
+    ],
+    [
+      "Chase course",
+      "9 fences, water jump in front of the stands"
+    ],
+    [
+      "Run-in",
+      "About 250 yards"
+    ],
+    [
+      "Racing",
+      "Jumps only, October to May"
+    ],
+    [
+      "Back from",
+      "Thursday 21 October 2027"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Ludlow Relaunch</strong> on Thursday 21 October 2027, the first meeting after the course's year off.",
+    "<strong>Farmers Day</strong> (4 November 2027), the <strong>Racing TV Day</strong> (22 November 2027) and <strong>Christmas Market Day</strong> (1 December 2027).",
+    "<strong>Tanners Race Day</strong> on Wednesday 15 December 2027."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "Ludlow station is on the line between Manchester and Cardiff. On race days a free shuttle bus makes three runs from the station before the first race and returns half an hour after the last. You can also walk: a waymarked country walk runs from Castle Square through Bromfield. By car, the course is just off the A49 between Hereford and Shrewsbury, two miles north of Ludlow. Postcode SY8 2BT."
+    ],
+    [
+      "Parking",
+      "Free on the course, with no need to book. Accessible parking can be arranged close to the entrance you want to use."
+    ],
+    [
+      "Tickets and enclosures",
+      "Raceday tickets are listed at £22 in advance and £24 on the gate (£24 and £28 for Tanners Race Day), with group rates for 30 or more. Under-18s go free with an adult. An annual membership (£250) gives a Members badge for every raceday, a car park pass and the Plymouth Members' Lounge. Tickets are digital and scanned from your phone."
+    ],
+    [
+      "What to wear",
+      "There is no dress code. Dress for the weather in layers, bring waterproofs and wear shoes that can cope with muddy lawns. Smart casual is suggested in the Members' enclosure and dining areas."
+    ],
+    [
+      "Food and drink",
+      "The Clive Pavilion serves a carvery for about £16.50 with no booking needed, and bars around the course serve food and drink between races. For a sit-down day, the Plymouth restaurant packages start at £77.50 a head. Cards are accepted almost everywhere; there is no cash machine, but the Racecourse Office can provide cash."
+    ],
+    [
+      "Families and accessibility",
+      "Under-18s go free with an adult. There is accessible viewing by the winning line, lifts to the hospitality suites and accessible toilets. A carer can get in free with a paying racegoer: carer tickets are issued at the entrance on the day with proof of disability, such as a Blue Badge with photo ID, DLA, PIP or a signed GP letter. Dogs are not allowed, apart from assistance dogs arranged in advance."
+    ]
+  ],
+  "facts": [
+    "In October 1980 the then Prince of Wales, now King Charles III, rode his own horse Alibar at Ludlow and finished second in an amateur riders' chase.",
+    "Ludlow Golf Club was laid out inside the racetrack in 1889, so golfers and racehorses have shared the site for well over a century.",
+    "The Edwardian grandstand still in use today was built in 1904."
+  ],
+  "home": [
+    "Ludlow is one of Britain's last independently owned racecourses, and its racing is shown on <strong>Racing TV</strong>. Its cards are mainly midweek, so check the ITV Racing schedule if you are hoping to see a Ludlow race on terrestrial TV.",
+    "When racing resumes in October 2027, Ludlow races in the afternoon, mostly midweek, with the gates opening at 11am. Our tips will be posted on the morning of each meeting. You can follow the races on Racing TV or a bookmaker's live stream; streams usually need a funded account or a bet on the race, so check the terms first."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-10-21",
+      "session": "Afternoon",
+      "note": "Ludlow Relaunch"
+    },
+    {
+      "date": "2027-11-04",
+      "session": "Afternoon",
+      "note": "Farmers Day"
+    },
+    {
+      "date": "2027-11-22",
+      "session": "Afternoon",
+      "note": "Racing TV Day"
+    },
+    {
+      "date": "2027-12-01",
+      "session": "Afternoon",
+      "note": "Christmas Market Day"
+    },
+    {
+      "date": "2027-12-15",
+      "session": "Afternoon",
+      "note": "Tanners Race Day"
+    }
+  ],
+  "fixturesSource": "https://www.ludlowracecourse.co.uk/fixtures.html",
+  "sources": [
+    [
+      "Ludlow Racecourse",
+      "https://www.ludlowracecourse.co.uk/"
+    ],
+    [
+      "About and getting here",
+      "https://www.ludlowracecourse.co.uk/about.html"
+    ],
+    [
+      "First raceday guide",
+      "https://www.ludlowracecourse.co.uk/first-raceday-guide.html"
+    ],
+    [
+      "Carer tickets",
+      "https://ludlowracecourse.co.uk/?p=1052"
+    ],
+    [
+      "Drought-hit Ludlow lose remaining fixtures (Sporting Life)",
+      "https://www.sportinglife.com/racing/news/drought-hit-ludlow-lose-remaining-fixtures-this-season/235388"
+    ],
+    [
+      "British Racecourses guide",
+      "https://www.britishracecourses.org/ludlow/"
+    ],
+    [
+      "Ludlow Racecourse (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Ludlow_Racecourse"
+    ]
+  ]
+}

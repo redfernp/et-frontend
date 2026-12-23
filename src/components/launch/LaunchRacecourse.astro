@@ -1,0 +1,178 @@
+---
+// Racecourse page (/racecourses/kempton-racing-tips and the top-level course pages), rebuilt for
+// two readers: someone going racing there, and someone watching and betting from home.
+// Tips, record, results and course stats come from Tissue Hub at build time; the course guide copy
+// lives in src/data/racecourse-guides/{id}.json, checked against the official course site and dated.
+// EveryTip never shows full race cards: only our Top Rated tip per race and Dark Horses.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { renderTopOffers } from '../../lib/launch-offers.mjs';
+import { tipsTable, recordLine } from '../../lib/tissue-hub.mjs';
+import { people } from '../../lib/site-identity.mjs';
+
+const { record, paths, offers, seo, guide, feed, feedFailed = false, overall, today } = Astro.props;
+const name = guide.name;
+const longDate = (date) => new Date(`${date}T12:00:00Z`).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const shortDate = (date) => new Date(`${date}T12:00:00Z`).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+const pct = (n, d) => (d ? Math.round((100 * n) / d) : 0);
+
+// Today's (or the next published day's) tips, with Dark Horses marked.
+const darkIds = new Set((feed?.darkHorses ?? []).map((pick) => pick.race_id));
+const upcoming = (feed?.upcoming ?? []).map((tip) => ({ ...tip, horse: darkIds.has(tip.race_id) ? `${tip.horse} (Dark Horse)` : tip.horse }));
+const tipDays = [...upcoming.reduce((map, tip) => map.set(tip.date, [...(map.get(tip.date) ?? []), tip]), new Map())];
+const nextFixtures = (guide.fixtures ?? []).filter((fixture) => fixture.date >= today).slice(0, 8);
+const nextMeeting = nextFixtures.find((fixture) => !tipDays.some(([date]) => date === fixture.date)) ?? null;
+
+// Previous meetings with results.
+const meetings = [];
+for (const tip of feed?.past ?? []) {
+  const last = meetings.at(-1);
+  if (last?.date === tip.date) last.tips.push(tip); else meetings.push({ date: tip.date, tips: [tip] });
+}
+const courseRecord = feed?.record;
+const allRecord = overall?.topRated;
+const recentDarkHorses = (feed?.darkHorses ?? []).filter((pick) => pick.date < today).slice(0, 10);
+
+const ladder = renderTopOffers('[everytip_top_offers count="3"]').replace(/<h2>Today’s Top \d+ Betting Offers<\/h2>/, `<h2>Bookmakers to bet on ${name} with</h2>`);
+const jp = people.jp;
+const updated = guide.updated ? new Date(`${guide.updated}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }) : '';
+const toc = [
+  ['tips', `${name} tips today`], ['record', 'Our record'], ['betting', `Betting at ${name}`],
+  ['going', `Going to ${name}`], ['home', 'Watching from home'], ['fixtures', 'Fixtures'],
+];
+---
+<BaseLayout title={record.title} wide={true} publicPage={true} seo={seo} verifiedPublicPaths={paths} offers={offers}>
+  <article class="course-page">
+    <nav class="racing-breadcrumb" aria-label="Breadcrumb"><a href="/">EveryTip</a><span aria-hidden="true">›</span><a href="/free-horse-racing-tips">Horse racing tips</a><span aria-hidden="true">›</span><a href="/racecourses">Racecourses</a><span aria-hidden="true">›</span><span>{name}</span></nav>
+    <header class="course-hero">
+      <p class="kicker">{guide.kicker}</p>
+      <h1>{name} Tips</h1>
+      <p class="course-deck">{guide.intro}</p>
+      <p class="course-byline">By <a href={jp.uri}>JP, Chief Editor</a> · Course guide checked {updated} · Tips updated every race day</p>
+      {courseRecord?.selections > 0 && <ul class="course-stats" aria-label={`Our ${name} record`}>
+        <li><strong>{courseRecord.selections}</strong><span>Top Rated tips at {name}</span></li>
+        <li><strong>{pct(courseRecord.won, courseRecord.selections)}%</strong><span>won</span></li>
+        <li><strong>{pct(courseRecord.placed, courseRecord.selections)}%</strong><span>placed</span></li>
+        {feed?.meetings?.meetings > 0 && <li><strong>{feed.meetings.meetings}</strong><span>meetings tipped since {shortDate(feed.meetings.first)}</span></li>}
+      </ul>}
+    </header>
+    <nav class="course-toc" aria-label="On this page">{toc.map(([id, label]) => <a href={`#${id}`}>{label}</a>)}</nav>
+
+    <section id="tips" class="cms-content course-section">
+      <h2>{name} tips today</h2>
+      {tipDays.length ? tipDays.map(([date, tips]) => <>
+        <h3>{longDate(date)}</h3>
+        <p>Our Top Rated tip for all {tips.length} races, with our price next to the forecast SP. Results are added after racing.</p>
+        <Fragment set:html={tipsTable(tips, { showCourse: false })} />
+      </>) : nextMeeting?.date === today ? <p class="racecourse-no-racing">
+        {name} races today ({nextMeeting.session.toLowerCase()}{nextMeeting.note && !/^(flat|jumps|all-weather)$/i.test(nextMeeting.note) ? `, ${nextMeeting.note.replace(/\s*\([^)]*\)$/, '')}` : ''}). Our Top Rated tip for every race appears here as soon as today’s tips are published.
+      </p> : <p class="racecourse-no-racing">
+        No racing at {name} today.{nextMeeting ?<> The next meeting is on <strong>{longDate(nextMeeting.date)}</strong> ({nextMeeting.session.toLowerCase()}), and our tips for every race appear here that morning.</> : ' Our tips for every race appear here on the morning of the next meeting.'}
+      </p>}
+      <p class="course-more">Want a bigger price? See today’s <a href="/value-bet-tips-dark-horses.html">Dark Horses</a>, or our <a href="/daily-top-rated-tips">Daily Top Rated</a> tips for every course.</p>
+    </section>
+
+    <section class="template-offers course-offers" data-template-offers set:html={ladder} />
+
+    <section id="record" class="cms-content course-section">
+      <h2>Our {name} record</h2>
+      {!feedFailed && !(courseRecord?.selections > 0) && <p>We have not tipped a race at {name} yet. Our record here starts with the next meeting, and every tip will stay on this page with its result.</p>}
+      {courseRecord?.selections > 0 && <p class="hub-record"><strong>Top Rated at {name}:</strong> {recordLine(courseRecord)}.{allRecord?.selections > 0 && <> Across every course it is {pct(allRecord.won, allRecord.selections)}% won and {pct(allRecord.placed, allRecord.selections)}% placed.</>}</p>}
+      {feed?.darkHorsesRecord?.selections > 0 && <p class="hub-record"><strong>Dark Horses at {name}:</strong> {recordLine(feed.darkHorsesRecord, 'Dark Horses')}. Dark Horses are bigger-priced picks, so they win less often but pay more when they do.</p>}
+      {meetings.length > 0 && <>
+        <h3>Previous meetings and results</h3>
+        <p>Every Top Rated tip at recent {name} meetings, and how it finished. Open a meeting to see each race.</p>
+        {meetings.slice(0, 12).map(({ date, tips }) => <details class="racecourse-meeting">
+          <summary><span>{longDate(date)}</span><span class="racecourse-meeting-count">{tips.length} tips, {tips.filter((tip) => tip.won === 'Y').length} won, {tips.filter((tip) => tip.placed === 'Y').length} placed</span></summary>
+          <div class="racecourse-meeting-body" set:html={tipsTable([...tips].sort((a, b) => a.time.localeCompare(b.time)), { showCourse: false })} />
+        </details>)}
+      </>}
+      {recentDarkHorses.length > 0 && <>
+        <h3>Recent Dark Horses at {name}</h3>
+        <Fragment set:html={tipsTable(recentDarkHorses.map((pick) => ({ ...pick, tissue_frac: pick.tissue, forecast_frac: pick.forecast_sp })), { showCourse: false, showDate: true })} />
+      </>}
+    </section>
+
+    <section id="betting" class="cms-content course-section">
+      <h2>Betting at {name}</h2>
+      {guide.track.map((paragraph) => <p set:html={paragraph} />)}
+      {guide.trackFacts && <ul class="course-facts">{guide.trackFacts.map(([label, value]) => <li><span>{label}</span><strong>{value}</strong></li>)}</ul>}
+      {(feed?.trainers?.length > 0 || feed?.jockeys?.length > 0) && <>
+        <h3>Trainers and jockeys to note</h3>
+        <p>Most winners at {name} in the last 12 months, from our own results.</p>
+        <div class="course-leaders">
+          {feed.trainers?.length > 0 && <table><caption>Trainers</caption><thead><tr><th scope="col">Trainer</th><th scope="col">Winners</th><th scope="col">Runners</th><th scope="col">Strike rate</th></tr></thead>
+            <tbody>{feed.trainers.map((row) => <tr><td>{row.name}</td><td>{row.wins}</td><td>{row.runs}</td><td>{pct(row.wins, row.runs)}%</td></tr>)}</tbody></table>}
+          {feed.jockeys?.length > 0 && <table><caption>Jockeys</caption><thead><tr><th scope="col">Jockey</th><th scope="col">Winners</th><th scope="col">Rides</th><th scope="col">Strike rate</th></tr></thead>
+            <tbody>{feed.jockeys.map((row) => <tr><td>{row.name}</td><td>{row.wins}</td><td>{row.runs}</td><td>{pct(row.wins, row.runs)}%</td></tr>)}</tbody></table>}
+        </div>
+      </>}
+      {guide.bigRaces?.length > 0 && <>
+        <h3>Big races at {name}</h3>
+        <ul>{guide.bigRaces.map((race) => <li set:html={race} />)}</ul>
+      </>}
+    </section>
+
+    <section id="going" class="cms-content course-section">
+      <h2>Going to {name}</h2>
+      {guide.going.map(([heading, text]) => <><h3>{heading}</h3><p set:html={text} /></>)}
+      {guide.facts?.length > 0 && <aside class="course-impress" aria-labelledby="impress-title">
+        <h3 id="impress-title">Three things to impress your friends</h3>
+        <ol>{guide.facts.map((fact) => <li set:html={fact} />)}</ol>
+      </aside>}
+    </section>
+
+    <section id="home" class="cms-content course-section">
+      <h2>Watching and betting from home</h2>
+      {guide.home.map((paragraph) => <p set:html={paragraph} />)}
+    </section>
+
+    <section id="fixtures" class="cms-content course-section">
+      <h2>Upcoming {name} fixtures</h2>
+      {nextFixtures.length ? <div class="table-scroll course-fixtures"><table><thead><tr><th scope="col">Date</th><th scope="col">Racing</th></tr></thead>
+        <tbody>{nextFixtures.map((fixture) => <tr><td>{longDate(fixture.date)}</td><td>{fixture.session}{fixture.note ? ` · ${fixture.note}` : ''}</td></tr>)}</tbody></table></div>
+        : <p>The next fixtures will be listed here once they are confirmed.</p>}
+      {guide.fixturesSource && <p class="course-source">Fixtures from <a href={guide.fixturesSource} rel="nofollow">{guide.fixturesLabel ?? `the official ${name} website`}</a>. Always check the course website before you travel.</p>}
+    </section>
+
+    <section class="cms-content course-section course-about">
+      <h2>About our {name} tips</h2>
+      <p>Every morning our ratings score each runner on recent form, its jockey and trainer, and how well it suits the race conditions. The highest-rated horse in each race is our Top Rated tip, and we turn the ratings into our own price. Every tip stays on this page with its result, so you can judge us on the record.</p>
+      <p>Betting should be fun. Set a budget before you start, never chase losses, and visit <a href="https://www.begambleaware.org" rel="nofollow">BeGambleAware.org</a> if you need help. 18+ only.</p>
+      {guide.sources?.length > 0 && <p class="course-source">Course guide sources: {guide.sources.map(([label, url], i) => <>{i ? ', ' : ''}<a href={url} rel="nofollow">{label}</a></>)}.</p>}
+      <aside class="author-box" aria-label="About the author">
+        <img src={jp.avatar} alt="JP" width="72" height="72" loading="lazy" />
+        <div><p class="author-box-name"><a href={jp.uri}>JP, Chief Editor</a></p><p>JP launched EveryTip in 2013 and has more than twenty years in the betting industry, from professional betting to sportsbook trading. He checks every course guide on this site.</p></div>
+      </aside>
+    </section>
+  </article>
+</BaseLayout>
+<style>
+  .course-page{max-width:1000px;margin:0 auto}
+  .racing-breadcrumb{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;font-size:13px;color:var(--et-muted)}
+  .racing-breadcrumb a{color:var(--et-blue-ink);font-weight:700}
+  .course-hero h1{margin:4px 0 10px}
+  .course-deck{max-width:780px;font-size:18px;color:#3b4c5c;margin:0 0 10px}
+  .course-byline{font-size:13px;color:var(--et-muted);margin:0 0 18px}
+  .course-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
+  .course-stats li{padding:14px;border:1px solid var(--et-stroke);border-left:4px solid var(--et-blue);background:var(--et-soft-blue)}
+  .course-stats strong{display:block;font-size:26px;color:#183f5f}
+  .course-stats span{font-size:13px;color:var(--et-muted)}
+  .course-toc{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 6px}
+  .course-toc a{padding:7px 12px;border:1px solid var(--et-stroke);border-radius:20px;font-size:14px;font-weight:700;color:#183f5f;text-decoration:none}
+  .course-toc a:hover{border-color:var(--et-orange)}
+  .course-section{margin:34px 0}
+  .course-section h3{margin-top:22px}
+  .course-more{font-size:15px}
+  .course-offers{margin:30px 0}
+  .course-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:0;list-style:none}
+  .course-facts li{padding:10px 12px;border:1px solid var(--et-stroke);border-radius:8px}
+  .course-facts span{display:block;font-size:12px;color:var(--et-muted);text-transform:uppercase;letter-spacing:.05em}
+  .course-leaders{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .cms-content .course-leaders table{width:100%;min-width:0;font-size:14px}
+  .cms-content .course-leaders th,.cms-content .course-leaders td{padding:8px 10px}
+  .course-leaders caption{text-align:left;font-weight:800;color:#183f5f;padding:0 0 6px}
+  .course-impress{margin:24px 0;padding:16px 20px;border-left:4px solid var(--et-orange);background:#fff4e9;border-radius:8px}
+  .course-impress h3{margin-top:0}
+  .course-source{font-size:13px;color:var(--et-muted)}
+  @media(max-width:760px){.course-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.course-facts{grid-template-columns:1fr 1fr}.course-leaders{grid-template-columns:minmax(0,1fr)}}
+</style>

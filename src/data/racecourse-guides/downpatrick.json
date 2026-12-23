@@ -1,0 +1,145 @@
+{
+  "name": "Downpatrick",
+  "updated": "2026-12-12",
+  "kicker": "Downpatrick racing tips, results and course guide",
+  "seoTitle": "Downpatrick Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Downpatrick today, with results, plus a guide to the Ulster National, the stiff uphill finish and getting there from Belfast.",
+  "intro": "Our Top Rated tip for every race at Downpatrick, the County Down jumps course that stages the Ulster National, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Downpatrick is a <strong>right-handed, sharp and undulating track of about 1m2f</strong>, a mile from the town centre in County Down. It stages National Hunt racing only, with ten fixtures a year between spring and autumn.",
+    "The Racing Post describes a short, stiff uphill finish, tricky fences and hurdles that are jumped on angles. Sound, accurate jumping matters more here than at most tracks, so a horse that has coped with the course before is worth noting."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Right-handed"
+    ],
+    [
+      "Circuit",
+      "About 1m2f"
+    ],
+    [
+      "Character",
+      "Sharp and undulating"
+    ],
+    [
+      "Finish",
+      "Short, stiff climb"
+    ],
+    [
+      "Racing",
+      "Jumps only"
+    ],
+    [
+      "Suits",
+      "Accurate, nimble jumpers"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Randox Ulster National</strong>, the course's flagship handicap chase. In 2027 it is on <strong>Sunday 4 April</strong>, first race about 2pm.",
+    "<strong>Festival weekend</strong>, Saturday 12 and Sunday 13 June 2027.",
+    "<strong>Ladies Day</strong> on Bank Holiday Monday, 30 August 2027."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "The course is at 24 Ballydugan Road, Downpatrick, BT30 6TE, about a mile from the town centre. From Belfast (23 miles, about 48 minutes) take the M1 to Exit 6, go through Ballynahinch, then follow the A24 towards Newcastle and the A25 to Downpatrick. From Dublin allow about two hours. Downpatrick Bus Centre, served by Ulsterbus, is 0.6 miles from the course."
+    ],
+    [
+      "Parking",
+      "Free at every meeting. There is a reserved car park for Blue Badge holders, first come first served, so arrive early."
+    ],
+    [
+      "Tickets and enclosures",
+      "General admission can be bought online or at the turnstiles; hospitality and punters' packages must be booked in advance. Students and OAPs get reduced general admission, booked through the office, with proof needed at the gate. Turnstiles usually open about 90 minutes before the first race."
+    ],
+    [
+      "What to wear",
+      "There is no set dress code. Casual is fine in the main enclosure, and smart casual is suggested for hospitality and members' areas. On Ladies Day and feature days many racegoers dress up."
+    ],
+    [
+      "Food and drink",
+      "Street food from The Hatch and Wrap and Roll behind the grandstand, and meals at the Posh Nosh Bistro beside the owners' lounge. There is no ATM, but the raceday office offers cashback, and the bars take euro notes."
+    ],
+    [
+      "Families and accessibility",
+      "The Family Fun Raceday is on Tuesday 13 July 2027. The course says its facilities are fully wheelchair accessible. Dogs are not allowed, apart from guide and hearing dogs with notice."
+    ]
+  ],
+  "facts": [
+    "The first race meeting at Downpatrick was held in 1685, on old grounds a few miles from today's course.",
+    "The Queen Mother's horse Laffy won the Ulster Grand National here after Connkehely, first past the post, was disqualified for missing out a fence while running in a bitless bridle.",
+    "Caughoo, winner of the 1947 Aintree Grand National, is among the famous horses to have raced at Downpatrick."
+  ],
+  "home": [
+    "Downpatrick is part of the Irish racing programme run by Horse Racing Ireland, so it is shown live on <strong>Racing TV</strong> along with every other Irish course.",
+    "There is no winter racing at Downpatrick: the next meeting is the Ulster National on Sunday 4 April 2027. The season runs to October, with afternoon cards plus Friday evening meetings in May. Watch on Racing TV or a bookmaker's live stream; most UK bookmakers need a funded account or a bet before you can stream, so check the terms."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-04-04",
+      "session": "Afternoon",
+      "note": "Randox Ulster National"
+    },
+    {
+      "date": "2027-05-07",
+      "session": "Evening"
+    },
+    {
+      "date": "2027-05-21",
+      "session": "Evening"
+    },
+    {
+      "date": "2027-06-12",
+      "session": "Afternoon",
+      "note": "Festival Saturday"
+    },
+    {
+      "date": "2027-06-13",
+      "session": "Afternoon",
+      "note": "Festival Sunday"
+    },
+    {
+      "date": "2027-07-13",
+      "session": "Afternoon",
+      "note": "Family Fun Raceday"
+    },
+    {
+      "date": "2027-08-08",
+      "session": "Afternoon",
+      "note": "Style Sunday"
+    },
+    {
+      "date": "2027-08-30",
+      "session": "Afternoon",
+      "note": "Ladies Day"
+    }
+  ],
+  "fixturesSource": "https://www.downpatrickracecourse.co.uk/all-fixtures",
+  "sources": [
+    [
+      "About Downpatrick Racecourse",
+      "https://www.downpatrickracecourse.co.uk/about-downpatrick-racecourse"
+    ],
+    [
+      "Fixtures",
+      "https://www.downpatrickracecourse.co.uk/all-fixtures"
+    ],
+    [
+      "FAQ",
+      "https://www.downpatrickracecourse.co.uk/faq"
+    ],
+    [
+      "Directions",
+      "https://www.downpatrickracecourse.co.uk/contact-downpatrick-racecourse"
+    ],
+    [
+      "Racing Post course map",
+      "https://www.racingpost.com/profile/course/179/downpatrick/course-map/"
+    ],
+    [
+      "HRI fixture list",
+      "https://www.hri.ie/fixture-list"
+    ]
+  ]
+}

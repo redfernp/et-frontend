@@ -1,0 +1,124 @@
+{
+  "name": "Thurles",
+  "updated": "2026-12-12",
+  "kicker": "Thurles racing tips, results and course guide",
+  "seoTitle": "Thurles Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Thurles today, with results, plus a guide to the course's uphill finish, its winter jumps racing and getting there.",
+  "intro": "Our Top Rated tip for every race at Thurles, the Tipperary winter jumps course famous for producing raceable ground in the worst weather, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Thurles is a <strong>right-handed oval of about 1m2f</strong>, a mile west of the town. The Racing Post describes it as undulating, with a climb to the back straight, a descent to the final bend and an <strong>uphill finish</strong>. There are six flights of hurdles and seven fences to a circuit.",
+    "It is mainly a National Hunt course racing from autumn to March. The course says its lasting achievement is producing raceable ground in the worst of the Irish winter, which is why it is jokingly called 'Ireland's first all-weather racecourse', and it is used as a prep run by some horses heading to Cheltenham.",
+    "On a track this size the uphill finish counts: look for horses that stay their trip and jump well, rather than ones that need a long, flat straight to wind up.",
+    "The course's future is not settled. After the course announced its closure in August 2025, Horse Racing Ireland stepped in under an agreement with the Molony family, who still own it, and racing is guaranteed only until March 2027. The October to December 2027 dates are listed as to be confirmed."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Right-handed"
+    ],
+    [
+      "Circuit",
+      "About 1m2f, oval"
+    ],
+    [
+      "Obstacles",
+      "6 hurdles, 7 fences a circuit"
+    ],
+    [
+      "Finish",
+      "Uphill"
+    ],
+    [
+      "Racing",
+      "Mainly jumps, autumn to March"
+    ]
+  ],
+  "bigRaces": [
+    "Thurles has no single big festival; its feature days are winter jumps cards. Kinloch Brae Chase winners Don Cossack (2016) and Sizing John (2017) both went on to win the Cheltenham Gold Cup.",
+    "The next fixture is <strong>Saturday 19 December 2026</strong>, then five meetings from <strong>Sunday 24 January to Thursday 11 March 2027</strong>."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "The course is a mile west of Thurles on the R498 towards Limerick, Shannon and Galway, and about 5 miles west of the main Dublin to Cork road. Thurles railway station on the Dublin to Cork line is about a mile away, and a free minibus takes racegoers to the course. Bernard Kavanagh and Sons run buses to Thurles. The nearest major airport is Shannon. The Eircode listed by the IHRB is E41 WK76."
+    ],
+    [
+      "Parking",
+      "Free car parking, according to the Discover Ireland listing."
+    ],
+    [
+      "Tickets and enclosures",
+      "Tickets are booked through each fixture on the course website."
+    ],
+    [
+      "Food and drink",
+      "The main bar is beside the parade ring, with the restaurant next to it serving hot food (the course says its bacon and cabbage is a favourite with regulars). There is a barbecue for burgers, and soup and sandwiches in the café under the stand."
+    ]
+  ],
+  "facts": [
+    "The first recorded race meeting at Thurles was a three-day meeting in June 1732.",
+    "Thurles has been in the Molony family since the early 1900s, and the course describes itself as the only family-owned racecourse in Ireland.",
+    "Don Cossack in 2016 and Sizing John in 2017 both won the Kinloch Brae Chase at Thurles and then the Cheltenham Gold Cup."
+  ],
+  "home": [
+    "Thurles is live on <strong>Racing TV</strong>, which shows every Irish meeting in Ireland and the UK.",
+    "Racing is in the afternoon through the winter, mostly on Thursdays with the odd weekend card. If you want to watch from home, use Racing TV or a bookmaker's live stream; most bookmakers need a funded account or a bet on the race, so read the terms before relying on one."
+  ],
+  "fixtures": [
+    {
+      "date": "2026-12-19",
+      "session": "Afternoon",
+      "note": "To be confirmed"
+    },
+    {
+      "date": "2027-01-24",
+      "session": "Afternoon",
+      "note": "Jumps"
+    },
+    {
+      "date": "2027-02-04",
+      "session": "Afternoon",
+      "note": "Jumps"
+    },
+    {
+      "date": "2027-02-11",
+      "session": "Afternoon",
+      "note": "Jumps"
+    }
+  ],
+  "fixturesSource": "https://thurlesraces.ie/fixtures/",
+  "sources": [
+    [
+      "Thurles Racecourse history",
+      "https://thurlesraces.ie/hospitality/"
+    ],
+    [
+      "Thurles fixtures and course (IrishRacing.com)",
+      "https://www.irishracing.com/Thurles-Racecourse"
+    ],
+    [
+      "How to get here",
+      "https://thurlesraces.ie/schooling/"
+    ],
+    [
+      "Catering and hospitality",
+      "https://thurlesraces.ie/facilities/"
+    ],
+    [
+      "Racing Post course map",
+      "https://www.racingpost.com/profile/course/198/thurles/course-map/"
+    ],
+    [
+      "Racing guaranteed to March 2027 (Irish Times)",
+      "https://www.irishtimes.com/sport/2026/04/17/thurles-granted-license-for-racing-to-continue-to-2027/"
+    ],
+    [
+      "Thurles Racecourse (IHRB)",
+      "https://www.ihrb.ie/daily-enquiries/thurles-racecourse"
+    ],
+    [
+      "Thurles Racecourse (Discover Ireland)",
+      "https://www.discoverireland.ie/tipperary/thurles-racecourse"
+    ]
+  ]
+}

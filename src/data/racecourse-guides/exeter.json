@@ -1,0 +1,88 @@
+{
+  "name": "Exeter",
+  "updated": "2026-12-12",
+  "kicker": "Exeter racing tips, results and course guide",
+  "seoTitle": "Exeter Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Exeter, with results and our record, plus a guide to the stiff Haldon Hill track, the Haldon Gold Cup and race-day buses.",
+  "intro": "Our Top Rated tip for every race at Exeter, the jumps course high on Haldon Hill and home of the Haldon Gold Cup, plus the result of every past tip.",
+  "track": [
+    "Exeter is a <strong>right-handed, undulating jumps course with a circuit of about two miles</strong>, set on top of the Haldon Hills south-west of the city. The Racing Post calls it a stiff test of stamina, and the hills catch out horses that do not truly stay the trip.",
+    "A two-mile circuit means fewer bends than at the sharper jumps tracks, and the climbs reward a horse that keeps galloping all the way to the line. Favour proven stayers and horses with form at other stiff, undulating tracks, and be wary of speedy types dropping in from sharp, flat courses.",
+    "The site is exposed and the ground can go either way: in autumn 2026 the Haldon Gold Cup meeting was called off because the ground was too firm after a dry summer, while midwinter cards can be testing. Check the going before backing a horse whose form all came on different ground."
+  ],
+  "trackFacts": [
+    ["Direction", "Right-handed"],
+    ["Character", "Undulating and stiff"],
+    ["Circuit", "About 2 miles"],
+    ["Racing", "Jumps, October to April"],
+    ["Suits", "Proven stayers"],
+    ["Height", "About 850 feet above sea level"]
+  ],
+  "bigRaces": [
+    "<strong>Haldon Gold Cup</strong> (Grade 2 chase, about 2m1½f), usually in early November. The 2026 race was moved to Aintree because of firm ground; the 2027 date has not been named yet.",
+    "<strong>Christmas Cup Raceday</strong> on Thursday 17 December 2026, featuring the Christmas Cup Handicap Chase, with live music after racing.",
+    "<strong>New Year's Day Racing</strong> on Friday 1 January 2027."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "The course is just off the A38 Exeter to Plymouth road, about five miles from the end of the M5; the turn is sharp, just after the brow of Haldon Hill. The postcode is EX6 7XS. The nearest main station is Exeter St Davids, about 25 minutes away by taxi. Dedicated Greenslades race buses run from Exeter St Davids, Exeter city centre and Newton Abbot station, and you can book a seat on the fixture page. Stagecoach bus 39 between Exeter and Newton Abbot stops outside; for the return stop, follow the course's directions and do not cross the A38 dual carriageway."
+    ],
+    [
+      "Parking",
+      "Free at every fixture, for cars, buses and coaches. Parking is on grass and fills up on bigger days, so arrive early. Blue Badge parking is next to the Haldon Stand, and there are six EV chargers."
+    ],
+    [
+      "Tickets and enclosures",
+      "Prices vary by meeting and booking in advance is cheaper than paying on the day. Under-18s go free with an adult aged 21 or over, up to three per adult, and 18 to 24-year-olds can sign up for the course's RacePass 18 to 24 scheme. Restaurant and hospitality packages are also available."
+    ],
+    [
+      "What to wear",
+      "There is no formal dress code: come dressed to feel your best. The course is largely open and high up, so bring layers and an umbrella. Fancy dress is fine if it is not offensive, but the course asks you not to wear team kits."
+    ],
+    [
+      "Food and drink",
+      "The main options are the Denman Room Bar and AP's Bar, which has Devon pasties, homemade soup and cakes; there is also a burger van behind the stands, and menus change from meeting to meeting. The Desert Orchid Restaurant is the sit-down option. You cannot bring your own food or drink into the main enclosure and stands, apart from baby food or for medical needs (email the course first). The course is cashless and has no cash machine, but on-course bookmakers take cash."
+    ],
+    [
+      "Families and accessibility",
+      "Under-18s go free, and children aged 15 and under must stay with their adult. Dogs are not allowed, except assistance dogs. The Haldon and Brockman Stands have lifts and accessible toilets, and there are wheelchair viewing spots by the Paddock, near the Owners and Trainers Bar and in the Haldon Stand gallery."
+    ]
+  ],
+  "facts": [
+    "At about 850 feet above sea level, Exeter is often described as the highest racecourse in Britain.",
+    "Best Mate, the three-time Cheltenham Gold Cup winner, collapsed and died during the Haldon Gold Cup at Exeter on 1 November 2005.",
+    "Records show racing on Haldon Hill as far back as 1738, and until the early 1990s the course was officially called Devon and Exeter."
+  ],
+  "home": [
+    "Exeter is a Jockey Club course, so its racing is shown live on <strong>Racing TV</strong>.",
+    "The season runs from October to April, with afternoon cards on weekdays and some weekends, plus an evening meeting in April. Check our tips above in the morning, then watch on Racing TV or a bookmaker's live stream. Most bookmakers want a funded account or a bet on the race before you can watch, so check the terms."
+  ],
+  "fixtures": [
+    {
+      "date": "2026-12-17",
+      "session": "Afternoon",
+      "note": "Christmas Cup Raceday"
+    },
+    {
+      "date": "2027-01-01",
+      "session": "Afternoon",
+      "note": "New Year's Day Racing"
+    },
+    {
+      "date": "2027-03-25",
+      "session": "Afternoon",
+      "note": "Haldon Hill Spring Meeting"
+    }
+  ],
+  "fixturesSource": "https://www.thejockeyclub.co.uk/exeter/",
+  "sources": [
+    ["Dress code", "https://www.thejockeyclub.co.uk/exeter/plan-your-day/dress-code/"],
+    ["Directions and parking", "https://www.thejockeyclub.co.uk/exeter/visitor-info/directions-and-parking/"],
+    ["FAQs", "https://www.thejockeyclub.co.uk/exeter/visitor-info/faqs/"],
+    ["Transport options", "https://www.thejockeyclub.co.uk/exeter/visitor-info/transport-options/"],
+    ["Haldon Gold Cup moved to Aintree (Sporting Life)", "https://www.sportinglife.com/racing/news/aintree-to-stage-haldon-gold-cup-as-west-country-weekend-cancelled/235068"],
+    ["Racing Post course map", "https://www.racingpost.com/profile/course/14/exeter/course-map/"],
+    ["Wikipedia", "https://en.wikipedia.org/wiki/Exeter_Racecourse"]
+  ]
+}

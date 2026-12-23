@@ -1,0 +1,59 @@
+{
+  "name": "Warwick",
+  "updated": "2026-12-12",
+  "kicker": "Warwick racing tips, results and course guide",
+  "seoTitle": "Warwick Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Warwick today, with results, plus a guide to the Classic Chase, the tight left-handed jumps track and trains to the course.",
+  "intro": "Our Top Rated tip for every race at Warwick, the jumps course in the shadow of Warwick Castle and home of the Classic Chase, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Warwick is a <strong>left-handed jumps course</strong> with a circuit of about 1m5f. The Racing Post sums it up as having <strong>tight turns and a short run-in</strong>, and course guides describe the five fences down the back straight as coming in quick succession, which tests a horse's jumping rhythm.",
+    "Tight bends and a short run-in usually help horses that race handily and jump fluently, because it is harder to make up ground late than on a big galloping track. Even so, the Classic Chase over about 3m5f with 22 fences is a proper stamina test, and sponsors William Hill offer a bonus to connections of a horse that wins it and the Grand National in the same season.",
+    "Warwick has staged only jump racing since 2014, when its last Flat meeting was held. The season runs from September to May, with around 18 fixtures a year, so winter ground can be soft."
+  ],
+  "trackFacts": [
+    ["Direction", "Left-handed"],
+    ["Circuit", "About 1m5f"],
+    ["Bends", "Tight"],
+    ["Run-in", "Short"],
+    ["Racing", "Jumps only, September to May"],
+    ["Suits", "Handy, fluent jumpers"]
+  ],
+  "bigRaces": [
+    "<strong>William Hill Classic Chase</strong> (Premier Handicap, about 3m5f), run each January and dating back to the 1970s. In 2027 it is on <strong>Saturday 16 January</strong>, alongside the Grade 2 Hampton Novices' Chase. The 2025 and 2026 runnings were abandoned.",
+    "<strong>Kingmaker Chase Day</strong> on Saturday 13 February 2027, featuring the Grade 2 Kingmaker Novices' Chase over 2m.",
+    "<strong>Moore & Tibbits New Year's Eve Racing</strong> on Thursday 31 December 2026, with a party Course Enclosure open only on that day."
+  ],
+  "going": [
+    ["Getting there", "Warwick station is about a mile from the course, roughly a 20-minute walk, and Warwick Parkway is a short taxi ride away. Both are on the Chiltern line between London Marylebone and Birmingham Snow Hill. Stagecoach buses including the 16, X17 and X18 serve Warwick from Coventry, Leamington Spa and Stratford-upon-Avon. By car, leave the M40 at Junction 15 and take the A429 into Warwick; the course is on Hampton Street, just off it. Postcode CV34 6HN."],
+    ["Parking", "Free for cars and coaches. Blue Badge parking is at the entrance to the Main Enclosure, and stewards will direct you there. Overnight parking is not allowed. There are two EV fast chargers near the entrance, though access can be limited on racedays."],
+    ["Tickets and enclosures", "On most days there is one Main Enclosure, with the pre-parade and parade rings, the winner's enclosure, covered tiered grandstands looking up the home straight and the betting ring. The Course Enclosure in the middle of the track opens only on New Year's Eve, with live music. Tickets for Classic Chase Day 2027 start at £32, and a free racecard is included from 2027. Under-18s go free with a responsible adult (up to three per adult)."],
+    ["What to wear", "There is no formal dress code; the course asks you to dress to feel your best. Much of the course is open, so bring layers and an umbrella. Fancy dress is welcome unless it is offensive, and you are asked not to wear football or other club kit."],
+    ["Food and drink", "The Main Grandstand has the Westgate bar and food hall, the Scudamore bar (Tom's Pies and Hook Norton beers) and the sporting-lodge-style Dukes bar. There is also the quieter Castle Bar and a bar in the Betting Hall. Bars are contactless only; cash is taken by the Tote and on-course bookmakers. You cannot bring your own food and drink."],
+    ["Families and accessibility", "Under-18s go free, and those aged 15 and under must stay with their adult. There are raised viewing platforms by the parade ring and in the main enclosure, wheelchair viewing on both levels of the grandstand, accessible toilets and wheelchair-accessible bars. Assistance dogs are welcome. A free personal assistant ticket is available if you apply at least five days ahead on 01926 405560 (a Blue Badge is not accepted as proof)."]
+  ],
+  "facts": [
+    "Racing at Warwick can be traced back to 1694, and the first stand was built in the early 1800s. Parts of it are still standing among the later buildings.",
+    "Warwick held its last Flat meeting on 26 August 2014 and has been a jumps-only course since.",
+    "One For Arthur won the 2017 Classic Chase and went on to win the Grand National that April."
+  ],
+  "home": [
+    "Warwick is a Jockey Club course and its racing is shown on <strong>Racing TV</strong>. The course says Classic Chase Day on Saturday 16 January 2027 will be live on <strong>ITV</strong>.",
+    "Warwick is mostly an afternoon course in midweek and on Saturdays, with a couple of evening meetings in May. Check our tips above in the morning, then follow the races on Racing TV or a bookmaker's live stream. Most bookmakers need a funded account or a bet on the race before you can watch, so check the terms first."
+  ],
+  "fixtures": [
+    {"date": "2026-12-31", "session": "Afternoon", "note": "New Year's Eve Racing"},
+    {"date": "2027-01-16", "session": "Afternoon", "note": "Classic Chase Day"},
+    {"date": "2027-02-13", "session": "Afternoon", "note": "Kingmaker Chase Day"},
+    {"date": "2027-05-08", "session": "Evening", "note": "Ladies Night"}
+  ],
+  "fixturesSource": "https://www.thejockeyclub.co.uk/warwick/the-racing/",
+  "sources": [
+    ["Warwick Racecourse (The Jockey Club)", "https://www.thejockeyclub.co.uk/warwick/the-racing/"],
+    ["Classic Chase Day", "https://www.thejockeyclub.co.uk/warwick/events-tickets/classic-chase-day/"],
+    ["Transport options", "https://www.thejockeyclub.co.uk/warwick/visitor-info/transport-options/"],
+    ["FAQs", "https://www.thejockeyclub.co.uk/warwick/visitor-info/faqs/"],
+    ["History", "https://www.thejockeyclub.co.uk/warwick/about/history/"],
+    ["Racing Post course map", "https://www.racingpost.com/profile/course/85/warwick/course-map/"],
+    ["Wikipedia: Warwick Racecourse", "https://en.wikipedia.org/wiki/Warwick_Racecourse"]
+  ]
+}

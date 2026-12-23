@@ -1,0 +1,62 @@
+{
+  "name": "Thirsk",
+  "updated": "2026-12-12",
+  "kicker": "Thirsk racing tips, results and course guide",
+  "seoTitle": "Thirsk Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Thirsk today, with results, plus a guide to the sharp left-handed track, the Thirsk Hunt Cup and getting there by train.",
+  "intro": "Our Top Rated tip for every race at Thirsk, the North Yorkshire Flat track whose railway station sits at the end of the six-furlong chute, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Thirsk is a Flat-only course with a <strong>left-handed oval of about 1m2f</strong>. The Racing Post describes it as sharp and almost level, and the run-in from the home bend is short: just over 3 furlongs by the course's own figure, about 4 by the Racing Post's. Horses that race handily and can quicken off the bend tend to suit a track like this better than long-striding gallopers that need time to wind up.",
+    "Sprints up to 6f are run on a <strong>straight course</strong> that the course describes as slightly undulating. High-drawn horses are often said to have the edge on the straight course when the ground is good or faster, but draw biases change with the going and field size, so treat the draw as one factor among many.",
+    "Racing runs from April to September, so the ground is often on the quick side in high summer. The feature handicaps, such as the Thirsk Hunt Cup over a mile and the William Hill Summer Cup over 6f, usually attract big fields."
+  ],
+  "trackFacts": [
+    ["Direction", "Left-handed"],
+    ["Shape", "Oval, sharp and almost level"],
+    ["Circuit", "About 1m2f"],
+    ["Run-in", "Short, about 3f to 4f"],
+    ["Straight course", "6f, slightly undulating"],
+    ["Racing", "Flat only, April to September"]
+  ],
+  "bigRaces": [
+    "<strong>Thirsk Hunt Cup</strong> (1 mile handicap), first run in 1859 over a much longer trip and worth about £60,000 in 2026. In 2027 it is on <strong>Saturday 1 May</strong>.",
+    "<strong>William Hill Summer Cup</strong> (6f handicap), one of the course's major summer races. In 2027 it is on <strong>Saturday 31 July</strong>.",
+    "<strong>Sky Bet Sunday Series</strong> raceday on Sunday 11 July 2027, which the course says is live on ITV."
+  ],
+  "going": [
+    ["Getting there", "Thirsk station is at the end of the racecourse's six-furlong chute, about a 15-minute walk, with Grand Central and TransPennine Express trains (East Coast main line expresses do not stop there). A free shuttle bus runs between the station and the course on every raceday, from two hours before the first race until after the last. The number 70 bus (Northallerton to Ripon) also stops at the racecourse. By car, the course is on Station Road, on the A61 Thirsk to Ripon road just west of the town centre. Postcode YO7 1QL."],
+    ["Parking", "All parking is free. The Public Car Park on the south side of Station Road is closest to the Grandstand, Paddock and Picnic Enclosure and has a Blue Badge area near the entrance. Premier badge holders have their own car park at the eastern end. Park and View, next to the Family Enclosure at the western end, lets you picnic from your car boot beside the track (up to four adults per car); buy it in advance or at the gate. Overnight parking is not allowed."],
+    ["Tickets and enclosures", "There are two enclosures. The Premier Enclosure has viewing by the winning post, the Kilburn Suite restaurant, the Cherry Tree and White Horse bars and a rooftop terrace bar. The Grandstand, Paddock and Picnic Enclosure gives you grandstand seating, the parade ring and winner's enclosure, the betting ring, a bandstand with live music and a picnic area. The course offers a Family Ticket for two adults and their children on non-Saturday racedays (£25 in advance, £30 on the day) and a £12 senior concession in the Grandstand enclosure. A 2027 Premier Season Ticket covering all 16 fixtures is £180 until 31 December 2026, then £195."],
+    ["What to wear", "The Premier Enclosure has a dress code: men need a collared shirt with smart trousers or tailored shorts (jackets and ties are optional), and sportswear, fancy dress, casual shorts and torn or ripped clothing are not allowed. Women are asked to dress smartly, and hats and fascinators are popular. The Grandstand enclosure is more relaxed."],
+    ["Food and drink", "Premier racegoers can eat in the Kilburn Suite or use the Premier bars and rooftop terrace. In the Grandstand enclosure there are snack and fast food outlets and bars. Picnics are allowed only in the Grandstand, Paddock and Picnic Enclosure, with up to four cans of beer or cider or one bottle of wine or fizz per person; no spirits."],
+    ["Families and accessibility", "Children's activities in the Grandstand enclosure are free, including an adventure playground and bouncy castles on Saturdays, Family Days and in school holidays. A free ticket for a personal assistant is available through the Access Card scheme (a Blue Badge is not accepted as proof), and the course supports the Sunflower Lanyard scheme for hidden disabilities. You can book a familiarisation visit on a non-raceday; call the Access Officer on 01845 522276."]
+  ],
+  "facts": [
+    "Racing near Thirsk goes back to at least 1612, on the Hambleton course at the top of Sutton Bank. The present course held its first meeting in March 1855.",
+    "In 1989, after drainage problems forced the abandonment of racing at Doncaster's St Leger meeting, Thirsk staged Doncaster's November Cup that autumn.",
+    "James Herriot, the vet and author who based his fictional Darrowby on Thirsk, sometimes worked as a vet at the racecourse on racedays."
+  ],
+  "home": [
+    "Thirsk is an independent course and its racing is shown on <strong>Racing TV</strong>. The course says its Sky Bet Sunday Series meeting on Sunday 11 July 2027 will be live on <strong>ITV</strong>.",
+    "Almost every Thirsk fixture is an afternoon meeting between mid-April and mid-September, with a single evening card in August. If you are following from home, read our tips above before racing and watch on Racing TV or a bookmaker's live stream. Bookmakers usually ask for a funded account or a bet on the race before they let you watch, so check the terms."
+  ],
+  "fixtures": [
+    {"date": "2027-04-17", "session": "Afternoon", "note": "Season Opener"},
+    {"date": "2027-05-01", "session": "Afternoon", "note": "Thirsk Hunt Cup"},
+    {"date": "2027-05-15", "session": "Afternoon", "note": "Sky Bet Irish Day"},
+    {"date": "2027-07-11", "session": "Afternoon", "note": "Sky Bet Sunday Series"},
+    {"date": "2027-07-31", "session": "Afternoon", "note": "William Hill Summer Cup"},
+    {"date": "2027-09-04", "session": "Afternoon", "note": "Ladies' Day"},
+    {"date": "2027-09-13", "session": "Afternoon", "note": "Season Finale"}
+  ],
+  "fixturesSource": "https://www.thirskracecourse.net/fixtures-tickets/",
+  "sources": [
+    ["Thirsk Racecourse fixtures", "https://www.thirskracecourse.net/fixtures-tickets/"],
+    ["Public transport", "https://www.thirskracecourse.net/plan-your-day/car-parking-transport/public-transport/"],
+    ["Car parking", "https://www.thirskracecourse.net/plan-your-day/car-parking-transport/car-parking/"],
+    ["Enclosures and prices", "https://www.thirskracecourse.net/plan-your-day/"],
+    ["History", "https://www.thirskracecourse.net/about/"],
+    ["Racing Post course map", "https://www.racingpost.com/profile/course/80/thirsk/course-map/"],
+    ["Wikipedia: Thirsk Racecourse", "https://en.wikipedia.org/wiki/Thirsk_Racecourse"]
+  ]
+}

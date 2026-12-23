@@ -1,0 +1,152 @@
+{
+  "name": "Fairyhouse",
+  "updated": "2026-12-12",
+  "kicker": "Fairyhouse racing tips, results and course guide",
+  "seoTitle": "Fairyhouse Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Fairyhouse today, with results and our record, plus a guide to the Irish Grand National, Easter Festival and getting there.",
+  "intro": "Our Top Rated tip for every race at Fairyhouse, home of the Irish Grand National since 1870, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Fairyhouse, in County Meath, is a <strong>right-handed track</strong> with a circuit of about 1m6f and a home straight of about two and a half furlongs that rises slightly to the finish. Jump racing runs through the winter and spring, and the Flat fixtures are mostly summer evening meetings.",
+    "The Racing Post describes it as a galloping track with a slightly uphill finish of about three furlongs, so a horse needs to stay the trip and still have something left for the climb to the line.",
+    "The Irish Grand National, a handicap chase over about 3m5f with 24 fences to jump, is a serious test of stamina and jumping."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Right-handed"
+    ],
+    [
+      "Shape",
+      "Galloping, roughly square"
+    ],
+    [
+      "Circuit",
+      "About 1m6f"
+    ],
+    [
+      "Home straight",
+      "About 2½ furlongs, slight uphill finish"
+    ],
+    [
+      "Racing",
+      "Jumps, plus summer evening Flat"
+    ],
+    [
+      "Irish Grand National",
+      "About 3m5f, 24 fences"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Easter Festival</strong>, Saturday 27 to Monday 29 March 2027, with more than €1.25 million in prize money: Style Day on the Saturday, a Family Day with Grade 1 racing on Easter Sunday, and the <strong>BOYLE Sports Irish Grand National</strong> on Easter Monday, 29 March.",
+    "<strong>Dan & Joan Moore Memorial Chase Day</strong>, Saturday 9 January 2027.",
+    "<strong>Winter Festival</strong> in late November, whose Grade 1 races include the Hatton's Grace Hurdle. HRI's 2027 list has Fairyhouse racing on Saturday 27 and Sunday 28 November."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "Fairyhouse is at Ratoath, County Meath, about 25km from Dublin city centre and 20km from Dublin Airport (Eircode A85 XK30). From Dublin, take the N3/M3 to Exit 5 (Ratoath/Fairyhouse), turn right onto the R155 and follow it for about two miles. The nearest station is M3 Parkway, with trains from Dublin Connolly, and a free shuttle runs from there for the Winter and Easter Festivals. At the festivals the course also sells return bus tickets from Wellington Quay in Dublin."
+    ],
+    [
+      "Parking",
+      "Free, but arrive early on busy days. There are 10 disabled spaces at the enclosure entrance, plus four EV chargers."
+    ],
+    [
+      "Tickets and enclosures",
+      "A General Admission ticket covers the whole enclosure and is cheaper online than at the gate. Tickets for New Year's racing on 3 January 2027 are €20 and Easter Festival tickets start at €25. Children 14 and under go free with an adult; from 15 they pay the student price. At festivals, the Real Deal bundle adds a racecard and vouchers for food, a drink and a Tote bet. Under-18s must stay with a parent or guardian, and ID is checked for alcohol."
+    ],
+    [
+      "What to wear",
+      "There is no strict dress code. Smart casual is recommended in the Bobbyjo restaurant and private suites, and elsewhere wear what is comfortable, with an eye on the Irish weather."
+    ],
+    [
+      "Food and drink",
+      "The House Restaurant and café are open to all racegoers, with the Bobbyjo restaurant and private suites for hospitality. Festivals add outdoor food stalls, coffee vans and live music in the marquee after racing."
+    ],
+    [
+      "Families and accessibility",
+      "Easter Sunday is Family Day, with free children's entertainment. There is accessible viewing of the parade ring and the track, and free wifi across the course."
+    ]
+  ],
+  "facts": [
+    "The first meeting at Fairyhouse was in 1848, and the first Irish Grand National was run here in 1870. The winner, Sir Robert Peel, earned 167 sovereigns.",
+    "Brown Lad is the most successful horse in the race's history, a three-time winner in the 1970s.",
+    "The Easter Monday meeting drew so many racegoers from the capital that it became known as the Dubs' Day Out."
+  ],
+  "home": [
+    "All Fairyhouse racing is live on <strong>Racing TV</strong> in the UK and Ireland. In Ireland, the Irish Grand National is usually shown live and free to air on <strong>RTÉ2</strong> and the RTÉ Player.",
+    "Jumps meetings are afternoon cards, and the summer Flat fixtures are mostly evening racing. Check our tips in the morning and watch on TV or a bookmaker's live stream, which usually needs a funded account or a bet on the race; read the terms before you rely on it."
+  ],
+  "fixtures": [
+    {
+      "date": "2026-12-12",
+      "session": "Afternoon",
+      "note": "Jumps"
+    },
+    {
+      "date": "2027-01-03",
+      "session": "Afternoon",
+      "note": "New Year's Racing"
+    },
+    {
+      "date": "2027-01-09",
+      "session": "Afternoon",
+      "note": "Dan & Joan Moore Memorial Chase Day"
+    },
+    {
+      "date": "2027-01-14",
+      "session": "Afternoon",
+      "note": "Jump Into January"
+    },
+    {
+      "date": "2027-02-06",
+      "session": "Afternoon",
+      "note": "Jumps"
+    },
+    {
+      "date": "2027-02-16",
+      "session": "Afternoon",
+      "note": "Jumps"
+    },
+    {
+      "date": "2027-02-27",
+      "session": "Afternoon",
+      "note": "Jumps"
+    },
+    {
+      "date": "2027-03-27",
+      "session": "Afternoon",
+      "note": "Easter Festival: Style Day"
+    }
+  ],
+  "fixturesSource": "https://www.hri.ie/fixture-list",
+  "sources": [
+    [
+      "Fairyhouse: about us",
+      "https://www.fairyhouse.ie/about-us"
+    ],
+    [
+      "Directions and parking",
+      "https://www.fairyhouse.ie/directions-and-parking"
+    ],
+    [
+      "FAQ",
+      "https://www.fairyhouse.ie/faq"
+    ],
+    [
+      "Easter Festival 2027",
+      "https://www.fairyhouse.ie/easter-festival"
+    ],
+    [
+      "Racing Post course map",
+      "https://www.racingpost.com/profile/course/182/fairyhouse/course-map/"
+    ],
+    [
+      "RTÉ: Soldier In Milan wins Irish Grand National",
+      "https://www.rte.ie/sport/racing/2026/0406/1566924-soldier-in-milan-wins-irish-grand-national"
+    ],
+    [
+      "Wikipedia: Irish Grand National",
+      "https://en.wikipedia.org/wiki/Irish_Grand_National"
+    ]
+  ]
+}

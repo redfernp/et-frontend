@@ -1,0 +1,142 @@
+{
+  "name": "York",
+  "updated": "2026-12-12",
+  "kicker": "York racing tips, results and course guide",
+  "seoTitle": "York Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at York, with results and our York record, plus a guide to the Knavesmire, the Ebor Festival, enclosures and trains.",
+  "intro": "Our Top Rated tip for every race at York, with the result of every past tip, plus a guide to the Knavesmire for racegoers and anyone watching from home.",
+  "track": [
+    "York is a <strong>Flat-only, left-handed course</strong> on the Knavesmire, just south-west of the city centre. It was a horseshoe until 2005, when a new bend was added so it could stage Royal Ascot; it is now a full circuit of about two miles, and the round course turns into a home straight of almost <strong>5 furlongs</strong>.",
+    "It is very flat with sweeping bends, a fair test that suits a <strong>powerful, long-striding galloper</strong>. The long straight means most horses get a clear run at some point, though they still need to stay the trip. Sprints over 5f and 6f are run on a straight course, and 7f races start on a spur with an elbow into the straight.",
+    "Course guides report a slight advantage for low draws in round-course races up to 1m4f, stronger on fast ground, and that fields have tended to come down the centre on soft ground. Treat that as a guide, not a rule. The ground can get very testing after rain, and flooding has caused abandonments in the past."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Left-handed"
+    ],
+    [
+      "Shape",
+      "Flat, almost U-shaped, now a full circuit"
+    ],
+    [
+      "Circuit",
+      "About 2 miles"
+    ],
+    [
+      "Home straight",
+      "Almost 5 furlongs"
+    ],
+    [
+      "Straight course",
+      "5f and 6f; 7f starts on a spur"
+    ],
+    [
+      "Suits",
+      "Powerful gallopers"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Dante Festival</strong>, <strong>Wednesday 12 to Friday 14 May 2027</strong>, with the Tattersalls Musidora Stakes, the Al Basti Equiworld, Dubai Dante Stakes (a Derby trial) and the Boodles Yorkshire Cup.",
+    "<strong>John Smith's Meeting</strong>, <strong>Friday 9 and Saturday 10 July 2027</strong>, home of the John Smith's Cup.",
+    "<strong>Sky Bet Ebor Festival</strong>, <strong>Wednesday 18 to Saturday 21 August 2027</strong>, with the Juddmonte International, the Yorkshire Oaks, the Nunthorpe and the Ebor, the most valuable Flat handicap in Europe."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "The course is about a mile from York city centre, and on racedays there is a marked walking route from town. York station has fast trains from London King's Cross (from about 1 hour 52 minutes) and direct services from Edinburgh, Manchester and Birmingham. The 197 shuttle bus runs from stand RJ opposite the station from 11am to 1pm (£4 return, £2.50 single), and First Bus service 3 from Askham Bar Park and Ride stops at Mount Vale near the course (£3.90 return). Drivers should use the A64, then follow the yellow raceday signs rather than satnav; the postcode is YO23 1EX."
+    ],
+    [
+      "Parking",
+      "Free. Car Park A is for cars, Car Park C for minibuses and larger vehicles. Cars left overnight must be moved by 10am the next day."
+    ],
+    [
+      "Tickets and enclosures",
+      "Choose from the County Stand, the Grandstand and Paddock, and the Clocktower Enclosure. Clocktower tickets cannot be booked in advance and are sold on the day from £5, first come, first served. Under-18s go free with an adult in all three, with terms on Music Showcase Weekend."
+    ],
+    [
+      "What to wear",
+      "The County Stand has a dress code for men: collared shirt, jacket and tie (short sleeves, bow ties, cravats, dress shorts, trainers and jeans are also accepted). There is no formal code for women there, though most dress up. The Grandstand and Paddock has no dress code, and family-friendly fancy dress is fine. The Clocktower Enclosure is outdoors, so dress for the weather."
+    ],
+    [
+      "Food and drink",
+      "Picnics are welcome in the Clocktower Enclosure, including your own alcohol, but no glass, barbecues or gazebos. Mobile units behind the Clocktower building sell hot food and drinks, and there is a barbecue unit on Saturdays."
+    ],
+    [
+      "Families and accessibility",
+      "Children are free with an adult, which makes a summer Saturday on the Clocktower bank a cheap day out. There is a trackside accessible viewing area next to the winning post, step-free access to the Clocktower viewing area at both ends, and accessible toilets (RADAR key). If you buy an advance ticket you can apply for one free Essential Companion ticket, at least five days before the meeting."
+    ]
+  ],
+  "facts": [
+    "The highwayman Dick Turpin was hanged on the Knavesmire in 1739, a few years after racing moved there.",
+    "Royal Ascot was held at York in 2005 while Ascot was rebuilt, which is why York's horseshoe track gained its extra bend.",
+    "York's Gimcrack Club, formed in 1770, is said to be the first racing club in the world."
+  ],
+  "home": [
+    "York's racing is shown on <strong>Racing TV</strong>. ITV covers the big meetings, including five live races a day at the Sky Bet Ebor Festival in August.",
+    "York only races from May to October, nearly always in the afternoon, with a few Music Showcase meetings that run into the evening. Check our tips above on the morning of a meeting and watch on Racing TV or a bookmaker's live stream; check the terms first, as most bookmakers want a funded account or a bet before they let you watch."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-05-12",
+      "session": "Afternoon",
+      "note": "Dante Festival, Musidora Stakes"
+    },
+    {
+      "date": "2027-05-13",
+      "session": "Afternoon",
+      "note": "Dante Festival, Dante Stakes"
+    },
+    {
+      "date": "2027-05-14",
+      "session": "Afternoon",
+      "note": "Dante Festival, Yorkshire Cup"
+    },
+    {
+      "date": "2027-05-22",
+      "session": "Afternoon",
+      "note": "May Spring Meeting"
+    },
+    {
+      "date": "2027-06-11",
+      "session": "Afternoon",
+      "note": "June Meeting, Mid-Summer Raceday"
+    },
+    {
+      "date": "2027-06-12",
+      "session": "Afternoon",
+      "note": "June Meeting, Macmillan Charity Raceday"
+    }
+  ],
+  "fixturesSource": "https://www.yorkracecourse.co.uk/season-at-a-glance.html",
+  "sources": [
+    [
+      "York Racecourse: season at a glance",
+      "https://www.yorkracecourse.co.uk/season-at-a-glance.html"
+    ],
+    [
+      "Getting here",
+      "https://www.yorkracecourse.co.uk/getting-here.html"
+    ],
+    [
+      "What to wear",
+      "https://www.yorkracecourse.co.uk/what-to-wear.html"
+    ],
+    [
+      "Clocktower Enclosure",
+      "https://www.yorkracecourse.co.uk/clocktower-enclosure.html"
+    ],
+    [
+      "Racing Post course map",
+      "https://www.racingpost.com/profile/course/107/york/course-map/"
+    ],
+    [
+      "ITV Racing at the Sky Bet Ebor Festival 2026",
+      "https://www.itv.com/racing/articles/itv-racing-at-the-sky-bet-ebor-festival-2026"
+    ],
+    [
+      "Wikipedia: York Racecourse",
+      "https://en.wikipedia.org/wiki/York_Racecourse"
+    ]
+  ]
+}

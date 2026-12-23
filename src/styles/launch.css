@@ -212,3 +212,45 @@ html .page-shell:not(.with-sidebar) .cms-content p, html .page-shell:not(.with-s
 @media (max-width: 600px) {
   .cms-content .et-offer-hero { flex-direction: column; align-items: flex-start; }
 }
+/* Tissue Hub tips tables (Daily Top Rated, Dark Horses, racecourse pages) */
+.hub-tips td strong, .hub-tips td .hub-sub { display: block; }
+.hub-tips td .hub-sub { color: var(--et-muted); font-size: 13px; font-weight: 500; }
+.hub-tips td.hub-price strong { font-size: 16px; }
+.hub-tips tr.hub-row-won td { background: #eaf6ee; }
+.hub-tips .hub-won, .hub-tips .hub-placed, .hub-tips .hub-lost, .hub-tips .hub-void, .hub-tips .hub-pending { display: inline-block; padding: 2px 9px; border-radius: 20px; font-size: 13px; font-weight: 800; white-space: nowrap; }
+.hub-tips .hub-won { background: #1f7a44; color: #fff !important; }
+.hub-tips .hub-placed { background: #dff1e6; color: #1f5f38; }
+.hub-tips .hub-lost { background: #eef2f5; color: #4c5a67; }
+.hub-tips .hub-void, .hub-tips .hub-pending { background: #fff4e9; color: #6b3a10; }
+.hub-record { padding: 10px 14px; border-radius: 8px; background: #f3f7fa; }
+.hub-day { margin-top: 24px; }
+
+/* Hub tip tables and course fixtures: fit the column on phones; tips become stacked cards. */
+.cms-content .hub-tips table, .cms-content .course-fixtures table { width: 100%; min-width: 0; }
+@media (max-width: 640px) {
+  .cms-content .hub-tips thead { display: none; }
+  .cms-content .hub-tips table, .cms-content .hub-tips tbody { display: block; }
+  .cms-content .hub-tips tr { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px 12px; padding: 12px; border-bottom: 1px solid #e3e9ee; }
+  .cms-content .hub-tips tr.hub-row-won { background: #eaf6ee; }
+  .cms-content .hub-tips td, .cms-content .hub-tips tr.hub-row-won td { display: block; padding: 0; border: 0; background: none; }
+  .cms-content .hub-tips td[data-label="Selection"], .cms-content .hub-tips td[data-label="Jockey / trainer"] { grid-column: 1 / -1; }
+  .cms-content .hub-tips td[data-label="Selection"] { order: -2; }
+  .cms-content .hub-tips td[data-label="Date"], .cms-content .hub-tips td[data-label="Time"], .cms-content .hub-tips td[data-label="Course"] { order: -3; font-weight: 700; }
+  .cms-content .hub-tips td[data-label="Our price"]::before, .cms-content .hub-tips td[data-label="Forecast SP"]::before, .cms-content .hub-tips td[data-label="Result"]::before { content: attr(data-label); display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--et-muted); }
+}
+
+/* /racecourses: the course directory, in columns. */
+.cms-content ul.racecourse-directory { list-style: none; padding: 0; margin: 0 0 28px; columns: 3 200px; column-gap: 28px; }
+.cms-content ul.racecourse-directory li { break-inside: avoid; margin: 0 0 8px; }
+/* Football tips from the hub (football-*.html, accumulator, Champions League) */
+.hub-football td[data-label="Tip"] strong { white-space: nowrap; }
+.hub-holding table { width: 100%; min-width: 0 !important; }
+.cms-content .hub-holding td { padding: 18px 14px; text-align: center; color: #6b3a10; background: #fff4e9; font-weight: 700; white-space: normal !important; }
+@media (max-width: 760px) {
+  .cms-content .hub-football td[data-label="Match"] { grid-column: 1 / -1; order: -2; }
+  .cms-content .hub-football td[data-label="League"] { grid-column: 1 / -1; order: -1; font-size: 13px; }
+  .cms-content .hub-football td[data-label="Date"], .cms-content .hub-football td[data-label="Time"] { order: -3; font-weight: 700; }
+  .cms-content .hub-football td[data-label="Tip"]::before, .cms-content .hub-football td[data-label="Odds"]::before { content: attr(data-label); display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--et-muted); }
+  .cms-content .hub-holding table, .cms-content .hub-holding tbody, .cms-content .hub-holding tr { display: block; }
+  .cms-content .hub-holding tr td { display: block; }
+}

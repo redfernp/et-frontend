@@ -1,0 +1,128 @@
+{
+  "name": "Tramore",
+  "updated": "2026-12-12",
+  "kicker": "Tramore racing tips, results and course guide",
+  "seoTitle": "Tramore Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Tramore today, with results, plus a guide to the sharp seaside track, New Year's Day racing and the August Festival.",
+  "intro": "Our Top Rated tip for every race at Tramore, the Waterford seaside course that races on New Year's Day, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Tramore sits on Graun Hill above the seaside town, with views over Tramore Strand. It is a <strong>right-handed track with a circuit of just over seven furlongs</strong>, and it stages both jumps and Flat racing.",
+    "The course describes a steady climb, then a descent towards the second-last fence and a rise into an <strong>uphill home straight</strong>, with five fences on each lap. With sharp bends and constant changes of gradient, it is a specialist track that suits agile, handy horses and riders who know it, more than big, long-striding types.",
+    "The course is a Grade Two venue racing from New Year's Day to late November, with 12 fixtures on the 2027 list."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Right-handed"
+    ],
+    [
+      "Circuit",
+      "Just over 7f"
+    ],
+    [
+      "Fences",
+      "Five a circuit"
+    ],
+    [
+      "Finish",
+      "Uphill"
+    ],
+    [
+      "Racing",
+      "Jumps and Flat"
+    ],
+    [
+      "Suits",
+      "Agile, handy horses"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>New Year's Day</strong> racing on Friday 1 January 2027.",
+    "The <strong>August Festival</strong>, Tramore's flagship meeting, over four days from Thursday 12 to Sunday 15 August 2027, with three evening cards and a Sunday afternoon."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "Tramore is about a 15-minute drive from Waterford, and the route to the course is signposted. Regular buses run between Waterford and Tramore, and from Tramore town centre it is a short walk or taxi ride. The nearest train station is Waterford, with connections to Dublin; continue by bus or taxi. The Eircode is X91 XP29."
+    ],
+    [
+      "Parking",
+      "Free, with several car parks close to the entrances and accessible spaces near the main access points. Arrive early on festival days, and respect the neighbours when parking."
+    ],
+    [
+      "Tickets and enclosures",
+      "Buy tickets online through the course website, where the best offers are. Under-14s go free with a paying parent or guardian, and carers go free with a paying person on showing valid carer's ID. There is no ATM on site."
+    ],
+    [
+      "Food and drink",
+      "The Bistro opens two hours before the first race for self-service meals, tea, coffee and pastries, and the course has its own fish and chip shop, Dooly's. The Inside Track Bar and the Tote Bar have TVs so you can watch indoors, and tables can be booked only in the Graun Hill Suite."
+    ],
+    [
+      "Families and accessibility",
+      "Children are welcome with a parent or guardian. The enclosures are tarmacked and wheelchair-friendly, with accessible toilets, step-free access to many areas and accessible viewing points. No dogs except guide and assistance dogs."
+    ]
+  ],
+  "facts": [
+    "Racing in Tramore began on the beach in 1785. The course moved up to Graun Hill after the strand course was breached by the sea in 1911.",
+    "Racing has been held on the present site since 1912.",
+    "In 1997 a consortium bought the course and spent five million euros upgrading it."
+  ],
+  "home": [
+    "Tramore is live on <strong>Racing TV</strong>, like every Irish course, in Ireland and the UK.",
+    "The winter meetings (New Year's Day, October and November) are in the afternoon, while most summer meetings, including three nights of the August Festival, are in the evening. Watch on Racing TV or a bookmaker's live stream, and check what the bookmaker requires (often a funded account or a bet) before relying on it."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-01-01",
+      "session": "Afternoon",
+      "note": "New Year's Day"
+    },
+    {
+      "date": "2027-08-12",
+      "session": "Evening",
+      "note": "August Festival day 1"
+    },
+    {
+      "date": "2027-08-13",
+      "session": "Evening",
+      "note": "August Festival day 2"
+    },
+    {
+      "date": "2027-08-14",
+      "session": "Evening",
+      "note": "August Festival day 3"
+    },
+    {
+      "date": "2027-08-15",
+      "session": "Afternoon",
+      "note": "August Festival day 4"
+    }
+  ],
+  "fixturesSource": "https://tramoreraces.ie/fixtures/",
+  "sources": [
+    [
+      "Tramore Races",
+      "https://tramoreraces.ie/"
+    ],
+    [
+      "Course layout",
+      "https://tramoreraces.ie/course-layout/"
+    ],
+    [
+      "Plan your visit",
+      "https://tramoreraces.ie/plan-your-visit/"
+    ],
+    [
+      "Food and drink",
+      "https://tramoreraces.ie/food-drink/"
+    ],
+    [
+      "Waterford and Tramore Racecourse (Discover Ireland)",
+      "https://www.discoverireland.ie/waterford/waterford-tramore-racecourse"
+    ],
+    [
+      "Tramore Racecourse (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Tramore_Racecourse"
+    ]
+  ]
+}

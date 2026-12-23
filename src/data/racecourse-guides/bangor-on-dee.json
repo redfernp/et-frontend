@@ -1,0 +1,93 @@
+{
+  "name": "Bangor-on-Dee",
+  "updated": "2026-12-12",
+  "kicker": "Bangor-on-Dee racing tips, results and course guide",
+  "seoTitle": "Bangor-on-Dee Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Bangor-on-Dee, with results and our record, plus a guide to the sharp track with no grandstand and the free race-day bus.",
+  "intro": "Our Top Rated tip for every race at Bangor-on-Dee, the jumps course near Wrexham with no grandstand, plus the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Bangor-on-Dee is a <strong>left-handed jumps course</strong> on the banks of the River Dee, a few miles south-east of Wrexham. There is no Flat racing: every fixture is hurdles and chases, with National Hunt flat races (bumpers) on some cards.",
+    "The Racing Post describes it as <strong>sharp and flat, with a circuit of about 1m4f and a long run-in</strong>. Horses are on the turn for much of the race, so a handy, nimble type that can hold a position tends to cope better than a big, long-striding galloper that needs time to wind up.",
+    "Because the turns come thick and fast, races are rarely slowly run for long. Form from other sharp, flat tracks is usually a better guide here than form from stiff, galloping courses."
+  ],
+  "trackFacts": [
+    ["Direction", "Left-handed"],
+    ["Character", "Sharp and flat"],
+    ["Circuit", "About 1m4f"],
+    ["Run-in", "Long"],
+    ["Racing", "Jumps only"],
+    ["Suits", "Handy, nimble horses"]
+  ],
+  "bigRaces": [
+    "<strong>North Wales National Day</strong>, one of the course's feature winter fixtures, on Friday 12 February 2027.",
+    "<strong>Listed Mares' Trophy Day</strong> in November, built around a Listed mares' novices' chase. In 2027 it is on Wednesday 10 November.",
+    "<strong>Cheltenham Trials Day</strong> on Sunday 31 January 2027, plus summer evening racing on Tuesday 1 June and Friday 25 June 2027."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "The nearest station is Wrexham General. On race days a free bus runs from the station, leaving 90 minutes before the first race and returning 20 minutes after the last; keep your rail ticket, as rail users get priority. By car the course is about 25 minutes from Chester and signed from the A483 southbound. From the south and Midlands, take the M6 and M54, then the A41 to Whitchurch and the A525 towards Wrexham. The postcode is LL13 0DA."
+    ],
+    [
+      "Parking",
+      "Free for everyone, and you can put up a gazebo in the Open Course at no charge. Accessible parking is limited, so reserve a space in advance by emailing the racecourse."
+    ],
+    [
+      "Tickets and enclosures",
+      "There are two enclosures. The Open Course is the cheaper, more relaxed option, where you can bring a picnic. The Paddock Enclosure gives you the parade ring, winning post and food court. Prices are dynamic, so booking early online is cheapest, and prices go up on the day. Children aged 17 and under go free with an adult in all enclosures, but each child needs a ticket, which you add when you book."
+    ],
+    [
+      "What to wear",
+      "There is no formal dress code in the public enclosures. Bangor has very little cover, so in winter dress for the weather and wear footwear that copes with wet grass. Denim and trainers are not allowed in the restaurants or hospitality."
+    ],
+    [
+      "Food and drink",
+      "Picnics, including your own alcohol, are allowed on the Open Course, and so are barbecues if you are considerate. No outside food or drink is allowed in the Paddock, which has a food court with a grill, pies, fish and chips and hot drinks. For a sit-down meal, book the Paddock Restaurant or Wynnstay Restaurant. Cash, most debit and credit cards and mobile payments are taken, but not American Express."
+    ],
+    [
+      "Families and accessibility",
+      "Under-18s go free, which makes it a cheap family day out, and dogs on leads are allowed on the Open Course (only assistance dogs in the Paddock). The public areas are single storey, though much of the walking is on grass, and there is an accessible viewing area in front of the stewards' tower. Carers can get a free Companion Pass. Chairs are allowed in the Paddock, but only on the grass between the parade ring and the track."
+    ]
+  ],
+  "facts": [
+    "Bangor-on-Dee says it is the only racecourse in the country without a grandstand. Everything, from the bars to the restaurants, is at ground level.",
+    "The first steeplechase meeting was on 25 February 1859, over much the same course used today.",
+    "Point-to-point racing has been held on an inner course since 2006, and those races are run right-handed, the opposite way to the main track."
+  ],
+  "home": [
+    "Bangor-on-Dee is owned by Chester Race Company, which moved its two courses to <strong>Sky Sports Racing</strong> in March 2019, so that is where you will find Bangor's racing live.",
+    "Bangor races in most months of the year, nearly always in the afternoon, with two early-evening fixtures in June. Check our tips above before the first race, then follow the action on Sky Sports Racing or through a bookmaker's live stream. Bookmakers usually ask for a funded account or a bet on the race before you can watch, so read the terms first."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-01-31",
+      "session": "Afternoon",
+      "note": "Cheltenham Trials Day"
+    },
+    {
+      "date": "2027-02-12",
+      "session": "Afternoon",
+      "note": "North Wales National Day"
+    },
+    {
+      "date": "2027-05-15",
+      "session": "Afternoon",
+      "note": "Ladies Day"
+    },
+    {
+      "date": "2027-11-10",
+      "session": "Afternoon",
+      "note": "Listed Mares' Trophy Day"
+    }
+  ],
+  "fixturesSource": "https://www.bangorondeeraces.co.uk/racing/fixtures/",
+  "sources": [
+    ["Plan your visit", "https://www.bangorondeeraces.co.uk/racing/plan-your-visit"],
+    ["FAQs", "https://www.bangorondeeraces.co.uk/racing/faqs"],
+    ["History", "https://www.bangorondeeraces.co.uk/about/history"],
+    ["Racing Post course map", "https://www.racingpost.com/profile/course/4/bangor-on-dee/course-map/"],
+    ["Chester and Bangor join Sky Sports Racing (Racing Post)", "https://www.racingpost.com/news/news/chester-and-bangor-to-join-sky-sports-racing-following-atr-rebrand/329561"],
+    ["Wikipedia", "https://en.wikipedia.org/wiki/Bangor-on-Dee_Racecourse"],
+    ["Wynnstay Restaurant", "https://www.bangorondeeraces.co.uk/wynnstay-restaurant"]
+  ]
+}

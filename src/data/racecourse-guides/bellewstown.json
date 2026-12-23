@@ -1,0 +1,143 @@
+{
+  "name": "Bellewstown",
+  "updated": "2026-12-12",
+  "kicker": "Bellewstown racing tips, results and course guide",
+  "seoTitle": "Bellewstown Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Bellewstown today, with results, plus a guide to racing on the Hill of Crockafotha, 300 years of history and getting there.",
+  "intro": "Our Top Rated tip for every race at Bellewstown, the County Meath hilltop course that first staged racing in 1726, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Bellewstown is a <strong>sharp, left-handed, undulating oval of about 1m1f</strong> on the Hill of Crockafotha in County Meath. It stages Flat and hurdle racing, with five hurdles on the circuit.",
+    "The hill shapes every race. On the sprint course horses run steeply downhill, then turn into an uphill finish on a run-in of about three furlongs. A horse needs to handle the descent and the turn, then keep going up the hill, so proven form on sharp, undulating tracks is worth more here than form on big, flat galloping courses."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Left-handed"
+    ],
+    [
+      "Shape",
+      "Sharp, undulating oval"
+    ],
+    [
+      "Circuit",
+      "About 1m1f"
+    ],
+    [
+      "Run-in",
+      "About 3f, uphill finish"
+    ],
+    [
+      "Racing",
+      "Flat and hurdles"
+    ],
+    [
+      "Hurdles",
+      "5 on the circuit"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>July meeting</strong>, three summer evenings from Thursday 1 to Saturday 3 July 2027.",
+    "<strong>August Festival</strong>, Tuesday 24 and Wednesday 25 August 2027. In 2026 this was the 300th anniversary meeting, when the new 1726 Restaurant opened."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "Leave the M1 at Exit 7 (Julianstown/Drogheda South) and join the R132 towards Drogheda. Just after the Applegreen service station at Gormanston, take the immediate left signposted Bellewstown and follow the local signs. The course is 37km from Dublin city centre and 11km south of Drogheda. By train, the course suggests Drogheda station, then a taxi. Eircode A92 EC82."
+    ],
+    [
+      "Parking",
+      "Free, with stewards to direct you when you arrive."
+    ],
+    [
+      "Tickets and enclosures",
+      "Buy online or at the gate. Gates usually open 90 minutes before the first race. A 2027 season ticket covers every Bellewstown fixture plus reciprocal days at courses in Ireland and the UK."
+    ],
+    [
+      "What to wear",
+      "There is no dress code; the course recommends smart casual."
+    ],
+    [
+      "Food and drink",
+      "There are food and drink outlets around the enclosure, including the 1726 Restaurant, and a picnic on the hill is a long-standing Bellewstown tradition."
+    ],
+    [
+      "Families and accessibility",
+      "Children 16 and under go free with an adult, and the enclosure is family-friendly. In 2026 the August meeting included a family day with free children's entertainment."
+    ]
+  ],
+  "facts": [
+    "The earliest record of racing at Bellewstown is in the Dublin Gazette in August 1726, so the course celebrated 300 years of racing in 2026.",
+    "In 1803 King George III sponsored a race here, His Majesty's Plate, worth £100.",
+    "Daniel O'Connell attended the races in 1843, during his campaign for Repeal of the Union, when an estimated 50,000 people were there."
+  ],
+  "home": [
+    "Every Bellewstown race is shown live on <strong>Racing TV</strong>, which covers all Irish racing in Ireland and the UK.",
+    "Bellewstown races on only nine days in 2027, in April, July, August and September, and summer evenings are at the heart of its season, so there is nothing to bet on there over the winter. When racing returns on Saturday 10 April, check our tips in the morning and watch on Racing TV or a bookmaker's live stream; streaming usually needs a funded account or a bet, so check the terms."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-04-10",
+      "session": "Evening"
+    },
+    {
+      "date": "2027-04-17",
+      "session": "Afternoon"
+    },
+    {
+      "date": "2027-07-01",
+      "session": "Evening",
+      "note": "July meeting"
+    },
+    {
+      "date": "2027-07-02",
+      "session": "Evening",
+      "note": "July meeting"
+    },
+    {
+      "date": "2027-07-03",
+      "session": "Evening",
+      "note": "July meeting"
+    },
+    {
+      "date": "2027-08-24",
+      "session": "Evening",
+      "note": "August Festival"
+    },
+    {
+      "date": "2027-08-25",
+      "session": "Evening",
+      "note": "August Festival"
+    },
+    {
+      "date": "2027-09-29",
+      "session": "Afternoon"
+    }
+  ],
+  "fixturesSource": "https://www.hri.ie/fixture-list",
+  "sources": [
+    [
+      "Bellewstown Racecourse",
+      "https://bellewstownraces.ie/"
+    ],
+    [
+      "Plan your visit",
+      "https://bellewstownraces.ie/plan-your-visit/"
+    ],
+    [
+      "Race meetings",
+      "https://bellewstownraces.ie/race-meetings/"
+    ],
+    [
+      "FAQ",
+      "https://bellewstownraces.ie/faq/"
+    ],
+    [
+      "300th anniversary and timeline",
+      "https://bellewstownraces.ie/2026/08/14/bellewstown-racecourse-announces-historic-300th-anniversary-celebrations-at-august-meeting-tuesday-and-wednesday-august-25th-and-26th/"
+    ],
+    [
+      "Racing Post course map",
+      "https://www.racingpost.com/profile/course/176/bellewstown/course-map/"
+    ]
+  ]
+}

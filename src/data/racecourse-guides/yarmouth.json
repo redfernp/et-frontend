@@ -1,0 +1,132 @@
+{
+  "name": "Yarmouth",
+  "updated": "2026-12-12",
+  "kicker": "Great Yarmouth racing tips, results and course guide",
+  "seoTitle": "Yarmouth Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Yarmouth today, with results, plus a guide to the Eastern Festival, the straight mile and a day at the Norfolk seaside course.",
+  "intro": "Our Top Rated tip for every race at Great Yarmouth, the seaside Flat course where Dubai Millennium won on his debut, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Great Yarmouth is a <strong>left-handed Flat course</strong> shaped like a long, narrow oval of about 1m5f, with two long straights. The Racing Post calls it flat and fair, with a <strong>run-in of about 5 furlongs</strong>, and races up to a mile are run on the <strong>straight course</strong>.",
+    "A flat, fair track with a long run-in gives most horses a chance to show their ability, and in races on the straight course there is no bend to lose ground on.",
+    "Newmarket is close by, and Yarmouth's two-year-old races are regarded as a useful guide to future stars: several Breeders' Cup winners won here early in their careers. Racing runs from April to October, mostly in the afternoon."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Left-handed"
+    ],
+    [
+      "Shape",
+      "Long, narrow oval, flat"
+    ],
+    [
+      "Circuit",
+      "About 1m5f"
+    ],
+    [
+      "Run-in",
+      "About 5f"
+    ],
+    [
+      "Straight course",
+      "Up to 1 mile"
+    ],
+    [
+      "Racing",
+      "Flat only, April to October"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>The Eastern Festival</strong>, three days in mid-September and the biggest days of the Great Yarmouth year. In 2027 it runs from <strong>Tuesday 14 to Thursday 16 September</strong>, with a Gents Day and a Ladies Day.",
+    "<strong>John Musker Fillies' Stakes</strong> (Listed, about 1m2f), the course's most valuable race, run on day two of the Eastern Festival since 1993.",
+    "<strong>Grand National Season Opener</strong> on Saturday 10 April 2027, the first Flat meeting of the year, on Grand National day."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "Great Yarmouth station is about a mile from the course, with mainline connections via Norwich. Sanders Coaches X6 and Arriva number 8 buses run from Market Gates in the town centre. By road, take the A47 from the north and the Midlands, or from the south the A11 (joining the A47 south of Norwich) or the A12 via Ipswich and Lowestoft. Postcode NR30 4AU."
+    ],
+    [
+      "Parking",
+      "Free, and there is plenty of it. Blue Badge holders have a reserved area close to the admission turnstiles (tell the stewards and display your badge); it is on grass and shingle and can be uneven, so arrive early on feature days."
+    ],
+    [
+      "Tickets and enclosures",
+      "Choose from the Premier Enclosure or the more relaxed Grandstand enclosure; for dining, the Trafalgar Restaurant is in the Lord Nelson Grandstand. Some days also have a General Enclosure, where picnics are allowed on selected racedays. You can upgrade on the day at the racecourse office if there is room. Children aged 17 and under go free with an adult, with some exclusions at the Festival and Live After Racing events."
+    ],
+    [
+      "What to wear",
+      "The Premier Enclosure is smart casual: smart jeans, tailored shorts and smart shoes are fine, but sportswear, beachwear including flip-flops, casual shorts and ripped jeans are not. The Grandstand is casual, though men are asked to keep their shirts on. On Eastern Festival days and Ladies Evening many racegoers dress up."
+    ],
+    [
+      "Food and drink",
+      "Food stalls offer fish and chips, nachos, hog roast rolls and ice cream, depending on the fixture, and the six bars all have cover and TV screens. Bars and food outlets take card and contactless only and there is no cash machine; bookmakers take cash, and Britbet takes cash or debit cards and offers cash back."
+    ],
+    [
+      "Families and accessibility",
+      "Under-18s go free with an adult and the course holds several Family Fun Days during the season, and there is a children's play area. Dogs are not allowed apart from assistance dogs. There are two raised viewing platforms, a lift to every floor of the Lord Nelson Grandstand, accessible toilets and two portable induction loops from the racecourse office. Covered viewing is only in the grandstands, up terraced steps, so bring waterproofs. A personal assistant goes free; email the course at least 24 hours ahead."
+    ]
+  ],
+  "facts": [
+    "Racing at Great Yarmouth was first recorded in 1715. The course moved from the South Denes to its present North Denes site in 1920 to make room for the fishing industry, and two grandstands were moved with it.",
+    "Dubai Millennium won on his debut at Great Yarmouth in 1998, ridden by Frankie Dettori.",
+    "Ouija Board, Raven's Pass and Wilko all won at Great Yarmouth before winning at the Breeders' Cup."
+  ],
+  "home": [
+    "Great Yarmouth is part of Arena Racing Company, so its racing is shown on <strong>Sky Sports Racing</strong>.",
+    "Most Yarmouth fixtures are midweek afternoon meetings between April and October, with a few summer evening cards. Our tips are above from the morning of each meeting; you can watch on Sky Sports Racing or a bookmaker's live stream, which usually needs a funded account or a bet on the race, so check the terms."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-04-10",
+      "session": "Afternoon",
+      "note": "Grand National Season Opener"
+    },
+    {
+      "date": "2027-09-14",
+      "session": "Afternoon",
+      "note": "Eastern Festival"
+    },
+    {
+      "date": "2027-09-15",
+      "session": "Afternoon",
+      "note": "Eastern Festival: John Musker Fillies' Stakes"
+    },
+    {
+      "date": "2027-09-16",
+      "session": "Afternoon",
+      "note": "Eastern Festival"
+    }
+  ],
+  "fixturesSource": "https://www.greatyarmouth-racecourse.co.uk/whats-on",
+  "sources": [
+    [
+      "Great Yarmouth Racecourse: what's on",
+      "https://www.greatyarmouth-racecourse.co.uk/whats-on"
+    ],
+    [
+      "Getting here",
+      "https://www.greatyarmouth-racecourse.co.uk/raceday-experience/get-here"
+    ],
+    [
+      "FAQs",
+      "https://www.greatyarmouth-racecourse.co.uk/raceday-experience/faqs"
+    ],
+    [
+      "Eastern Festival",
+      "https://www.greatyarmouth-racecourse.co.uk/racing-highlights/eastern-festival"
+    ],
+    [
+      "Venue accessibility",
+      "https://www.greatyarmouth-racecourse.co.uk/raceday-experience/venue-accessibility"
+    ],
+    [
+      "Racing Post course map",
+      "https://www.racingpost.com/profile/course/104/yarmouth/course-map/"
+    ],
+    [
+      "Wikipedia: Great Yarmouth Racecourse",
+      "https://en.wikipedia.org/wiki/Great_Yarmouth_Racecourse"
+    ]
+  ]
+}

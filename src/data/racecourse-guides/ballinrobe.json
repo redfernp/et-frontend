@@ -1,0 +1,134 @@
+{
+  "name": "Ballinrobe",
+  "updated": "2026-12-12",
+  "kicker": "Ballinrobe racing tips, results and course guide",
+  "seoTitle": "Ballinrobe Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Ballinrobe today, with results, plus a guide to the McHale Mayo National, Friday evening racing and getting to the course.",
+  "intro": "Our Top Rated tip for every race at Ballinrobe, Mayo's only racecourse and home of the McHale Mayo National, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Ballinrobe is a <strong>right-handed, sharp track</strong> set in a natural amphitheatre facing Lough Carra, about a mile outside the town on the Castlebar road. It is the only racecourse in County Mayo and stages Flat and jump racing from April to September.",
+    "The Racing Post's course profile says it favours prominent racers, and its course guide calls Ballinrobe a quirky, tight track that would not suit every horse. Horses that break well, race handily and handle tight bends tend to have the edge over hold-up types that need a long run at the leaders."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Right-handed"
+    ],
+    [
+      "Character",
+      "Sharp and tight"
+    ],
+    [
+      "Favours",
+      "Prominent racers"
+    ],
+    [
+      "Racing",
+      "Flat and jumps"
+    ],
+    [
+      "Season",
+      "April to September, mostly evenings"
+    ],
+    [
+      "Setting",
+      "Natural amphitheatre facing Lough Carra"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>McHale Raceday</strong>, with the Listed <strong>McHale Mayo National</strong> and the McHale Tiger Roll Beginners Steeplechase. In 2027 it moves from its usual Monday to <strong>Friday 21 May</strong> (evening), followed by another evening meeting on Saturday 22 May.",
+    "<strong>July Festival</strong>, two evenings on Monday 19 and Tuesday 20 July 2027."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "The course is about a mile from Ballinrobe on the main Castlebar road (N84). Eircode F31 E677."
+    ],
+    [
+      "Tickets and enclosures",
+      "General admission for 2027 is sold on the course website, and group packages go on sale in January 2027. Groups of five or more can book the Corrib Package (admission and a meal in the public Corrib self-service restaurant) or the Flexi-Friday package, usable at any of the four Friday meetings; groups of 20 or more get admission deals. Packages must be booked in advance, not on the day."
+    ],
+    [
+      "Food and drink",
+      "Lydon House Catering runs the food. The Corrib self-service restaurant is open to all racegoers, there is a fast food van, and the Coranna restaurant can be booked in advance through Lydon House."
+    ]
+  ],
+  "facts": [
+    "Ballinrobe has raced on its present site since 1921, and marked its centenary with a book, A History in the Making, edited by local historian Averil Staunton.",
+    "Tiger Roll won his first chase at Ballinrobe in 2016, before his Cheltenham and Aintree triumphs. The course now runs a beginners' chase in his name.",
+    "Ballinrobe was named Racecourse of the Year at the 2023 Horse Racing Ireland Awards."
+  ],
+  "home": [
+    "Ballinrobe is shown on <strong>Racing TV</strong>, along with every other Irish course. TG4's Rásaí Beo has also shown the Mayo National meeting live.",
+    "This is a summer track: the 2027 season starts on Friday 16 April and ends in September, so there is no racing there over the winter. Nearly every 2027 fixture is an evening meeting, four of them on Fridays. Check our tips during the day, then watch on TV or a bookmaker's live stream; you usually need a funded account or a bet to stream, so check the terms."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-04-16",
+      "session": "Evening",
+      "note": "Season opener"
+    },
+    {
+      "date": "2027-05-07",
+      "session": "Evening"
+    },
+    {
+      "date": "2027-05-21",
+      "session": "Evening",
+      "note": "McHale Raceday (McHale Mayo National)"
+    },
+    {
+      "date": "2027-05-22",
+      "session": "Evening"
+    },
+    {
+      "date": "2027-06-21",
+      "session": "Evening"
+    },
+    {
+      "date": "2027-07-19",
+      "session": "Evening",
+      "note": "July Festival"
+    },
+    {
+      "date": "2027-07-20",
+      "session": "Evening",
+      "note": "July Festival"
+    },
+    {
+      "date": "2027-08-09",
+      "session": "Evening"
+    }
+  ],
+  "fixturesSource": "https://www.hri.ie/fixture-list",
+  "sources": [
+    [
+      "Ballinrobe 2027 racing calendar",
+      "https://ballinroberacecourse.ie/ballinrobe-welcomes-exciting-changes-to-2027-racing-calendar/"
+    ],
+    [
+      "Raceday packages",
+      "https://ballinroberacecourse.ie/raceday-packages/"
+    ],
+    [
+      "Racecourse of the Year 2023",
+      "https://ballinroberacecourse.ie/ballinrobe-racecourse-secures-prestigious-racecourse-of-the-year-accolade-at-the-horse-racing-ireland-awards/"
+    ],
+    [
+      "Racing Post course map",
+      "https://www.racingpost.com/profile/course/175/ballinrobe/course-map/"
+    ],
+    [
+      "Racing Post course guide",
+      "https://www.racingpost.com/news/previews/ballinrobe-course-guide-tactics-and-ground-plus-danny-mullins-view-aZ7vH6L9kxdS"
+    ],
+    [
+      "Mayo.ie: Ballinrobe Racecourse",
+      "https://mayo.ie/visit-mayo/ballinrobe-racecourse"
+    ],
+    [
+      "TG4 Rásaí Beo 2026",
+      "https://www.tg4.ie/en/information/press/press-releases/2026-2/tg4s-rasai-beo-returns-with-live-coverage-from-fairyhouse-easter-festival/"
+    ]
+  ]
+}

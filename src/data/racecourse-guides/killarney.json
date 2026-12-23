@@ -1,0 +1,140 @@
+{
+  "name": "Killarney",
+  "updated": "2026-12-12",
+  "kicker": "Killarney racing tips, results and course guide",
+  "seoTitle": "Killarney Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Killarney today, with results, plus a guide to the summer festivals, the walk from town and racing by the Killarney lakes.",
+  "intro": "Our Top Rated tip for every race at Killarney, the Kerry course in view of the lakes and mountains, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Killarney is a <strong>left-handed, sharp oval of about 1m2f</strong> on the Ross Road, a short walk from the town. It stages Flat and jump racing, usually on the same card, at a few festivals between May and October.",
+    "It is a tight track: Discover Ireland notes that the turn after the winning post is particularly sharp. That suits handy, nimble horses that can keep a good position, more than big, long-striding types that need room and time to get going.",
+    "For racegoers, the setting is the draw. The course looks out over Killarney National Park, Ross Castle, the Lakes of Killarney and the MacGillycuddy Reeks."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Left-handed"
+    ],
+    [
+      "Shape",
+      "Sharp oval"
+    ],
+    [
+      "Circuit",
+      "About 1m2f"
+    ],
+    [
+      "Racing",
+      "Flat and jumps"
+    ],
+    [
+      "Season",
+      "May to October, mostly evenings"
+    ],
+    [
+      "Suits",
+      "Handy, nimble horses"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>May Festival</strong>, Sunday 9 to Tuesday 11 May 2027.",
+    "<strong>July Festival</strong>, five days from Monday 12 to Friday 16 July 2027, mostly evening racing.",
+    "<strong>August Festival</strong>, Thursday 19 to Saturday 21 August 2027, then a two-day <strong>October Festival</strong> on 3 and 4 October."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "Killarney's bus and train station is about half a mile from the course, and the town centre is roughly a 10-minute walk away. A shuttle bus usually runs on race days, from 90 minutes before the first race until 30 minutes after the last, and you can also take a taxi or one of the town's horse-drawn jaunting cars. The course is on Ross Road, Killarney."
+    ],
+    [
+      "Parking",
+      "Parking is inside the track and in signposted car parks next to it; Discover Ireland describes it as free. Disabled parking on site is limited, so book it in advance by emailing sales@killarneyraces.ie."
+    ],
+    [
+      "Tickets and enclosures",
+      "Buy general admission online through the course website. For more, the course sells the Kingdom Pass and Punters Pack (admission with extras), the BBQ Experience and the Panoramic Experience, a restaurant package with views of the track."
+    ],
+    [
+      "Food and drink",
+      "There are public bars and restaurants around the enclosure, plus the BBQ and Panoramic packages if you want your food included. Book the packages in advance at festival time."
+    ]
+  ],
+  "facts": [
+    "Racing at Killarney is recorded as far back as 1822, and the course marked 200 years of racing at its August Festival in 2022.",
+    "The present course on the Ross Road held its first meeting on 20 July 1936.",
+    "The first winner on the Ross Road was Ontario, ridden by Willie O'Grady in a 1½-mile handicap hurdle."
+  ],
+  "home": [
+    "Killarney is on <strong>Racing TV</strong>, which shows every Irish meeting live in Ireland and the UK.",
+    "Killarney races only in May, July, August and October, so there is no racing there in winter: the 2027 season starts on Sunday 9 May. Most cards are in the evening, which makes them easy to follow after work. Watch on Racing TV or a bookmaker's live stream, and check what the stream needs (often a funded account or a bet) before the off."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-05-09",
+      "session": "Afternoon",
+      "note": "May Festival"
+    },
+    {
+      "date": "2027-05-10",
+      "session": "Evening",
+      "note": "May Festival"
+    },
+    {
+      "date": "2027-05-11",
+      "session": "Evening",
+      "note": "May Festival"
+    },
+    {
+      "date": "2027-07-12",
+      "session": "Evening",
+      "note": "July Festival"
+    },
+    {
+      "date": "2027-07-13",
+      "session": "Evening",
+      "note": "July Festival"
+    },
+    {
+      "date": "2027-07-14",
+      "session": "Evening",
+      "note": "July Festival"
+    },
+    {
+      "date": "2027-07-15",
+      "session": "Evening",
+      "note": "July Festival"
+    },
+    {
+      "date": "2027-07-16",
+      "session": "Afternoon",
+      "note": "July Festival"
+    }
+  ],
+  "fixturesSource": "https://www.hri.ie/fixture-list",
+  "sources": [
+    [
+      "Killarney Racecourse",
+      "https://killarneyracecourse.ie/"
+    ],
+    [
+      "Getting here",
+      "https://killarneyracecourse.ie/getting-here/"
+    ],
+    [
+      "Discover Ireland: Killarney Racecourse",
+      "https://www.discoverireland.ie/kerry/killarney-racecourse"
+    ],
+    [
+      "Racing Post course map",
+      "https://www.racingpost.com/profile/course/185/killarney/course-map/"
+    ],
+    [
+      "Radio Kerry: Killarney celebrates 200 years",
+      "https://www.radiokerry.ie/sport/killarney-celebrates-200-years-293787"
+    ],
+    [
+      "Racing TV coverage (via Roscommon Racecourse)",
+      "https://roscommonracecourse.ie/racing-tv/"
+    ]
+  ]
+}

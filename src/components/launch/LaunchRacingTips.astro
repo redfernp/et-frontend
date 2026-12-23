@@ -9,10 +9,11 @@ import { endpoint } from '../../lib/launch-content.mjs';
 import { renderTopOffers, ctaHtml } from '../../lib/launch-offers.mjs';
 
 const { record, paths, offers, seo } = Astro.props;
-const available = new Set(paths);
+const available = new Set([...paths, '/daily-top-rated-tips']);
 const live = 'https://www.everytip.co.uk';
 const allGroups = [
   { title: 'Daily selections', kicker: 'Every day', cards: [
+    { label: 'Daily Top Rated', note: 'Our Top Rated tip for every race in UK and Ireland', href: '/daily-top-rated-tips' },
     { label: 'Nap of the Day', note: 'Each tipster’s strongest bet of the day', href: '/nap-of-the-day.html' },
     { label: 'Lucky 15 tips', note: 'Four selections for today’s Lucky 15', href: '/lucky-15-tips.html' },
     { label: 'Daily treble', note: 'Three selections combined in a treble', href: '/horse-racing-treble-tips.html' },

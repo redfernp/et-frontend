@@ -1,0 +1,133 @@
+{
+  "name": "Kilbeggan",
+  "updated": "2026-12-12",
+  "kicker": "Kilbeggan racing tips, results and course guide",
+  "seoTitle": "Kilbeggan Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Kilbeggan today, with results, plus a guide to the Midlands National, the sharp uphill track and summer evening racing.",
+  "intro": "Our Top Rated tip for every race at Kilbeggan, the Westmeath jumps course known for its summer evening meetings, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Kilbeggan, about a mile outside the Westmeath town, is a <strong>jumps-only course</strong> that races in spring and summer. It is a <strong>right-handed, undulating track</strong> with sharp, tactical bends; the course gives the circuit as 2,200 metres, about 1m3f.",
+    "Horse Racing Ireland describes the finish as uphill, which makes the tight turns and the climb at the end a test of both handiness and stamina. Horses that jump quickly, travel well round bends and keep going up the hill tend to suit it better than big, long-striding gallopers.",
+    "The feature race, the Midlands National, is a handicap chase of about 3m1f in July and a real stamina test on a track this sharp."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Right-handed"
+    ],
+    [
+      "Circuit",
+      "2,200m (about 1m3f)"
+    ],
+    [
+      "Character",
+      "Undulating, sharp bends"
+    ],
+    [
+      "Finish",
+      "Uphill"
+    ],
+    [
+      "Racing",
+      "Jumps only, April to September"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Midland Veterinary Midlands National</strong>, a handicap chase of about 3m1f and the feature race of the season, run with Ladies Day on <strong>Friday 9 July 2027</strong>.",
+    "<strong>Best Dressed Guy and Bank Holiday Racing</strong> on Sunday 6 June 2027.",
+    "The season runs from the <strong>Spring National Hunt Meeting</strong> on Friday 23 April 2027 to the <strong>End of Season Celebration</strong> on Saturday 4 September 2027."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "Kilbeggan is in the centre of Ireland, just off the M6 Dublin to Galway motorway, about an hour from Dublin, 20 minutes from Tullamore and 25 from Athlone or Mullingar. The racecourse is about a mile north of the town centre: follow the signs from the town square. Bus Éireann runs from Busáras in Dublin to Kilbeggan, and from the town it is a short taxi ride. The Eircode is N91 X840."
+    ],
+    [
+      "Parking",
+      "Free on site. Stewards run the car parks, so arrive early on big days."
+    ],
+    [
+      "Tickets and enclosures",
+      "Buy online in advance or at the turnstiles on the day, subject to availability; some offers and group packages are advance only. Season tickets are sold too. Gates usually open about two hours before the first race."
+    ],
+    [
+      "What to wear",
+      "There is no strict dress code; smart casual is encouraged, and plenty of people dress up for Ladies Day and Best Dressed Guy day. It is an outdoor course, so check the forecast and wear sensible shoes."
+    ],
+    [
+      "Food and drink",
+      "Hot and cold food, snacks and bars are spread around the course, with live music in The Marquee at some meetings. There is no ATM, though cashback is available at some outlets, so bring cash."
+    ],
+    [
+      "Families and accessibility",
+      "Children are welcome but must be supervised by an adult at all times, and the course runs Family Fun Days on selected dates with activities for younger visitors."
+    ]
+  ],
+  "facts": [
+    "Racing at Kilbeggan goes back to March 1840, the first recorded meeting in the area.",
+    "Freewheelin Dylan won the Midlands National by a nose in 2020, then won the 2021 Irish Grand National at 150-1, the biggest-priced winner in that race's history.",
+    "Kilbeggan stages only jump racing, with all of its meetings between April and early September."
+  ],
+  "home": [
+    "Kilbeggan is shown live on <strong>Racing TV</strong>, which covers every Irish meeting in Ireland and the UK; the course also puts its replays up with Racing TV.",
+    "This is a summer track: most of its ten meetings in 2027 are Friday, Saturday or Monday evenings, with a couple of afternoon cards. It is quiet now until Friday 23 April 2027. To watch from home, use Racing TV or a bookmaker's live stream, and check what the bookmaker asks for (usually a funded account or a bet) before you count on it."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-04-23",
+      "session": "Evening",
+      "note": "Spring National Hunt Meeting"
+    },
+    {
+      "date": "2027-06-06",
+      "session": "Afternoon",
+      "note": "Best Dressed Guy and Bank Holiday Racing"
+    },
+    {
+      "date": "2027-07-09",
+      "session": "Evening",
+      "note": "Midlands National and Ladies Day"
+    },
+    {
+      "date": "2027-09-03",
+      "session": "Evening",
+      "note": "Autumn Harvest Race Meeting"
+    },
+    {
+      "date": "2027-09-04",
+      "session": "Afternoon",
+      "note": "End of Season Celebration"
+    }
+  ],
+  "fixturesSource": "https://kilbegganraces.com/race-dates/",
+  "sources": [
+    [
+      "Kilbeggan Races",
+      "https://kilbegganraces.com/"
+    ],
+    [
+      "About Kilbeggan",
+      "https://kilbegganraces.com/about/"
+    ],
+    [
+      "FAQ",
+      "https://kilbegganraces.com/faq/"
+    ],
+    [
+      "How to get here",
+      "https://kilbegganraces.com/how-to-get-here/"
+    ],
+    [
+      "Midlands National and Ladies Day",
+      "https://kilbegganraces.com/kilmurrays-midlands-national-ladies-day/"
+    ],
+    [
+      "Kilbeggan Racecourse (Horse Racing Ireland)",
+      "https://www.hri.ie/kilbeggan-racecourse/"
+    ],
+    [
+      "Freewheelin Dylan's Irish Grand National (Racing Post)",
+      "https://www.racingpost.com/news/race-reports/irish-grand-national/482728"
+    ]
+  ]
+}

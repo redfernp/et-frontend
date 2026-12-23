@@ -1,0 +1,86 @@
+{
+  "name": "Hereford",
+  "updated": "2026-12-12",
+  "kicker": "Hereford racing tips, results and course guide",
+  "seoTitle": "Hereford Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Hereford, with results and our record, plus a guide to the sharp right-handed track, free parking and Christmas racing.",
+  "intro": "Our Top Rated tip for every race at Hereford, the jumps course that came back to life in 2016 after almost four years without racing, plus the result of every past tip.",
+  "track": [
+    "Hereford is a <strong>right-handed jumps course</strong> on the north side of the city. The Racing Post describes it as sharpish and generally flat, with a circuit of about 1m4f, and says it <strong>suits nippy types</strong>.",
+    "The course is almost square, so runners meet a series of turns on every lap. That favours handy horses that travel and jump well and can hold a position, more than big, long-striding gallopers who need room to build up speed.",
+    "Racing runs from October to April. In autumn the ground can be on the fast side: in 2017 two meetings had to be moved to Worcester because it was too firm, and the course has since built a reservoir to water the track. Check the going on the day, especially early in the season."
+  ],
+  "trackFacts": [
+    ["Direction", "Right-handed"],
+    ["Shape", "Almost square"],
+    ["Circuit", "About 1m4f"],
+    ["Character", "Sharpish, generally flat"],
+    ["Racing", "Jumps, October to April"],
+    ["Suits", "Nippy, handy horses"]
+  ],
+  "bigRaces": [
+    "<strong>Christmas Jumpers Raceday</strong>, Saturday 19 December 2026, six races from 12.25pm.",
+    "<strong>Festive Family Raceday</strong>, Sunday 27 December 2026."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "The course is on the A4103 Roman Road, just off the A49, about 400 yards from the Starting Gate roundabout; from Worcester, come in on the A4103. The postcode is HR4 9QU. From the M50 it is about 30 minutes from Junction 2 or 3. Hereford station is about a 30-minute walk (leave the main exit to the right), or 5 to 10 minutes by taxi, and the 74B bus runs from the station to outside the racecourse. The 492 from Maylord Shopping Centre stops at the Starting Gate pub, a short walk away."
+    ],
+    [
+      "Parking",
+      "Free, in two car parks, with no need to book. Blue Badge holders get forward parking."
+    ],
+    [
+      "Tickets and enclosures",
+      "General admission covers the Grandstand public areas, with views of the finish, home straight, parade ring and winners' enclosure. For the Christmas Jumpers Raceday, advance tickets are £24, or £19 each in a group of eight or more. Booking online saves around £5 on the gate price, and seniors (60+) and students get £5 off on the day. Children aged 17 and under go free with a paying adult. Seating is limited unless you book a reserved seat, restaurant or hospitality package."
+    ],
+    [
+      "What to wear",
+      "Dress for the weather, as racing is in the colder months and much of the seating is outdoors. Sporting team shirts are not accepted, ripped jeans are discouraged, and offensive fancy dress will get you refused entry."
+    ],
+    [
+      "Food and drink",
+      "The Snaffles Restaurant serves food and drink with a view of the racing, and there are bars and food outlets around the course. You cannot bring in outside food or drink. Bars and food outlets are card and contactless only, and there is no cash machine, but bookmakers and the britbet take cash."
+    ],
+    [
+      "Families and accessibility",
+      "Children are welcome and go free, and the late-December raceday is aimed at families. Only assistance dogs are allowed. A personal assistant gets in free with a paying guest who has accessibility needs; see the course's Venue Accessibility page for details."
+    ]
+  ],
+  "facts": [
+    "The first recorded race meeting at Hereford was in August 1771.",
+    "Racing stopped in December 2012 after the operator failed to agree a new lease, and the course reopened on 6 October 2016 in front of a crowd of 4,500. Rather Be, trained by Nicky Henderson, won the first race back.",
+    "There is a cricket ground inside the racecourse that has staged first-class cricket."
+  ],
+  "home": [
+    "Hereford is run by Arena Racing Company, so its racing is shown on <strong>Sky Sports Racing</strong>.",
+    "Nearly all fixtures are afternoon cards between October and April, with one spring evening meeting. Check our tips above in the morning, then watch on Sky Sports Racing or a bookmaker's live stream. Bookmakers normally ask for a funded account or a bet on the race before you can watch, so check the terms."
+  ],
+  "fixtures": [
+    {
+      "date": "2026-12-19",
+      "session": "Afternoon",
+      "note": "Christmas Jumpers Raceday"
+    },
+    {
+      "date": "2026-12-27",
+      "session": "Afternoon",
+      "note": "Festive Family Raceday"
+    },
+    {
+      "date": "2027-01-18",
+      "session": "Afternoon",
+      "note": "Jumps"
+    }
+  ],
+  "fixturesSource": "https://www.hereford-racecourse.co.uk/whats-on",
+  "sources": [
+    ["Hereford Racecourse", "https://www.hereford-racecourse.co.uk/"],
+    ["Get here", "https://www.hereford-racecourse.co.uk/raceday-experience/get-here"],
+    ["FAQs", "https://www.hereford-racecourse.co.uk/raceday-experience/faqs"],
+    ["Christmas Jumpers Raceday 2026", "https://hereford-racecourse.co.uk/whats-on/christmas-jumpers-raceday-2026"],
+    ["Racing Post course map", "https://www.racingpost.com/profile/course/24/hereford/course-map/"],
+    ["Wikipedia", "https://en.wikipedia.org/wiki/Hereford_Racecourse"]
+  ]
+}

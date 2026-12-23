@@ -1,0 +1,148 @@
+{
+  "name": "Naas",
+  "updated": "2026-12-12",
+  "kicker": "Naas racing tips, results and course guide",
+  "seoTitle": "Naas Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Naas today, with results and our record, plus a guide to the stiff uphill straight, big winter jumps days and getting there.",
+  "intro": "Our Top Rated tip for every race at Naas, the Kildare course with a long uphill finish, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Naas is a <strong>left-handed, galloping oval</strong> of about a mile and a half, with jump racing in the winter and Flat racing from March to the autumn. Its defining feature is a long home straight of about four furlongs that climbs to the finish.",
+    "A two-furlong chute feeds into the straight, so the 5f and 6f races are run on a straight course. That long, uphill finish is a real test: horses need to see out their trip, and proven stamina counts for more here than speed shown on a sharp, flat track.",
+    "Over jumps there are eight fences and six hurdles on a circuit, and course guides describe it as a fair, galloping track that suits stayers."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Left-handed"
+    ],
+    [
+      "Shape",
+      "Galloping oval"
+    ],
+    [
+      "Circuit",
+      "About 1m4f"
+    ],
+    [
+      "Home straight",
+      "About 4 furlongs, uphill"
+    ],
+    [
+      "Straight course",
+      "5f and 6f, from a chute"
+    ],
+    [
+      "Racing",
+      "Jumps in winter, Flat from March"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Ballymore Novice Hurdle Day</strong>, Sunday 10 January 2027, with a Grade 1 novice hurdle that HRI calls the first Grade 1 jumps race of the Irish year.",
+    "<strong>Bar One Racing Leinster National</strong>, Sunday 14 March 2027.",
+    "<strong>Royal Ascot Trials and Family Fun Day</strong>, Sunday 16 May 2027, featuring the Goffs Lacken Stakes (Group 3).",
+    "<strong>Irish EBF Ballyhane Stakes</strong>, Monday 2 August 2027."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "Naas Racecourse is on Tipper Road, on the edge of Naas town just off the M7 (Eircode W91 ED00). From Dublin, take the N7/M7 to Exit 9; the course is about five minutes from the exit and signposted. The nearest station is Sallins, on the line from Dublin Heuston, and the course runs a shuttle bus from Sallins before and after racing on weekend race days. Dublin Coach runs direct to the races from Dublin Airport via the Red Cow Luas, and JJ Kavanagh runs frequent buses to Naas town."
+    ],
+    [
+      "Parking",
+      "Free at every meeting, first come, first served. If you need accessible parking, call the course in advance on 045 897 391."
+    ],
+    [
+      "Tickets and enclosures",
+      "Buy online (recommended) or at the turnstiles. Under-16s go free with a parent or guardian at every fixture. Gates open 90 minutes before the first race, and a racecard costs €4."
+    ],
+    [
+      "What to wear",
+      "There is no dress code: dress for the weather. The Grade 1 meeting in January has a Best Dressed competition."
+    ],
+    [
+      "Food and drink",
+      "The Circle, a round building with views of the track and parade ring, has a bar open to all racegoers. There is also The Post self-service restaurant, a café and the Panoramic Restaurant in the grandstand. There is no cash machine, but the race day office gives cashback on cards, and both bookmakers and the Tote are on course."
+    ],
+    [
+      "Families and accessibility",
+      "Under-16s go free, and summer evening meetings come with a barbecue and live music. There are accessible toilets in every building, and staff help blue badge holders park near the entrance. Only guide dogs are allowed in the enclosure."
+    ]
+  ],
+  "facts": [
+    "The Naas Races Company was formed in 1922, and the first meeting was held on 19 June 1924.",
+    "Arkle, the three-time Cheltenham Gold Cup winner, and Ragusa, who won the 1963 Irish Derby, both raced at Naas.",
+    "Envoi Allen and Bob Olinger both won the course's January Grade 1 novice hurdle before going on to win at the Cheltenham Festival."
+  ],
+  "home": [
+    "Naas meetings are shown live on <strong>Racing TV</strong> in the UK and Ireland, which carries every Irish fixture.",
+    "Naas races in the afternoon for most of the year, with a handful of summer evening meetings. Check our tips in the morning, then follow the racing on TV or a bookmaker's live stream. You usually need a funded account or a bet on the race to watch, so check the terms."
+  ],
+  "fixtures": [
+    {
+      "date": "2026-12-14",
+      "session": "Afternoon",
+      "note": "Christmas Party Raceday"
+    },
+    {
+      "date": "2027-01-10",
+      "session": "Afternoon",
+      "note": "Ballymore Novice Hurdle Day"
+    },
+    {
+      "date": "2027-02-07",
+      "session": "Afternoon",
+      "note": "Limestone Lad Hurdle Day"
+    },
+    {
+      "date": "2027-02-13",
+      "session": "Afternoon",
+      "note": "Opera Hat Mares Chase Day"
+    },
+    {
+      "date": "2027-02-28",
+      "session": "Afternoon",
+      "note": "Jumps"
+    },
+    {
+      "date": "2027-03-14",
+      "session": "Afternoon",
+      "note": "Leinster National Day"
+    },
+    {
+      "date": "2027-03-21",
+      "session": "Afternoon",
+      "note": "Flat"
+    },
+    {
+      "date": "2027-04-20",
+      "session": "Afternoon"
+    }
+  ],
+  "fixturesSource": "https://naasracecourse.com/racing-dates-at-naas-racecourse/",
+  "sources": [
+    [
+      "Naas Racecourse: plan your day",
+      "https://naasracecourse.com/plan-your-day/"
+    ],
+    [
+      "Racing dates",
+      "https://naasracecourse.com/racing-dates-at-naas-racecourse/"
+    ],
+    [
+      "Facilities",
+      "https://naasracecourse.com/facilities/"
+    ],
+    [
+      "HRI: Naas Racecourse",
+      "https://www.hri.ie/naas-racecourse"
+    ],
+    [
+      "Irishracing.com course guide",
+      "https://www.irishracing.com/racecourses/naas"
+    ],
+    [
+      "Wikipedia: Naas Racecourse",
+      "https://en.wikipedia.org/wiki/Naas_Racecourse"
+    ]
+  ]
+}

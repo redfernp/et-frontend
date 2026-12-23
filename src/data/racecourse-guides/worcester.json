@@ -1,0 +1,58 @@
+{
+  "name": "Worcester",
+  "updated": "2026-12-12",
+  "kicker": "Worcester racing tips, results and course guide",
+  "seoTitle": "Worcester Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Worcester today, with results, plus a guide to summer jumps racing by the River Severn and walking from the city station.",
+  "intro": "Our Top Rated tip for every race at Worcester, the summer jumps course on the banks of the River Severn, a short walk from the city centre, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Worcester is a <strong>left-handed oval of about 1m5f</strong>. The Racing Post describes it as flat with long straights and easy turns, and there are nine fences on a circuit: five down the back straight and four in the home straight.",
+    "Flat ground, long straights and easy bends make this a fair, galloping track where a horse with a good cruising speed and a sound jumping technique can keep up the gallop without being caught out by sharp turns.",
+    "Worcester has been jumps-only since 1966 and today races from May to October as part of the summer jumps season. The course sits on Pitchcroft, beside the River Severn, and has had to cancel fixtures in the past when the river flooded, so check the going and any inspections before a meeting."
+  ],
+  "trackFacts": [
+    ["Direction", "Left-handed"],
+    ["Shape", "Flat oval, easy turns"],
+    ["Circuit", "About 1m5f"],
+    ["Fences", "Nine per circuit"],
+    ["Racing", "Jumps only, May to October"],
+    ["Setting", "Beside the River Severn"]
+  ],
+  "bigRaces": [
+    "<strong>Season Opener</strong> on Tuesday 11 May 2027, the first of the summer jumps fixtures.",
+    "<strong>Ladies Day</strong> in June, the course's main dress-up day with its Style Awards; the 2027 date has not been named yet.",
+    "<strong>Friday Night at the Races</strong> on 21 May 2027, one of several evening meetings in the early summer."
+  ],
+  "going": [
+    ["Getting there", "Worcester Foregate Street station is about a 10-minute walk from the course, and Worcester Shrub Hill about 20 minutes (or a short taxi ride). By car, leave the M5 at Junction 6 and follow the A449 towards the city centre; from the west use the A443 or A44, then follow the brown racecourse signs. The racecourse address is Pitchcroft, WR1 3EJ."],
+    ["Parking", "Free in the Centre Course Enclosure car park; use WR1 3EH for the car park entrance. The main gate, directly opposite the car park, is fully accessible."],
+    ["Tickets and enclosures", "The County Enclosure has a covered, tiered grandstand looking over the final furlong and the winning post, plus the bars, the parade ring and the winner's enclosure. The Centre Course Enclosure opens on selected fixtures only, with its own bar, but no access to the parade ring or main grandstand. Advance tickets are cheaper than paying on the day, and over-60s get £5 off the gate price with ID. Under-18s go free with a paying adult."],
+    ["What to wear", "The dress code is relaxed. Smart jeans or tailored shorts with a collared shirt are suggested for men, and people dress up more in the County Enclosure on feature days and Ladies Day. Sports team shirts and offensive fancy dress are not allowed. Racing is outdoors in summer, so bring sun cream and a layer for evening meetings."],
+    ["Food and drink", "The Severn Restaurant on the second floor of the grandstand looks over the course and the river, and there is a Parade Ring Marquee and three private boxes with balconies over the winning post. Racegoers also have on-course bars and food stalls. You cannot bring your own food and drink into the County Enclosure."],
+    ["Families and accessibility", "Children aged 17 and under go free with a paying adult, and the course runs Family Fun Days in the summer. For accessibility, the County Enclosure is recommended: it has accessible entrances, an accessible bar, accessible toilets on the ground floor, a lift to all floors and a wheelchair viewing ramp by the home straight rails. The Centre Course Enclosure and Picnic Car Park have no accessible facilities. A personal assistant goes free; email the course at least 24 hours ahead."]
+  ],
+  "facts": [
+    "Racing has taken place on Pitchcroft, beside the River Severn, since at least 1718.",
+    "Worcester was one of the first courses to stage summer jumping when it was introduced in 1995.",
+    "In the 2007 floods the River Severn swamped the course and every fixture after 30 June that year was cancelled."
+  ],
+  "home": [
+    "Worcester is run by Arena Racing Company, so its racing is shown on <strong>Sky Sports Racing</strong>.",
+    "Worcester races only between May and October, with a mix of afternoon cards and evening meetings, several of them on Fridays and Thursdays in May, July and September. If you are watching from home, check our tips above before racing and tune in to Sky Sports Racing or a bookmaker's live stream; most need a funded account or a bet on the race, so read the terms."
+  ],
+  "fixtures": [
+    {"date": "2027-05-11", "session": "Evening", "note": "Season Opener"},
+    {"date": "2027-05-21", "session": "Evening", "note": "Friday Night at the Races"},
+    {"date": "2027-05-27", "session": "Evening", "note": "Spring Evening Racing"}
+  ],
+  "fixturesSource": "https://www.worcester-racecourse.co.uk/whats-on",
+  "sources": [
+    ["Worcester Racecourse: what's on", "https://www.worcester-racecourse.co.uk/whats-on"],
+    ["Getting here", "https://www.worcester-racecourse.co.uk/raceday-experience/get-here"],
+    ["Tickets and enclosures", "https://www.worcester-racecourse.co.uk/raceday-experience/ticket-and-package-types"],
+    ["Venue accessibility", "https://www.worcester-racecourse.co.uk/raceday-experience/venue-accessibility"],
+    ["About Worcester Racecourse", "https://www.worcester-racecourse.co.uk/worcester-racecourse/about-us"],
+    ["Racing Post course map", "https://www.racingpost.com/profile/course/101/worcester/course-map/"],
+    ["Wikipedia: Worcester Racecourse", "https://en.wikipedia.org/wiki/Worcester_Racecourse"]
+  ]
+}

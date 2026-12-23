@@ -1,0 +1,135 @@
+{
+  "name": "Gowran Park",
+  "updated": "2026-12-12",
+  "kicker": "Gowran Park racing tips, results and course guide",
+  "seoTitle": "Gowran Park Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Gowran Park today, with results and our record, plus a guide to the Thyestes Chase, the uphill finish and getting there.",
+  "intro": "Our Top Rated tip for every race at Gowran Park, home of the Thyestes Chase, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Gowran Park, in County Kilkenny, is a <strong>right-handed oval of about a mile and a half</strong>, with jump racing through the winter and Flat racing from spring to autumn. Course guides describe noticeable undulations and a testing uphill finish, with a run-in of about three furlongs.",
+    "The turns are fairly sharp, and course guides note that on the Flat the track tends to suit horses that race close to the pace. Over jumps there are six hurdles and seven fences on a circuit.",
+    "The Goffs Thyestes Chase, over 3m1f with 17 fences in late January, is a proper staying test, and HRI notes that its runners often go on to the Irish Grand National and the Cheltenham Gold Cup."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Right-handed"
+    ],
+    [
+      "Shape",
+      "Undulating oval"
+    ],
+    [
+      "Circuit",
+      "About 1m4f"
+    ],
+    [
+      "Run-in",
+      "About 3 furlongs, uphill"
+    ],
+    [
+      "Racing",
+      "Jumps and Flat"
+    ],
+    [
+      "Thyestes Chase",
+      "3m1f, 17 fences"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Goffs Thyestes Day</strong>, Thursday 28 January 2027, with the Goffs Thyestes Chase (Grade 3) and the Galmoy Hurdle (Grade 2).",
+    "<strong>Red Mills Day</strong>, Saturday 20 February 2027, featuring the Red Mills Chase (Grade 2).",
+    "<strong>Denny Cordell Lavarack & Lanwades Stud Stakes</strong> (Group 3), Saturday 18 September 2027.",
+    "<strong>October Festival</strong>, Friday 1 and Saturday 2 October 2027, with the PwC Champion Chase (Grade 2) on the Saturday."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "Gowran Park is on the R448 less than 1km outside Gowran village, 13km east of Kilkenny. From Dublin or Waterford, take the M9 to Junction 7 (Paulstown) and follow the signs for Gowran. Kilkenny and Thomastown stations are on the Dublin to Waterford line, with taxis from both, and Bus Éireann's Expressway 4 (Dublin to New Ross) passes through the village. A free shuttle bus leaves the Gaol Road in Kilkenny city, beside the fire station (R95 ER84), before racing and returns about 30 minutes after the last race; check the departure time on the course website."
+    ],
+    [
+      "What to wear",
+      "There is no formal dress policy. Casual clothes are fine in the public areas, and moderate fancy dress is allowed if it does not cause offence. The Hospitality Suite and Clubhouse are smart casual: a collared shirt for men, and no ripped jeans or beachwear. Ladies Day (Saturday 24 July 2027) is the day people dress up."
+    ],
+    [
+      "Food and drink",
+      "The Thyestes Bar on the ground floor is the main bar, beside the betting ring. Upstairs there is a food hall and Blinkers Bar, and the Clubhouse on the top floor (book a table in advance) has a balcony over the track and views to Mount Leinster. Bring cash if you want to bet with the bookmakers; the Tote takes bets from €2, and a racecard costs €4."
+    ]
+  ],
+  "facts": [
+    "Gowran Park opened on 16 June 1914, with prize money of £130 for the day.",
+    "The first racecourse commentary in Ireland was at Gowran Park, in 1952.",
+    "The Thyestes Chase, first run in 1954, is named after a racehorse: Thyestes was rated the third-best two-year-old of 1930."
+  ],
+  "home": [
+    "Every Gowran Park meeting is shown live on <strong>Racing TV</strong> in the UK and Ireland.",
+    "The winter jumps meetings, including Thyestes Day on a Thursday, are afternoon cards, and in spring and summer there are evening Flat meetings. Check our tips in the morning and watch on TV or a bookmaker's live stream; you will normally need a funded account or a bet on the race, so read the terms."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-01-28",
+      "session": "Afternoon",
+      "note": "Goffs Thyestes Day"
+    },
+    {
+      "date": "2027-02-20",
+      "session": "Afternoon",
+      "note": "Red Mills Day"
+    },
+    {
+      "date": "2027-03-13",
+      "session": "Afternoon"
+    },
+    {
+      "date": "2027-04-08",
+      "session": "Evening"
+    },
+    {
+      "date": "2027-04-12",
+      "session": "Afternoon"
+    },
+    {
+      "date": "2027-04-21",
+      "session": "Evening"
+    },
+    {
+      "date": "2027-05-04",
+      "session": "Evening"
+    },
+    {
+      "date": "2027-05-19",
+      "session": "Evening"
+    }
+  ],
+  "fixturesSource": "https://www.gowranpark.ie/racing/",
+  "sources": [
+    [
+      "Gowran Park racing",
+      "https://www.gowranpark.ie/racing/"
+    ],
+    [
+      "Our story",
+      "https://www.gowranpark.ie/racing/our-story/"
+    ],
+    [
+      "Directions",
+      "https://www.gowranpark.ie/racing/directions-to-gowran-park/"
+    ],
+    [
+      "Race day style",
+      "https://www.gowranpark.ie/racing/race-day-style/"
+    ],
+    [
+      "Goffs Thyestes Day",
+      "https://www.gowranpark.ie/racing/goffs-thyestes-day/"
+    ],
+    [
+      "HRI: Gowran Park",
+      "https://www.hri.ie/gowran-park-racecourse"
+    ],
+    [
+      "Irishracing.com course guide",
+      "https://www.irishracing.com/racecourses/gowran-park"
+    ]
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "name": "Epsom",
+  "updated": "2026-12-12",
+  "kicker": "Epsom Downs racing tips, results and course guide",
+  "seoTitle": "Epsom Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Epsom, with results and our Epsom record, plus a guide to Tattenham Corner, the Derby Festival and getting there.",
+  "intro": "Our Top Rated tip for every race at Epsom, home of the Derby, with the result of every past tip and a guide to the Downs for racegoers and home viewers.",
+  "track": [
+    "Epsom is a <strong>left-handed, U-shaped Flat course</strong>, not a full circuit. The Derby course of 1m4f climbs to the top of the hill, sweeps left and downhill round <strong>Tattenham Corner</strong>, then runs into a home straight of about 3½ furlongs that falls away at first before rising in the final furlong.",
+    "The straight has a pronounced camber, and the undulations and turns can unbalance horses that have not been here before, so previous Epsom form is worth noting. Over middle distances you want a well-balanced horse that stays.",
+    "Races up to about 8½f are sharp. The 5f course is downhill almost all the way and is among the fastest sprint tracks in the world, which suits pure early speed."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Left-handed"
+    ],
+    [
+      "Shape",
+      "U-shaped, steep undulations"
+    ],
+    [
+      "Derby course",
+      "1m4f"
+    ],
+    [
+      "Home straight",
+      "About 3½f, cambered, downhill then uphill"
+    ],
+    [
+      "Sprint course",
+      "5f, mostly downhill"
+    ],
+    [
+      "Racing",
+      "Flat only, April to September"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>The Betfred Derby Festival</strong>, <strong>Friday 4 and Saturday 5 June 2027</strong>, with the Oaks, the Coronation Cup and the Derby.",
+    "<strong>Season Opener: Road to the Derby</strong>, <strong>20 April 2027</strong>.",
+    "<strong>Bank Holiday Family Raceday</strong> on <strong>Monday 30 August 2027</strong>."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "Three stations serve the course, Epsom, Epsom Downs and Tattenham Corner, all with connections to London and Guildford. Metro buses 460, 480 and 406F run from Epsom town centre to Tattenham Corner station. By car, the course is just off M25 Junction 9 via the B290 Epsom Downs Road; the postcode is KT18 5LQ."
+    ],
+    [
+      "Parking",
+      "Free on racedays except Derby weekend and the Bank Holiday Family Fun Day. Car parks change from meeting to meeting, so follow the signs."
+    ],
+    [
+      "Tickets and enclosures",
+      "Enclosures include the Queen Elizabeth II Stand, the Duchess's Stand and The Hill, the open ground inside the course opposite the stands. Tickets for the 2027 Season Opener start at £10, the Derby Festival at £27 and the Bank Holiday Family Raceday at £20. Children can attend most fixtures free with an adult."
+    ],
+    [
+      "What to wear",
+      "Most days have no formal dress code. On Ladies' Day and Derby Day there is a smart dress code in the Queen Elizabeth II Stand, with separate Derby guidelines published before the meeting."
+    ],
+    [
+      "Food and drink",
+      "There are food outlets in the Oaks Hall in the Duchess's Stand and on the Queen Elizabeth II Stand mezzanine. You can bring your own food and drink on The Hill and in the bus enclosures, but not into the Duchess's or Queen's Stand. The course is cashless and has no cash machines, but on-course bookmakers and the Tote take cash."
+    ],
+    [
+      "Families and accessibility",
+      "Each adult (21 or over, or a parent) can bring up to three under-18s, and under-16s must stay with their adult. The best accessible facilities are in the Queen Elizabeth II Stand, with lifts, accessible toilets, preferential parking and a viewing platform by the rails. A free personal assistant ticket is available if you phone on the day you buy your ticket."
+    ]
+  ],
+  "facts": [
+    "The Oaks was first run in 1779 and the Derby a year later, in 1780, both started by the 12th Earl of Derby.",
+    "Because the Downs are open land, anyone can watch the Derby from The Hill for free.",
+    "Epsom's downhill 5f is so fast that Indigenous was hand-timed at 53.6 seconds there in 1960."
+  ],
+  "home": [
+    "Epsom is run by The Jockey Club, so its meetings are shown on <strong>Racing TV</strong>. The Derby is broadcast live on <strong>ITV</strong>.",
+    "Epsom races only between April and September, and there is no racing there until the Season Opener on 20 April 2027. On race days, check our tips above in the morning and watch on Racing TV or a bookmaker's live stream; most bookmakers ask for a funded account or a bet on the race, so check the terms."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-04-20",
+      "session": "Afternoon",
+      "note": "Season Opener: Road to the Derby"
+    },
+    {
+      "date": "2027-06-04",
+      "session": "Afternoon",
+      "note": "Derby Festival, Oaks Day"
+    },
+    {
+      "date": "2027-06-05",
+      "session": "Afternoon",
+      "note": "Derby Festival, Derby Day"
+    },
+    {
+      "date": "2027-08-30",
+      "session": "Afternoon",
+      "note": "Bank Holiday Family Raceday"
+    },
+    {
+      "date": "2027-09-08",
+      "session": "Afternoon",
+      "note": "Glass Times Afternoon Racing"
+    },
+    {
+      "date": "2027-09-26",
+      "session": "Afternoon",
+      "note": "Season Finale"
+    }
+  ],
+  "fixturesSource": "https://www.thejockeyclub.co.uk/epsom/the-racing/",
+  "sources": [
+    [
+      "Epsom Downs (The Jockey Club)",
+      "https://www.thejockeyclub.co.uk/epsom/the-racing/"
+    ],
+    [
+      "Epsom FAQs",
+      "https://www.thejockeyclub.co.uk/epsom/visitor-info/faqs/"
+    ],
+    [
+      "Directions and parking",
+      "https://www.thejockeyclub.co.uk/epsom/visitor-info/directions-and-parking/"
+    ],
+    [
+      "Racing Post course map",
+      "https://www.racingpost.com/profile/course/17/epsom/course-map/"
+    ],
+    [
+      "Wikipedia: Epsom Downs Racecourse",
+      "https://en.wikipedia.org/wiki/Epsom_Downs_Racecourse"
+    ],
+    [
+      "Wikipedia: ITV Racing",
+      "https://en.wikipedia.org/wiki/ITV_Racing"
+    ]
+  ]
+}

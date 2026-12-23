@@ -1,0 +1,136 @@
+{
+  "name": "Roscommon",
+  "updated": "2026-12-12",
+  "kicker": "Roscommon racing tips, results and course guide",
+  "seoTitle": "Roscommon Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Roscommon today, with results, plus a guide to the Lenebane Stakes, summer evening racing, tickets and getting there.",
+  "intro": "Our Top Rated tip for every race at Roscommon, a summer evening course with a climb to the winning post, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Roscommon is a <strong>right-handed track of about 1m2f</strong> with a marked incline to the winning post. It stages Flat and jump racing between May and early October, mostly on summer evenings.",
+    "The Racing Post calls it a sharp track, with a run of about three furlongs from the final bend to the finish. Look for a horse that can hold a handy position round the bends and keep going up the rise to the line.",
+    "The course has a habit of introducing good young horses: it lists Wrote, Again and Preseli among two-year-olds that ran here early in their careers before going on to better things."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Right-handed"
+    ],
+    [
+      "Circuit",
+      "About 1m2f"
+    ],
+    [
+      "Straight",
+      "About 3f from the final bend"
+    ],
+    [
+      "Finish",
+      "Marked incline to the post"
+    ],
+    [
+      "Racing",
+      "Flat and jumps"
+    ],
+    [
+      "Season",
+      "May to October, mostly evenings"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Lenebane Stakes</strong> (Listed, about 1m4f), the course's biggest Flat race, run in July.",
+    "<strong>Kilbegnet Novice Chase</strong> (about 2m), Roscommon's biggest jumps race."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "The course is on Racecourse Road, Lenabane, Roscommon (Eircode F42 V052). By road it is 30km from Athlone on the N61, 30km from Longford on the N63 and about 145km from Dublin via the M4, M6 and N61. Roscommon station, on the Dublin Heuston to Westport line, is a short taxi ride away, and Ireland West Airport Knock is under an hour's drive."
+    ],
+    [
+      "Parking",
+      "Free car parking."
+    ],
+    [
+      "Tickets and enclosures",
+      "Adult admission is €15 online (early bird, until midnight before the meeting) or €20 at the gate; OAPs and students pay €10 online or €15 at the gate. Children under 16 go free with an adult. The Ros Special (€45) includes admission, a two-course meal, a €10 betting voucher and a racecard, and season tickets cost €60 to €90."
+    ],
+    [
+      "Food and drink",
+      "The main bar under the stand has live music and dancing, usually from the second-last race. There is a bar at the top of the stand with views over the course, a buffet restaurant by the small stand run by Lydon House Catering, and an outdoor coffee kiosk and burger stall. Wi-Fi is free."
+    ],
+    [
+      "Families and accessibility",
+      "Children under 16 are free with an adult. There is a wheelchair-accessible viewing platform, a wheelchair-accessible lounge overlooking the parade ring, and baby changing facilities."
+    ]
+  ],
+  "facts": [
+    "The first recorded meeting at Roscommon, in 1837, was organised by the British military, which had a base in the town.",
+    "Racing officially began in 1885 and has carried on ever since, apart from a 12-year gap from 1936 to 1948.",
+    "Imperial Call, the 1996 Cheltenham Gold Cup winner, had his first run over fences at Roscommon, finishing third in the Kilbegnet Novice Chase."
+  ],
+  "home": [
+    "Roscommon is shown live on <strong>Racing TV</strong>, which covers all 26 Irish racecourses and is available in both Ireland and the UK.",
+    "Roscommon is a summer course: the 2027 season opens on Monday 10 May, almost every fixture is an evening meeting, and the last card of the year is on Monday 11 October. Check our tips during the day, then watch on Racing TV or a bookmaker's live stream; most need a funded account or a bet on the race, so read the terms first."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-05-10",
+      "session": "Evening",
+      "note": "Season opener"
+    },
+    {
+      "date": "2027-05-17",
+      "session": "Evening"
+    },
+    {
+      "date": "2027-05-31",
+      "session": "Evening"
+    },
+    {
+      "date": "2027-06-29",
+      "session": "Evening"
+    },
+    {
+      "date": "2027-07-05",
+      "session": "Evening"
+    },
+    {
+      "date": "2027-08-03",
+      "session": "Evening"
+    },
+    {
+      "date": "2027-08-17",
+      "session": "Evening"
+    },
+    {
+      "date": "2027-08-30",
+      "session": "Evening"
+    }
+  ],
+  "fixturesSource": "https://www.hri.ie/fixture-list",
+  "sources": [
+    [
+      "Roscommon Racecourse",
+      "https://roscommonracecourse.ie/"
+    ],
+    [
+      "About Roscommon Racecourse",
+      "https://roscommonracecourse.ie/about-roscommon-racecourse/"
+    ],
+    [
+      "Getting here",
+      "https://roscommonracecourse.ie/getting-here/"
+    ],
+    [
+      "Facilities and tickets",
+      "https://roscommonracecourse.ie/facilities/"
+    ],
+    [
+      "Racing TV",
+      "https://roscommonracecourse.ie/racing-tv/"
+    ],
+    [
+      "Racing Post course map",
+      "https://www.racingpost.com/profile/course/196/roscommon/course-map/"
+    ]
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "name": "Wexford",
+  "updated": "2026-12-12",
+  "kicker": "Wexford racing tips, results and course guide",
+  "seoTitle": "Wexford Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Wexford today, with results, plus a guide to the left-handed jumps track, its uphill finish and getting there by train.",
+  "intro": "Our Top Rated tip for every race at Wexford, the Bettyville jumps course that switched from right-handed to left-handed in 2015, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Wexford races at Bettyville Park, just outside the town, and is now an <strong>all-National Hunt course</strong>. It has been <strong>left-handed since 2015</strong>; before that it raced right-handed, so be careful with old course form.",
+    "The course gives the circuit as about a mile and a half. Ruby Walsh, quoted on the course website, says the switch and the extensions turned a tight speed track into a stiffer one: you climb in the back straight, drop down to the bottom of the track, climb sharply off the home turn and then it is <strong>uphill all the way to the winning post</strong>. The Racing Post puts the run-in at under a furlong.",
+    "In Walsh's words it has become a stayers' track, so favour horses that see out their trip on a stiff finish over those relying on pure speed."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Left-handed (right-handed before 2015)"
+    ],
+    [
+      "Circuit",
+      "About 1m4f"
+    ],
+    [
+      "Finish",
+      "Uphill, run-in under 1f"
+    ],
+    [
+      "Character",
+      "Undulating and stiff"
+    ],
+    [
+      "Racing",
+      "Jumps only, March to October"
+    ],
+    [
+      "Suits",
+      "Stayers"
+    ]
+  ],
+  "bigRaces": [
+    "The season opens on <strong>Sunday 14 March 2027</strong>, with summer evening cards from April to August.",
+    "The <strong>October Bank Holiday meeting</strong> closes the season, on Sunday 24 and Monday 25 October 2027."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "The racecourse is 1km from Wexford town on the main Waterford road, opposite Wexford General Hospital. By car, leave the N25 at the New Ross roundabout (by the Newtown Park Hotel) and head towards the town: the course is 1km on the right. Irish Rail runs four trains a day each way between Dublin and Wexford, via Bray, Wicklow, Gorey and Enniscorthy, and Wexford Bus runs regularly between the station and Wexford General Hospital."
+    ],
+    [
+      "Parking",
+      "Free, with space for about 250 cars in the centre of the course. Come in through the main gate and you will be directed to a space."
+    ],
+    [
+      "Tickets and enclosures",
+      "Under-14s go free. Booking online in advance has been cheaper than paying on the day, there are student and OAP rates, and groups of 20 or more get a special rate. Wexford Racing Club membership covers every Wexford fixture and includes the members' bar. 2027 prices were not yet published when we checked."
+    ],
+    [
+      "Food and drink",
+      "The Paddock Café serves tea, coffee and sandwiches, the Main Stand has two bars upstairs where you can watch inside or out, and the Long Bar sits right by the parade ring and the bookmakers. The Ivy Room has a bar and restaurant, with a private suite for booked packages."
+    ],
+    [
+      "Families and accessibility",
+      "There is a free cloakroom and a baby changing and feeding area by the parade ring. A wheelchair viewing stand is next to the Stewards' Stand near the parade ring, with wheelchair-friendly toilets in the Ivy Room and inside the stiles. Wheelchair users can be dropped inside the stiles if you phone the course before racing."
+    ]
+  ],
+  "facts": [
+    "Wexford's first meeting at Bettyville was on Monday 15 October 1951, in front of an estimated 17,000 people.",
+    "The course changed direction from right-handed to left-handed in early 2015.",
+    "Sinntara won a maiden at Wexford on 30 July 1992; she became the dam of Sinndar, who won the Derby, the Irish Derby and the Prix de l'Arc de Triomphe in 2000."
+  ],
+  "home": [
+    "Wexford is shown live on <strong>Racing TV</strong>, which carries every Irish meeting in Ireland and the UK.",
+    "There are 14 Wexford fixtures in 2027, from March to October, split between afternoon cards and summer evenings. If you are watching from home, Racing TV or a bookmaker's live stream will show it; most bookmakers ask for a funded account or a bet on the race, so check the terms first."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-03-14",
+      "session": "Afternoon",
+      "note": "Season opener"
+    },
+    {
+      "date": "2027-04-09",
+      "session": "Evening",
+      "note": "Jumps"
+    },
+    {
+      "date": "2027-05-06",
+      "session": "Evening",
+      "note": "Jumps"
+    },
+    {
+      "date": "2027-10-24",
+      "session": "Afternoon",
+      "note": "October Bank Holiday meeting"
+    },
+    {
+      "date": "2027-10-25",
+      "session": "Afternoon",
+      "note": "October Bank Holiday meeting"
+    }
+  ],
+  "fixturesSource": "https://wexfordraces.ie/",
+  "sources": [
+    [
+      "Wexford Racecourse",
+      "https://wexfordraces.ie/"
+    ],
+    [
+      "The course",
+      "https://wexfordraces.ie/elementor-201/"
+    ],
+    [
+      "History of Wexford Racecourse",
+      "https://wexfordraces.ie/history/"
+    ],
+    [
+      "Facilities",
+      "https://wexfordraces.ie/facilities/"
+    ],
+    [
+      "Contact and location",
+      "https://wexfordraces.ie/contact/"
+    ],
+    [
+      "Racing Post course map",
+      "https://www.racingpost.com/profile/course/201/wexford/course-map/"
+    ],
+    [
+      "Admission charges",
+      "https://wexfordraces.ie/admission/"
+    ]
+  ]
+}

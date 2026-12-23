@@ -1,0 +1,140 @@
+{
+  "name": "Ascot",
+  "updated": "2026-12-12",
+  "kicker": "Ascot racing tips, results and course guide",
+  "seoTitle": "Ascot Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Ascot today, with results and our Ascot record, plus a guide to the course, the Long Walk Hurdle, trains and tickets.",
+  "intro": "Our Top Rated tip for every race at Ascot, with the result of every past tip, plus a guide to the stiff climb from Swinley Bottom and what to know if you go racing or watch from home.",
+  "track": [
+    "Ascot is a <strong>right-handed, triangular track</strong> of just over 1m6f, used for Flat racing from spring to autumn and jump racing from late October to March. Races up to 7f, and the straight mile, are run on the straight course; longer races go right-handed round the triangle and turn into a home straight of about 2½ furlongs.",
+    "It is a galloping, stiff track. From the lowest point of the course at Swinley Bottom there is a climb of about 73 feet to the winning post, so horses need to see out their trip.",
+    "The jumps course sits inside the Flat track and is about 1m5f round, with ten fences and six flights of hurdles. The fences are stiff, so in the winter look for accurate jumpers with proven stamina, especially when the ground is soft.",
+    "In big-field handicaps on the straight course, runners can split into groups, and the side with the strongest pace can have the edge. That changes from race to race, so do not treat any stall as a banker."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Right-handed"
+    ],
+    [
+      "Shape",
+      "Triangular, galloping and stiff"
+    ],
+    [
+      "Circuit",
+      "Just over 1m6f (Flat), about 1m5f (jumps)"
+    ],
+    [
+      "Home straight",
+      "About 2½ furlongs"
+    ],
+    [
+      "Straight course",
+      "Up to 1 mile"
+    ],
+    [
+      "Racing",
+      "Flat (spring to autumn) and jumps (winter)"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Howden Long Walk Hurdle</strong> (Grade 1, about 3m), the feature of the Howden Christmas Racing Weekend, which in 2026 runs on Friday 18 and <strong>Saturday 19 December</strong>.",
+    "<strong>Clarence House Chase</strong> (Grade 1, 2m1f) on BetMGM Clarence House Chase Raceday, <strong>Saturday 23 January 2027</strong>.",
+    "<strong>Betfair Ascot Chase</strong> (Grade 1, about 2m5f), <strong>Saturday 20 February 2027</strong>.",
+    "<strong>Royal Ascot</strong> in June and <strong>British Champions Day</strong> in October are the highlights of the Flat season, with Royal Ascot Trials Day opening the Flat on 30 April 2027."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "Ascot station is about a 7 minute walk from the racecourse. South Western Railway runs trains from London Waterloo (about 52 minutes), Reading (about 27 minutes) and Aldershot (about 30 minutes). If you are driving, the postcode is SL5 7JX."
+    ],
+    [
+      "Parking",
+      "Free on every Ascot raceday in both the Flat and jumps seasons; head for Car Park 1 or Car Park 6. Royal Ascot is the exception, where parking must be bought."
+    ],
+    [
+      "Tickets and enclosures",
+      "On normal racedays there are three enclosures: the King Edward VII Enclosure, the Queen Anne Enclosure and the Winning Post Enclosure. Tickets for the Christmas Friday on 18 December 2026 start at £19 and for the Christmas Family Raceday on 19 December at £29. Clarence House Chase Raceday starts at £19 and Betfair Ascot Chase Raceday at £24."
+    ],
+    [
+      "What to wear",
+      "There is no formal dress code in the Queen Anne and Winning Post enclosures outside Royal Ascot. In the King Edward VII Enclosure, men need a jacket, collared shirt and a tie or cravat. Fancy dress, novelty outfits and sportswear are not allowed in any enclosure. Royal Ascot has its own, stricter rules."
+    ],
+    [
+      "Families and accessibility",
+      "Under-18s race free with an adult at jumps meetings and do not need an admission ticket, though older teens may be asked for ID. The Christmas Family Raceday on 19 December and the Spring Family Raceday on 4 April 2027 have free entertainment for children. Ascot publishes an accessibility guide and map on its website, covering viewing areas, lifts and carers."
+    ]
+  ],
+  "facts": [
+    "Queen Anne founded Ascot in 1711. The first race, Her Majesty's Plate, was worth 100 guineas and had seven runners.",
+    "On 28 September 1996 Frankie Dettori rode all seven winners on the card at Ascot, the 'Magnificent Seven', a 25,095-1 accumulator that cost bookmakers millions.",
+    "While Ascot was being rebuilt, Royal Ascot was held at York in 2005. The Queen reopened the course on 20 June 2006."
+  ],
+  "home": [
+    "Ascot's racing is shown live on <strong>Sky Sports Racing</strong> under its media rights deal with Arena Racing Company. Royal Ascot and British Champions Day are broadcast on <strong>ITV</strong>, which also picks up some of the big jumps Saturdays.",
+    "Winter jumps meetings here are afternoon affairs, usually on Fridays and Saturdays, with around 26 racedays a year in all. Check our tips above in the morning and watch on Sky Sports Racing or a bookmaker's live stream; most bookmakers only stream to customers with a funded account or a bet on the race, so read the terms first."
+  ],
+  "fixtures": [
+    {
+      "date": "2026-12-18",
+      "session": "Afternoon",
+      "note": "Howden Christmas Friday Raceday"
+    },
+    {
+      "date": "2026-12-19",
+      "session": "Afternoon",
+      "note": "Howden Christmas Family Raceday, Long Walk Hurdle"
+    },
+    {
+      "date": "2027-01-23",
+      "session": "Afternoon",
+      "note": "BetMGM Clarence House Chase Raceday"
+    },
+    {
+      "date": "2027-02-20",
+      "session": "Afternoon",
+      "note": "Betfair Ascot Chase Raceday"
+    },
+    {
+      "date": "2027-04-04",
+      "session": "Afternoon",
+      "note": "Spring Family Raceday"
+    },
+    {
+      "date": "2027-04-30",
+      "session": "Afternoon",
+      "note": "Royal Ascot Trials Day (Flat)"
+    }
+  ],
+  "fixturesSource": "https://www.ascot.com/racedays",
+  "sources": [
+    [
+      "Ascot Racedays calendar",
+      "https://www.ascot.com/racedays"
+    ],
+    [
+      "Travel to Ascot",
+      "https://www.ascot.com/plan-visit/travel-to-ascot"
+    ],
+    [
+      "What to wear at an Ascot Raceday",
+      "https://www.ascot.com/plan-visit/ascot-raceday-what-to-wear"
+    ],
+    [
+      "Racing Post course map",
+      "https://www.racingpost.com/profile/course/2/ascot/course-map/"
+    ],
+    [
+      "Sky Sports: Ascot and ARC media rights deal",
+      "https://www.skysports.com/racing/news/12040/12840944/ascot-and-arena-racing-company-sign-new-four-year-media-and-data-rights-agreement-sky-sports-to-continue-to-show-ascot"
+    ],
+    [
+      "Sky Sports: Dettori's Magnificent Seven",
+      "https://www.skysports.com/racing/news/12426/10594365/frankie-dettoris-magnificent-seven-20-years-on-the-winning-horses-their-odds"
+    ],
+    [
+      "Wikipedia: Ascot Racecourse",
+      "https://en.wikipedia.org/wiki/Ascot_Racecourse"
+    ]
+  ]
+}

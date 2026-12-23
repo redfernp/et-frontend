@@ -1,0 +1,152 @@
+{
+  "name": "Perth",
+  "updated": "2026-12-12",
+  "kicker": "Perth racing tips, results and course guide",
+  "seoTitle": "Perth Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Perth, with results and our record, plus a guide to the right-handed track, the Perth Festival and the Gold Cup.",
+  "intro": "Our Top Rated tip for every race at Perth, Britain's most northerly racecourse in the grounds of Scone Palace, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Perth is a <strong>right-handed track of about a mile and a quarter</strong>, flat with long, sweeping bends, in Scone Palace Park just north of the city. It stages jump racing only, and its season runs from April to September, so it is a spring and summer course.",
+    "There are eight fences a circuit on the chase course, with a water jump in front of the grandstand. The hurdles course runs inside the chase course going away from the stands, then switches to the outside for the home straight. There is a fairly long run-in after the last.",
+    "The fences are regarded as comparatively easy, and course guides suggest that front-runners and horses that race handily do well. Stamina still counts when the ground gets testing, so check the going before backing a speed horse over a longer trip."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Right-handed"
+    ],
+    [
+      "Shape",
+      "Flat, long sweeping bends"
+    ],
+    [
+      "Circuit",
+      "About 1m2f"
+    ],
+    [
+      "Fences",
+      "Eight per circuit, water jump in front of the stands"
+    ],
+    [
+      "Racing",
+      "Jumps only, April to September"
+    ],
+    [
+      "Suits",
+      "Prominent racers"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Lucky Tiger Perth Festival</strong>, three days of jump racing and live music from Wednesday 21 to Friday 23 April 2027. The festival has included the Listed Fair Maid of Perth Mares' Chase.",
+    "<strong>Gold Cup Day</strong>, Sunday 6 June 2027, with the Perth Gold Cup handicap chase. The course traces the Gold Cup back to 1825.",
+    "<strong>Ladies Day</strong> on Thursday 13 May 2027, and the two-day <strong>Glorious Finale</strong> on 22 and 23 September 2027 to close the season."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "The course is about 3 miles north of Perth city centre in Scone Palace Park, reached from the M90, A9, A93 and A94; the New Kingsway and Destiny Bridge link road gives direct access. Drive times are about 45 minutes from Dundee, an hour from Edinburgh or Glasgow and two hours from Inverness. Postcode PH2 6BB. Perth station has trains from Edinburgh, Glasgow, Dundee, Aberdeen and Inverness, and a taxi from there takes 10 to 12 minutes. The recommended option is the raceday shuttle bus from Perth Concert Hall, which must be booked with your tickets. Stagecoach buses 3/3A and 57/58/58A stop at Sawmill, Old Scone, about a five-minute walk from the entrance."
+    ],
+    [
+      "Parking",
+      "Free in the Grandstand Enclosure car parks. Blue Badge parking is on grass near the Grandstand entrance; tell the stewards when you arrive. To drive into the Picnic Enclosure you need a Picnic Car Pass, bought online with your tickets."
+    ],
+    [
+      "Tickets and enclosures",
+      "There are two enclosures. The <strong>Grandstand Enclosure</strong> covers the stands, bars, restaurants and hospitality, and you cannot bring in your own food or drink. The <strong>Picnic Enclosure</strong> is outdoors only, opens on Ladies Day and weekend fixtures, and has a bar, a big screen and betting facilities; tickets must be bought online in advance. A season ticket covers the April to September season."
+    ],
+    [
+      "What to wear",
+      "Smart casual in the Grandstand Enclosure, where ripped jeans and football tops are not allowed. The Picnic Enclosure is entirely outdoors, so dress for the weather."
+    ],
+    [
+      "Food and drink",
+      "In the Grandstand Enclosure there are bars, Cafe 1613 and Paddock & Chips, while the restaurants and private suites are for hospitality guests. In the Picnic Enclosure you can bring your own food (not on Ladies Day), but not alcohol, glass or barbecues. Card and contactless are preferred, though cash is accepted, and there is a cash machine beside The Barn near the main gates."
+    ],
+    [
+      "Families and accessibility",
+      "Dogs on a lead are welcome in both outdoor enclosures; tell the stewards and they will direct you to the dog-friendly car park. There are raised wheelchair platforms by the track and the parade ring, full wheelchair access to the Galileo Restaurant, Cafe 1613 and all bars (with lifts where needed), though the 1908 and the Upper Dewhurst Boxes are not accessible, and accessible toilets in the Grandstand Enclosure, plus one in the Picnic Enclosure when it is open. An essential companion gets in free with a paying guest: buy the concession ticket online and bring proof such as DLA or PIP on the day. July's Family Raceday (Sunday 11 July 2027) is aimed at children."
+    ]
+  ],
+  "facts": [
+    "Perth is the most northerly racecourse in Britain.",
+    "Racing in Perth dates back to 1613. It used to be held on the North Inch park in the city, and moved to its current home in the grounds of Scone Palace in 1908, on ground offered by Lord Mansfield.",
+    "The Perth Gold Cup was first run in 1825, and the course marked 200 years of the race at Gold Cup Day in 2026."
+  ],
+  "home": [
+    "Perth's meetings are shown live on <strong>Racing TV</strong>, as are Kelso's. For the bigger days, such as the April festival, it is worth checking the <strong>ITV</strong> listings too.",
+    "Racing here runs from the April festival to the September finale, mostly in the afternoon, with an evening meeting in May. Our tips go up in the morning, so you can read them before the first race. Many bookmakers stream UK racing live, but usually only to customers with a funded account or a bet on the race, so check the terms before relying on it."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-04-21",
+      "session": "Afternoon",
+      "note": "Perth Festival day 1"
+    },
+    {
+      "date": "2027-04-22",
+      "session": "Afternoon",
+      "note": "Perth Festival day 2"
+    },
+    {
+      "date": "2027-04-23",
+      "session": "Afternoon",
+      "note": "Perth Festival day 3"
+    },
+    {
+      "date": "2027-05-13",
+      "session": "Afternoon",
+      "note": "Ladies Day"
+    },
+    {
+      "date": "2027-06-06",
+      "session": "Afternoon",
+      "note": "Gold Cup Day"
+    },
+    {
+      "date": "2027-07-11",
+      "session": "Afternoon",
+      "note": "Family Raceday"
+    },
+    {
+      "date": "2027-09-22",
+      "session": "Afternoon",
+      "note": "Glorious Finale day 1"
+    },
+    {
+      "date": "2027-09-23",
+      "session": "Afternoon",
+      "note": "Glorious Finale day 2"
+    }
+  ],
+  "fixturesSource": "https://www.perth-races.co.uk/Perth-Racing-fixtures",
+  "sources": [
+    [
+      "Perth Racecourse",
+      "https://www.perth-races.co.uk/"
+    ],
+    [
+      "How to get to Perth Racecourse",
+      "https://www.perth-races.co.uk/How-to-Get-to-Perth-Racecourse"
+    ],
+    [
+      "FAQs",
+      "https://www.perth-races.co.uk/FAQs"
+    ],
+    [
+      "Accessibility",
+      "https://www.perth-races.co.uk/Accessibility"
+    ],
+    [
+      "200 Years of Glory at Gold Cup Day",
+      "https://perth-races.co.uk/200-Years-of-Glory-at-Gold-Cup-Day"
+    ],
+    [
+      "British Racecourses guide",
+      "https://www.britishracecourses.org/perth/"
+    ],
+    [
+      "Wikipedia: Perth Racecourse",
+      "https://en.wikipedia.org/wiki/Perth_Racecourse"
+    ]
+  ]
+}

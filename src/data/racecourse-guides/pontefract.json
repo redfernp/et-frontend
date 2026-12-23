@@ -1,0 +1,59 @@
+{
+  "name": "Pontefract",
+  "updated": "2026-12-12",
+  "kicker": "Pontefract racing tips, results and course guide",
+  "seoTitle": "Pontefract Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Pontefract, with results and our record, plus a guide to the stiff uphill finish, the draw, tickets and getting there.",
+  "intro": "Our Top Rated tip for every race at Pontefract, the West Yorkshire Flat course with a stiff uphill finish, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Pontefract is a <strong>left-handed, undulating Flat course</strong> of about two miles, with a sharp bend into a <strong>home straight of only about two furlongs</strong>. The course itself says the last six furlongs are essentially uphill, so this is a stiffer test than the short straight suggests.",
+    "That combination asks two things of a horse: the stamina to keep going up the hill, and the handiness to hold a position round the final bend, because there is little time to make up ground once in the straight. In the sprints, low draws (nearest the inside rail) are generally reckoned to have an edge, though course guides disagree on how strong it is, so treat it as a nudge rather than a rule.",
+    "On softer ground, runners often come wide into the straight looking for better going towards the stands side. With so much climbing, form from flat, galloping tracks does not always carry over, so a previous run here is worth a look."
+  ],
+  "trackFacts": [
+    ["Direction", "Left-handed"],
+    ["Circuit", "About 2 miles, full circuit"],
+    ["Home straight", "About 2 furlongs"],
+    ["Finish", "Last 6 furlongs essentially uphill"],
+    ["Racing", "Flat only, April to October"],
+    ["Suits", "Stamina and a handy position"]
+  ],
+  "bigRaces": [
+    "<strong>Pipalong Stakes</strong>, a Listed race over a mile for fillies and mares. It gives its name to the raceday on Tuesday 6 July 2027.",
+    "<strong>Ladies Day</strong>, Wednesday 4 August 2027, one of the course's premium racedays.",
+    "<strong>Season Opener</strong> on Tuesday 6 April 2027 and the <strong>Season Finale & National Hunt Handover</strong> on Monday 18 October 2027."
+  ],
+  "going": [
+    ["Getting there", "The course is in Pontefract Park, half a mile from Junction 32 of the M62 (the Xscape junction); the A1, M1 and M18 are all within 10 miles. The postcode is WF8 4QD. Pontefract Tanshelf station is almost opposite the park entrance. Monkhill and Baghill stations are 2 to 3 miles away. A bus stop is just outside Pontefract Park. Book taxis in advance, as local firms are busy on race days."],
+    ["Parking", "All car parking is free and inside the park, and coach parking is free too. Cars to Course parking in the Picnic Enclosure car park (up to four adults) costs from £20 midweek in 2027."],
+    ["Tickets and enclosures", "There are three enclosures: <strong>Premier</strong>, <strong>Grandstand and Paddock</strong> (with access to the parade ring) and the <strong>Picnic Enclosure</strong>. Prices depend on the day and how early you book: for a 2027 midweek meeting booked from April, Premier is £21, Grandstand and Paddock £15.50 and Picnic £7.50, rising to £23, £17 and £8 on the day. Sundays, Friday evenings and Ladies Day cost more. Over-60s and students get reduced prices."],
+    ["What to wear", "Only the Premier Enclosure has a dress code: smart casual, with no jeans, shorts, T-shirts, sportswear or trainers. Elsewhere, wear what you like."],
+    ["Food and drink", "Options run from the Park Suite (carvery lunch and afternoon tea) and the Premier Restaurant overlooking the straight, to Pizza in the Paddock with craft ale, the Pavilion Cafe in the Picnic Enclosure, and fish and chips and burger vans. Bars take cash and card. Picnics are welcome in every enclosure except Premier, with up to four cans or half a bottle of wine per person and no glass bottles; small portable barbecues are allowed."],
+    ["Families and accessibility", "Accompanied under-18s go free in every enclosure at every meeting, and the Picnic Enclosure has children's entertainment. Dogs on a lead are allowed in the Picnic Enclosure, and assistance dogs everywhere. A disabled racegoer who needs a companion or personal assistant can bring one free, booked in advance online or by phone."]
+  ],
+  "facts": [
+    "Racing at Pontefract is recorded as early as 1648, just before Pontefract Castle fell to Cromwell's forces.",
+    "When the old horseshoe track was joined up into a full circuit in 1983, it became the longest continuous Flat racing circuit in Europe, at a little over two miles.",
+    "For years afternoon racing started late so that miners at the nearby colliery could finish their morning shift first. The tradition ran until the colliery closed in 2002."
+  ],
+  "home": [
+    "Pontefract's racing is shown on <strong>Racing TV</strong>, which also provides the replays on the course website.",
+    "The season runs from early April to mid-October. Most meetings are afternoons with a 2pm first race, while evening fixtures have a first race at around 6.30pm and some finish with live music. Check our tips in the morning, then follow the action on Racing TV or a bookmaker's live stream; most streams need a funded account or a bet on the race, so check the terms first."
+  ],
+  "fixtures": [
+    {"date": "2027-04-06", "session": "Afternoon", "note": "Season Opener"},
+    {"date": "2027-04-20", "session": "Afternoon", "note": "OAP Free Day"},
+    {"date": "2027-07-06", "session": "Afternoon", "note": "Pipalong Stakes"},
+    {"date": "2027-08-04", "session": "Afternoon", "note": "Ladies Day"},
+    {"date": "2027-10-18", "session": "Afternoon", "note": "Season Finale"}
+  ],
+  "fixturesSource": "https://www.pontefract-races.co.uk/race-days/",
+  "sources": [
+    ["Pontefract Racecourse FAQs", "https://www.pontefract-races.co.uk/faqs/"],
+    ["Admission prices", "https://www.pontefract-races.co.uk/admission-prices/"],
+    ["How to find us", "https://pontefract-races.co.uk/?p=5433"],
+    ["First time racegoer", "https://www.pontefract-races.co.uk/first-time-racegoer/"],
+    ["British Racecourses guide", "https://britishracecourses.org/pontefract/"],
+    ["Wikipedia", "https://en.wikipedia.org/wiki/Pontefract_Racecourse"]
+  ]
+}

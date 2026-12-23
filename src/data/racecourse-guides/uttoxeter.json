@@ -1,0 +1,58 @@
+{
+  "name": "Uttoxeter",
+  "updated": "2026-12-12",
+  "kicker": "Uttoxeter racing tips, results and course guide",
+  "seoTitle": "Uttoxeter Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Uttoxeter today, with results, plus a guide to the Midlands Grand National, the undulating jumps track and getting there.",
+  "intro": "Our Top Rated tip for every race at Uttoxeter, the Staffordshire jumps course with its own railway station next door and home of the Midlands Grand National, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Uttoxeter is a <strong>jumps-only, left-handed course</strong> with a circuit of about 1m3f. The Racing Post calls it left-handed with some undulations: the back straight has a dog-leg to the right and rises over Clump Hill, while the <strong>home straight of about 4 furlongs</strong> is flat and galloping.",
+    "It races all year round, including a busy summer jumps programme, so conditions swing a lot. Summer cards are often on good ground, while winter can be testing, and the Midlands Grand National in March is a marathon of about 4m2f. For the marathon handicaps, proven stamina and form on similar ground matter more than speed.",
+    "With the climb over Clump Hill on the far side and a flat, fairly long straight, horses that cope with the undulations and still have something left for the run home are worth noting, especially on soft ground."
+  ],
+  "trackFacts": [
+    ["Direction", "Left-handed"],
+    ["Shape", "Oval with a dog-leg back straight"],
+    ["Circuit", "About 1m3f"],
+    ["Home straight", "About 4f"],
+    ["Undulations", "Rise over Clump Hill in the back straight"],
+    ["Racing", "Jumps only, all year"]
+  ],
+  "bigRaces": [
+    "<strong>Jenningsbet Midlands Grand National</strong> (Premier Handicap chase, about 4m2f), the course's biggest day. In 2027 it is on <strong>Saturday 20 March</strong>.",
+    "<strong>New Year's Eve Raceday</strong> on Thursday 31 December 2026, a jumps card to finish the year.",
+    "The <strong>Summer Cup</strong> handicap chase over 3m, run in June or July as part of the summer jumps season."
+  ],
+  "going": [
+    ["Getting there", "Uttoxeter station is right next to the racecourse. Trains run from Derby and Stoke-on-Trent, with a direct service from Crewe. By car, the course is just off the A50: from the M6 take Junction 15 and follow the A50 towards Uttoxeter and Derby; from the M1 take Junction 23a or 24a onto the A50. Follow the brown signs to Wood Lane. Postcode ST14 8BD. Taxis drop off and pick up at the Main Gate on Wood Lane."],
+    ["Parking", "Parking is free, with plenty of space and room for coaches. Accessible parking is on tarmac close to the main entrance."],
+    ["Tickets and enclosures", "There are three enclosures: Centre Course, Grandstand and Premier. For the 2027 Midlands Grand National the course lists Centre Course at £17, Grandstand at £30 and Premier at £35, and the 1907 Restaurant and private boxes for hospitality. Children aged 17 and under go free with an adult (some exclusions); they do not need an advance ticket, as a free one is issued on the day."],
+    ["What to wear", "There is no strict dress code and the same guidance applies in every area, including hospitality. Many racegoers dress up, with smart jeans or tailored shorts and a collared shirt suggested for men, and hats and fascinators popular on feature days. Sports team shirts and offensive fancy dress are not allowed. Bring layers and shoes that cope with grass."],
+    ["Food and drink", "There are bars and food outlets around the course. The 1907 Restaurant serves four-course dining, and private boxes and shared suites are booked through Seat Unique."],
+    ["Families and accessibility", "Under-18s go free with an adult. Accessible facilities include parking near the entrance, a wheelchair viewing area over the track with its own CCTV screen, accessible toilets, lifts to the 1907 and Prince Edward boxes and induction loops in the 1907 and the Betting Hall. A personal assistant goes free with a paying guest; bring proof such as a DLA, PIP, Attendance Allowance or AFIP letter."]
+  ],
+  "facts": [
+    "Uttoxeter opened in 1907, when a new company took over the licence of the old Keele Park racecourse.",
+    "On 27 August 2002 AP McCoy rode his 1,700th winner, Mighty Montefalco, at Uttoxeter to break Richard Dunwoody's record for jumps winners.",
+    "Lord Gyllene finished second in the 1997 Midlands Grand National, then won the Grand National at Aintree by 25 lengths."
+  ],
+  "home": [
+    "Uttoxeter is owned by Arena Racing Company, so its racing is shown on <strong>Sky Sports Racing</strong>.",
+    "Most fixtures are afternoon meetings, with a few Saturday evening cards in spring and early summer. Look at our Top Rated tips above before the first race, then watch on Sky Sports Racing or a bookmaker's live stream. Bookmaker streams usually need a funded account or a bet on the race, so read the terms first."
+  ],
+  "fixtures": [
+    {"date": "2026-12-18", "session": "Afternoon", "note": "Christmas Party Raceday"},
+    {"date": "2026-12-31", "session": "Afternoon", "note": "New Year's Eve Raceday"},
+    {"date": "2027-03-20", "session": "Afternoon", "note": "Midlands Grand National"}
+  ],
+  "fixturesSource": "https://www.uttoxeter-racecourse.co.uk/whats-on",
+  "sources": [
+    ["Uttoxeter Racecourse: what's on", "https://www.uttoxeter-racecourse.co.uk/whats-on"],
+    ["Getting here", "https://www.uttoxeter-racecourse.co.uk/raceday-experience/get-here"],
+    ["Midlands Grand National 2027", "https://www.uttoxeter-racecourse.co.uk/whats-on/midlands-grand-national-2027"],
+    ["Dress code", "https://www.uttoxeter-racecourse.co.uk/raceday-experience/dress-code"],
+    ["Venue accessibility", "https://www.uttoxeter-racecourse.co.uk/raceday-experience/venue-accessibility"],
+    ["Racing Post course map", "https://www.racingpost.com/profile/course/84/uttoxeter/course-map/"],
+    ["Wikipedia: Uttoxeter Racecourse", "https://en.wikipedia.org/wiki/Uttoxeter_Racecourse"]
+  ]
+}

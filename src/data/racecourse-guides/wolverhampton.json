@@ -1,0 +1,152 @@
+{
+  "name": "Wolverhampton",
+  "updated": "2026-12-12",
+  "kicker": "Wolverhampton racing tips, results and course guide",
+  "seoTitle": "Wolverhampton Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Wolverhampton today, with results, plus a guide to the Tapeta track, floodlit evenings, parking and watching from home.",
+  "intro": "Our Top Rated tip for every race at Wolverhampton, Britain's first floodlit racecourse, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Wolverhampton is an <strong>all-weather, Flat-only course</strong> at Dunstall Park. The <strong>left-handed Tapeta</strong> track is a tight oval of about a mile, and it is floodlit, so a large share of its fixtures are evening meetings, including Saturday nights.",
+    "The turns are tight and the home straight is short, about two furlongs. That tends to suit horses that are quick away and can hold a prominent position; a horse that needs time to build up speed can run out of room. Course guides find little draw bias overall, though low stalls may help slightly over a mile, where the first bend comes quickly.",
+    "Because the surface is synthetic, the going changes little with the weather. Form on Tapeta (also used at Newcastle) is worth more here than turf form or form on Polytrack."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Left-handed"
+    ],
+    [
+      "Surface",
+      "Tapeta (since 2014), floodlit"
+    ],
+    [
+      "Circuit",
+      "About 1 mile, tight oval"
+    ],
+    [
+      "Home straight",
+      "About 2 furlongs"
+    ],
+    [
+      "Racing",
+      "Flat, all-weather only"
+    ],
+    [
+      "Suits",
+      "Handy, quick-starting types"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Lady Wulfruna Stakes</strong> (Listed, 7f 36y) in March, the course's most valuable race and a Fast-Track Qualifier for All-Weather Finals Day. In 2026 the meeting was Britain's first combined horse and greyhound racing fixture.",
+    "<strong>Boxing Day</strong>: Saturday 26 December 2026, eight Flat races with the first at 1.50pm.",
+    "<strong>Panto Family Fun Raceday</strong> on Sunday 27 December 2026, an Alice in Wonderland themed afternoon for families."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "Wolverhampton station is about 2½ miles away (around a 40-minute walk), so most people take a taxi from the rank outside. Trains from Birmingham take about 20 minutes. Wolverhampton bus station is closer, about a 10-minute walk. By car the course is just off the A449 Stafford Road, signposted with brown tourist signs: from the M6 use the M54 and leave at Junction 2, then follow the A449 towards Wolverhampton. Postcode WV6 0PE."
+    ],
+    [
+      "Parking",
+      "Free, with over 1,500 spaces on site and allocated coach parking. Blue Badge bays are near the Holiday Inn and the race-day main entrance, first come, first served."
+    ],
+    [
+      "Tickets and enclosures",
+      "Grandstand admission covers the stand, pre-parade ring and parade ring. Premier adds the Premier Suite and its bar. The Horizons Restaurant is the dining option. Children 17 and under go free with an adult, up to three per adult, with some exclusions."
+    ],
+    [
+      "What to wear",
+      "The dress code is relaxed: no sports team shirts, offensive fancy dress or ripped jeans. Smart jeans and a collared shirt are typical. In Horizons Restaurant, no T-shirts, sportswear, cargo shorts or trainers. On a winter night, bring a proper coat: you will be watching outdoors under the lights."
+    ],
+    [
+      "Food and drink",
+      "The venue is cash free for food and drink, and there are no cash machines; the bookmakers and britbet still take cash. You cannot bring in your own food or drink. Food orders close an hour and a half before the last race. The Holiday Inn on site is handy for an overnight stay."
+    ],
+    [
+      "Families and accessibility",
+      "Accessible toilets are in every enclosure and a personal assistant gets in free with a paying guest. Wheelchair users with a Premier ticket can watch from the first floor, reached by lift; there is no dedicated wheelchair viewing area in the Grandstand enclosure. Dogs are not allowed, apart from assistance dogs."
+    ]
+  ],
+  "facts": [
+    "Wolverhampton was Britain's first floodlit racecourse. After the 1993 redevelopment it was reopened by Queen Elizabeth II in 1994.",
+    "In August 2014 it became the first British course to race on Tapeta, a surface already common in North America. Newcastle followed.",
+    "A greyhound track, Dunstall Park, opened inside the racecourse in September 2025, and on 7 March 2026 the course staged Britain's first dual horse and greyhound racing fixture."
+  ],
+  "home": [
+    "Wolverhampton is an Arena Racing Company course, so its racing is live on <strong>Sky Sports Racing</strong>, and the course links to Sky Sports for its race replays.",
+    "Expect plenty of floodlit evening cards, usually starting around 4.30pm to 5pm in winter and running to about 8.30pm, plus weekend afternoon meetings. That makes it a good course for following after work: pick up our tips earlier in the day, then watch live on TV or a bookmaker stream. Streams normally need a funded account or a qualifying bet, so check what your bookmaker asks for."
+  ],
+  "fixtures": [
+    {
+      "date": "2026-12-12",
+      "session": "Afternoon",
+      "note": "All-weather"
+    },
+    {
+      "date": "2026-12-14",
+      "session": "Floodlit evening",
+      "note": "All-weather"
+    },
+    {
+      "date": "2026-12-15",
+      "session": "Floodlit evening",
+      "note": "All-weather"
+    },
+    {
+      "date": "2026-12-19",
+      "session": "Afternoon",
+      "note": "All-weather"
+    },
+    {
+      "date": "2026-12-21",
+      "session": "Floodlit evening",
+      "note": "All-weather"
+    },
+    {
+      "date": "2026-12-22",
+      "session": "Floodlit evening",
+      "note": "All-weather"
+    },
+    {
+      "date": "2026-12-26",
+      "session": "Afternoon",
+      "note": "Boxing Day"
+    },
+    {
+      "date": "2026-12-27",
+      "session": "Afternoon",
+      "note": "Panto Family Fun Raceday"
+    }
+  ],
+  "fixturesSource": "https://www.wolverhampton-racecourse.co.uk/whats-on",
+  "sources": [
+    [
+      "Wolverhampton Racecourse: about us",
+      "https://www.wolverhampton-racecourse.co.uk/wolverhampton-racecourse/about-us"
+    ],
+    [
+      "Getting here",
+      "https://www.wolverhampton-racecourse.co.uk/raceday-experience/get-here"
+    ],
+    [
+      "FAQs",
+      "https://www.wolverhampton-racecourse.co.uk/raceday-experience/faqs"
+    ],
+    [
+      "Lady Wulfruna Stakes",
+      "https://www.wolverhampton-racecourse.co.uk/racing-highlights/lady-wulfruna"
+    ],
+    [
+      "Racing Post course profile",
+      "https://www.racingpost.com/profile/course/513/wolverhampton-aw/course-map/"
+    ],
+    [
+      "Wikipedia: Wolverhampton Racecourse",
+      "https://en.wikipedia.org/wiki/Wolverhampton_Racecourse"
+    ],
+    [
+      "British Racecourses guide",
+      "https://www.britishracecourses.org/wolverhampton/"
+    ]
+  ]
+}

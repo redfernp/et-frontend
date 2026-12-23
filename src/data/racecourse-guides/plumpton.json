@@ -1,0 +1,60 @@
+{
+  "name": "Plumpton",
+  "updated": "2026-12-12",
+  "kicker": "Plumpton racing tips, results and course guide",
+  "seoTitle": "Plumpton Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Plumpton, with results and our record, plus a guide to the tight Sussex track, the Sussex National and getting there by train.",
+  "intro": "Our Top Rated tip for every race at Plumpton, the Sussex jumps course with its own railway station at the bottom of the track, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Plumpton is a <strong>left-handed, tight and undulating jumps track</strong> of just over a mile, set below the South Downs. There is no Flat racing. Horses run downhill along the back straight, then climb on the home straight, and the hurdles and chase courses share the same <strong>uphill run-in</strong> to the winning post.",
+    "With sharp bends and a short circuit, it tends to suit <strong>handy horses that race prominently</strong>. A horse held up at the back can find the turns come too quickly. Course guides single out the fence at the top of the hill as a tricky one, and note that the action often picks up on the downhill run on the final circuit.",
+    "Plumpton is known as a nursery for novices, so many cards are full of inexperienced jumpers and form can be thin. In winter the ground can get heavy, and in deep going runners often fan out towards the stands-side rail in the straight. Stamina and a liking for soft ground count for more than usual in the longer races."
+  ],
+  "trackFacts": [
+    ["Direction", "Left-handed"],
+    ["Shape", "Tight, undulating"],
+    ["Circuit", "Just over 1 mile"],
+    ["Run-in", "Uphill, shared by hurdles and chases"],
+    ["Racing", "Jumps only, September to May"],
+    ["Suits", "Handy, prominent racers"]
+  ],
+  "bigRaces": [
+    "<strong>Sussex National Handicap Chase</strong>, about 3m4½f over 22 fences, Plumpton's answer to the Grand National. It is run in January, on Sunday 3 January 2027.",
+    "<strong>Easter Festival</strong>, two days on Easter Sunday and Monday, 28 and 29 March 2027.",
+    "<strong>Christmas Jumper Raceday</strong> on Monday 14 December 2026, a festive card, and the <strong>DragonBet Cheltenham Preview Raceday</strong> on Monday 15 March 2027."
+  ],
+  "going": [
+    ["Getting there", "Plumpton station is at the bottom of the course, less than five minutes' walk from the North entrance, on the line between London Victoria and Eastbourne/Hastings. By car, the course is on Plumpton Lane, 1.5 miles off the B2116; the A23 is about 8 miles away (leave at the Pyecombe junction). The postcode is BN7 3AL."],
+    ["Parking", "Free, first come, first served, in the centre of the course through the railway crossing entrance. Cars can only leave between races, when no horses are in the parade ring or on the track. For hard standing, use the southern entrance instead."],
+    ["Tickets and enclosures", "The <strong>Grandstand & Paddock</strong> enclosure covers the main stand, parade ring and winner's enclosure, bars, food and betting; outside food and drink are not allowed. The <strong>Village Enclosure</strong> in the centre of the course has its own bar, food and betting and lets you bring seats, a picnic and drink, but it does not include the grandstand or parade ring, and it only opens on selected racedays. Advance tickets online are cheaper, groups of six or more get a discount, and there are no senior concessions."],
+    ["What to wear", "There is no formal dress code: the course's advice is to dress for the weather and be comfortable. Smart casual is recommended in the restaurants and private boxes. Fancy dress is fine as long as it is not offensive."],
+    ["Food and drink", "The Paddock Restaurant and Final Fence Restaurant offer hospitality packages. For a drink or a bite, there is the Southdown Bar/Café for coffee, paninis and hot food, the Paddock Bar overlooking the parade ring and finishing line, and Harvey's Bar with cask beer from Harvey's Brewery. Food stalls outside the Southdown Stand sell burgers, pizza and ice cream. Cash is accepted, but there is no cashpoint on site."],
+    ["Families and accessibility", "Children aged 17 and under go free with an adult. Well-behaved dogs on a lead are welcome in the Village Enclosure. Accessible parking, viewing areas and toilets are available, and assistance dogs are welcome; contact the course before your visit for anything else you need."]
+  ],
+  "facts": [
+    "Tony McCoy rode his 3,000th winner over jumps at Plumpton on 9 February 2009.",
+    "Bob Champion rode the first winner of his career at Plumpton in 1968, on a horse called Altercation.",
+    "In 1969 the racecourse hosted the 9th National Jazz and Blues Festival, the event that became today's Reading and Leeds Festivals."
+  ],
+  "home": [
+    "Plumpton's media rights are managed by Arena Racing Company, so its racing is shown on <strong>Sky Sports Racing</strong>.",
+    "Plumpton races in the afternoon from September to May, and a lot of its meetings are on Mondays, which makes it a handy start to the racing week. Our tips go up in the morning; you can then watch on Sky Sports Racing or a bookmaker's live stream, but read the stream's terms first, as most bookmakers ask for a funded account or a bet on the race."
+  ],
+  "fixtures": [
+    {"date": "2026-12-14", "session": "Afternoon", "note": "Christmas Jumper Raceday"},
+    {"date": "2027-01-03", "session": "Afternoon", "note": "Sussex National Raceday"},
+    {"date": "2027-03-15", "session": "Afternoon", "note": "DragonBet Cheltenham Preview Raceday"},
+    {"date": "2027-03-28", "session": "Afternoon", "note": "Easter Festival (Sunday)"},
+    {"date": "2027-03-29", "session": "Afternoon", "note": "Easter Festival (Monday)"}
+  ],
+  "fixturesSource": "https://www.plumptonracecourse.co.uk/racing/fixtures/",
+  "sources": [
+    ["Plumpton Racecourse FAQs", "https://www.plumptonracecourse.co.uk/plan-your-visit/faq/"],
+    ["How to get here", "https://www.plumptonracecourse.co.uk/plan-your-visit/how-to-get-here/"],
+    ["Our story", "https://www.plumptonracecourse.co.uk/about/our-story"],
+    ["Sussex National", "https://www.plumptonracecourse.co.uk/feature-racedays/sussex-national/"],
+    ["British Racecourses guide", "https://www.britishracecourses.org/plumpton/"],
+    ["Wikipedia", "https://en.wikipedia.org/wiki/Plumpton_Racecourse"],
+    ["Arena Racing Company: media rights", "https://arenaracingcompany.co.uk/media-and-international"]
+  ]
+}

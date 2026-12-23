@@ -1,0 +1,62 @@
+{
+  "name": "Taunton",
+  "updated": "2026-12-12",
+  "kicker": "Taunton racing tips, results and course guide",
+  "seoTitle": "Taunton Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Taunton, with results and our record, plus a guide to the sharp right-handed track, the Portman Cup and the free station bus.",
+  "intro": "Our Top Rated tip for every race at Taunton, England's youngest jumps course, opened in 1927, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Taunton is a <strong>right-handed oval of about 1m2f</strong> with <strong>two long straights and two tight bends</strong>, used for jump racing only, over hurdles and fences.",
+    "It is a sharp track but generally regarded as fair, and the fences are on the small side compared with many courses. That tends to suit a <strong>nippy, quick-jumping horse</strong> that can hold a handy position round the bends, rather than a big, long-striding galloper.",
+    "The course is on Somerset clay, which was drained to improve the going. Even so, it races mainly in winter, so in the longer races stamina and soft-ground form still matter."
+  ],
+  "trackFacts": [
+    ["Direction", "Right-handed"],
+    ["Shape", "Oval, two long straights, tight bends"],
+    ["Circuit", "About 1m2f"],
+    ["Racing", "Jumps only, autumn to spring"],
+    ["Fences", "Small compared with many tracks"],
+    ["Suits", "Nippy, quick jumpers"]
+  ],
+  "bigRaces": [
+    "<strong>Barber's 1833 Portman Cup Raceday</strong>, Tuesday 9 February 2027, named after the Portman Cup, which in recent runnings has been a staying chase over about 3m4f.",
+    "<strong>BOYLE Sports New Years Raceday</strong> on Wednesday 30 December 2026, and the <strong>Christmas Jumper Raceday</strong> on Monday 21 December 2026.",
+    "<strong>Ladies Day</strong>, the course's evening meeting, on Wednesday 21 April 2027."
+  ],
+  "going": [
+    ["Getting there", "The course is at Orchard Portman, just off the B3170 on the southern approach to Taunton, a few minutes from Junction 25 of the M5. The postcode is TA3 7BL. Taunton station, with direct trains from London Paddington, Bristol and Exeter, is about two miles away. On race days a <strong>free shuttle bus</strong> leaves from Position A outside the station (Platform 5 side) 90 minutes before the first race and returns 30 minutes after the last."],
+    ["Parking", "Free, opposite the main entrance on the B3170 or in the centre of the course, with accessible parking in every car park."],
+    ["Tickets and enclosures", "There is one enclosure. General admission covers the Portman and Orchard grandstands, the paddock and winners' enclosure, the Saddle Room Café and the crossing to the centre of the course. A Raceday Package adds a food and drink voucher and a racecard. Booking online by noon the day before saves at least £5 a head on the gate price, 18 to 24-year-olds get £10 off the gate price with photo ID, and groups of 20 or more get further discounts."],
+    ["What to wear", "Taunton has no dress code. Dress for the weather and wear sensible shoes; members and restaurant and hospitality guests tend to dress smartly."],
+    ["Food and drink", "The Orchard Restaurant overlooks the course and includes admission, a three-course lunch and afternoon tea (from £90 per person). The Exmoor Suite offers a buffet, the Paddock Restaurant is for members, owners and trainers, and the walk-in Saddle Room serves fish and chips and a pie of the day. The Trackside Coffee Shop at the front of the Orchard Stand sells coffee and hot and cold food."],
+    ["Families and accessibility", "Accompanied under-18s go free, and there is a Family Fun Day in April. Dogs on a lead are welcome in the centre of the course; only assistance dogs on the grandstand side. There is a raised viewing platform between the paddock and the track and step-free access to every floor of the Orchard and Paddock stands. A disabled racegoer's personal assistant gets in free with a paid ticket, if you bring the qualifying letter and photo ID."]
+  ],
+  "facts": [
+    "Taunton held its first meeting on 21 September 1927, and was the newest racecourse in Britain for 81 years until Great Leighs opened in 2008.",
+    "Spoil from building the M5 motorway was used to build up the course's bends and back straight.",
+    "The back straight runs over the site of Orchard Portman House, the Portman family seat, which was demolished in 1840."
+  ],
+  "home": [
+    "Taunton's racing is shown on <strong>Racing TV</strong>.",
+    "Taunton races from November to April, nearly always in the afternoon, with Ladies Day the one evening meeting. Winter cards start early, with gates opening around 10.30am before Christmas, so the first race can come round before lunch. Read our tips in the morning, then follow the races on Racing TV or a bookmaker's live stream; check the terms, as most need a funded account or a bet on the race."
+  ],
+  "fixtures": [
+    {"date": "2026-12-21", "session": "Afternoon", "note": "Christmas Jumper Raceday"},
+    {"date": "2026-12-30", "session": "Afternoon", "note": "BOYLE Sports New Years Raceday"},
+    {"date": "2027-01-07", "session": "Afternoon", "note": "January Jumpstart Raceday"},
+    {"date": "2027-02-09", "session": "Afternoon", "note": "Barber's 1833 Portman Cup Raceday"},
+    {"date": "2027-03-15", "session": "Afternoon", "note": "DragonBet Festival Fever Raceday"},
+    {"date": "2027-04-08", "session": "Afternoon", "note": "Family Fun Day"},
+    {"date": "2027-04-21", "session": "Evening", "note": "Ladies Day"}
+  ],
+  "fixturesSource": "https://tauntonracecourse.co.uk/race-days/",
+  "sources": [
+    ["Taunton Racecourse FAQs", "https://tauntonracecourse.co.uk/contact-us/frequently-asked-questions/"],
+    ["Directions", "https://tauntonracecourse.co.uk/contact-us/directions/"],
+    ["Racecourse history", "https://tauntonracecourse.co.uk/racing-home/racecourse-history/"],
+    ["Tickets and packages", "https://tauntonracecourse.co.uk/racing-home/tickets-and-packages/"],
+    ["Raceday dining", "https://tauntonracecourse.co.uk/racing-home/raceday-dining/"],
+    ["Wikipedia", "https://en.wikipedia.org/wiki/Taunton_Racecourse"],
+    ["British Racecourses guide", "https://www.britishracecourses.org/taunton/"]
+  ]
+}

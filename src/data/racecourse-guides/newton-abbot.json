@@ -1,0 +1,126 @@
+{
+  "name": "Newton Abbot",
+  "updated": "2026-12-12",
+  "kicker": "Newton Abbot racing tips, results and course guide",
+  "seoTitle": "Newton Abbot Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Newton Abbot, with results and our record, plus a guide to the tight track, summer evening racing and getting there.",
+  "intro": "Our Top Rated tip for every race at Newton Abbot, Devon's summer jumps course on the banks of the River Teign, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Newton Abbot is a <strong>tight, flat, left-handed oval of about a mile and a furlong</strong>, on the north bank of the River Teign. It stages jump racing only, and its season runs from spring to autumn, so it is a summer jumps track rather than a winter one.",
+    "There are seven fences a circuit, generally seen as fairly easy, and the <strong>run-in is very short</strong>. Course guides note that on the hurdles course the lead rarely changes hands after the last flight, so being handy matters: a horse held up at the back has little time to make up ground.",
+    "With sharp bends and a short run-in, the track suits <strong>handy horses ridden with pace</strong>, and course guides point out that horses who have raced on the Flat often do well here. A long-striding horse that needs time to wind up may find it all over too quickly."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Left-handed"
+    ],
+    [
+      "Shape",
+      "Tight, flat oval"
+    ],
+    [
+      "Circuit",
+      "About 1m1f"
+    ],
+    [
+      "Fences",
+      "Seven per circuit"
+    ],
+    [
+      "Run-in",
+      "Very short"
+    ],
+    [
+      "Suits",
+      "Handy, speedy horses"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Easter Saturday</strong> raceday on 27 March 2027 opens the season.",
+    "<strong>Summer evening meetings</strong>, on 11 and 22 June and 14 and 26 August 2027 in the BHA fixture list, bring racing into the long summer evenings."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "From the M5, leave at Junction 31 and follow the A380 towards Torquay. From Plymouth and Cornwall, leave the A38 at the Newton Abbot junction, follow the A383 and take the A381 towards the racecourse and Kingsteignton. On race days use the main car entrance on Greenhill Way, not the Tesco roundabout. Postcode TQ12 3AF. Newton Abbot station, on the main line from London Paddington, is about three quarters of a mile away: walk via the main roads to the pedestrian entrance opposite Tesco, because map apps can send you to the wrong side of the course. Local buses stop outside the main entrance."
+    ],
+    [
+      "Parking",
+      "Free, in the centre of the course."
+    ],
+    [
+      "Tickets and enclosures",
+      "There are two enclosures. The <strong>Course Enclosure</strong> is the relaxed option, with an outdoor catering area and the Course Enclosure Bar and Café. The <strong>Paddock Enclosure</strong> is closer to the horses and the parade ring and has the restaurants, the Betting Hall bar, the Paddock carvery and the Silks Lounge. Tickets start from £13. Under-18s go free with an adult, but must be booked online. Online sales close at 11.59pm the night before, after which tickets are full price at the gate."
+    ],
+    [
+      "What to wear",
+      "Smart casual. Jeans and shorts are fine in both enclosures, but vests and going topless are not allowed in the Paddock Enclosure, and sportswear and ripped denim are not allowed in the restaurants."
+    ],
+    [
+      "Food and drink",
+      "The Winning Post Restaurant in the Teign Suite has views over the track, and the Paddock Restaurant overlooks the parade ring. For something quicker there are pasties, burgers and hot pork baps in the Course Enclosure, and hot meals, sandwiches and cakes at the Paddock Carvery. Cash and card are both accepted. Picnics are allowed in the picnic area of the Course Enclosure, but no alcohol or barbecues."
+    ],
+    [
+      "Families and accessibility",
+      "Only assistance dogs are allowed, so leave other dogs at home, and never in the car. Folding chairs are allowed and are best used in the Course Enclosure. Disabled racegoers buy their own ticket, and one carer gets in free with proof of disability."
+    ]
+  ],
+  "facts": [
+    "Racing at Newton Abbot goes back to 1866, when local enthusiasts secured the site, and the course celebrated its 150th anniversary in 2016.",
+    "The main grandstand was opened by Queen Elizabeth The Queen Mother in 1969.",
+    "Racing stopped during both world wars, when the site was used by the military. The first meeting after the Second World War, in 1945, drew a crowd of 17,500."
+  ],
+  "home": [
+    "Newton Abbot's meetings are shown live on <strong>Sky Sports Racing</strong>, as the course's own sponsorship page notes.",
+    "Racing runs from Easter to late October, mostly in the afternoon, with a run of evening meetings in June and August. Our tips go up in the morning, which gives you time to look through the card before racing. If you are not at the course, many bookmakers stream UK racing live, but usually only to customers with a funded account or a bet on the race, so check the terms."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-03-27",
+      "session": "Afternoon",
+      "note": "Easter Saturday"
+    },
+    {
+      "date": "2027-04-13",
+      "session": "Afternoon",
+      "note": "Jumps"
+    },
+    {
+      "date": "2027-05-05",
+      "session": "Afternoon",
+      "note": "Jumps"
+    }
+  ],
+  "fixturesSource": "https://www.newtonabbotracing.com/tickets-and-offers/horse-racing-fixtures",
+  "sources": [
+    [
+      "Sponsorship (Sky Sports Racing coverage)",
+      "https://newtonabbotracing.com/plan-your-visit/sponsor-a-race"
+    ],
+    [
+      "How to find us",
+      "https://www.newtonabbotracing.com/about/how-to-find-us"
+    ],
+    [
+      "FAQs",
+      "https://www.newtonabbotracing.com/tickets-and-offers/faqs"
+    ],
+    [
+      "Enclosures",
+      "https://www.newtonabbotracing.com/racing/enclosures"
+    ],
+    [
+      "History",
+      "https://www.newtonabbotracing.com/about/history"
+    ],
+    [
+      "British Racecourses guide",
+      "https://www.britishracecourses.org/newton-abbot/"
+    ],
+    [
+      "Wikipedia: Newton Abbot Racecourse",
+      "https://en.wikipedia.org/wiki/Newton_Abbot_Racecourse"
+    ]
+  ]
+}

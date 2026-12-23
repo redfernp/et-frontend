@@ -4,6 +4,7 @@ import { launchArchives } from './launch-archives.mjs';
 import { resolveLaunchOffers } from './launch-offers.mjs';
 import { readPartnerDrafts } from './partner-drafts.mjs';
 import { personForUri } from './site-identity.mjs';
+import { guideOnlyRacecourseRecords } from './racecourse-tips.mjs';
 // Default builds are incremental: listings are always fresh, and only new or changed records
 // (plus every record with a tip table) are re-fetched. WPGRAPHQL_FRESH=1 re-fetches everything.
 export const endpoint = import.meta.env?.WPGRAPHQL_ENDPOINT || process.env.WPGRAPHQL_ENDPOINT ||
@@ -25,6 +26,7 @@ export function launchContent() {
     const listingQuery = (document, variables) => requestGraphql(document, variables, { fresh: true });
     const archives = await launchArchives(records, {query:listingQuery, endpoint, fresh, receipts:archiveReceipts});
     records.push(...archives.records);
+    records.push(...guideOnlyRacecourseRecords(records));
     // Output-only receipt for launch gates, never a build input or fallback.
     await mkdir('outputs', { recursive: true });
     await writeFile('outputs/launch-source.json', JSON.stringify({ endpoint, fetchedAt: new Date().toISOString(),

@@ -1,0 +1,127 @@
+{
+  "name": "Sligo",
+  "updated": "2026-12-12",
+  "kicker": "Sligo racing tips, results and course guide",
+  "seoTitle": "Sligo Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Sligo today, with results, plus a guide to the tight Cleveragh track, evening racing under Benbulben and getting there.",
+  "intro": "Our Top Rated tip for every race at Sligo, the summer course at Cleveragh in sight of Benbulben, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Sligo races at Cleveragh, about a kilometre from the town centre. It is a <strong>right-handed, sharp and narrow track</strong> on an undulating circuit of about a mile, with a slightly uphill finish, and it stages both Flat and jump racing.",
+    "A tight, one-mile circuit means plenty of bends and little time to recover lost ground, so handy horses that can hold a position usually fare better than those that need a long, galloping track. Form on other sharp courses is a useful guide."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Right-handed"
+    ],
+    [
+      "Circuit",
+      "About 1m, undulating"
+    ],
+    [
+      "Character",
+      "Sharp and narrow"
+    ],
+    [
+      "Finish",
+      "Slightly uphill"
+    ],
+    [
+      "Racing",
+      "Flat and jumps"
+    ],
+    [
+      "Setting",
+      "Between Benbulben and Knocknarea"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Season opener</strong> on Sunday 2 May 2027.",
+    "<strong>August evening double</strong>, Wednesday 4 and Thursday 5 August 2027."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "The course is at 16 Cleveragh Road, about 1km from Sligo town centre (Eircode F91 EE95). Sligo station has trains from Dublin Connolly."
+    ],
+    [
+      "Parking",
+      "Free car parking."
+    ],
+    [
+      "Food and drink",
+      "There is a self-service restaurant with home-cooked food (including options for special diets), a large bar with views of Benbulben and the surrounding mountains, and the Cleveragh Room overlooking the parade ring, with its own bar and betting, for corporate guests."
+    ]
+  ],
+  "facts": [
+    "The first meeting at Cleveragh was on 24 August 1955, when more than 7,000 people watched six races.",
+    "Racing around Sligo goes back much further: a four-day meeting was held at Bowmore, Rosses Point, in September 1781.",
+    "In 2015 the then Prince of Wales and the Duchess of Cornwall went racing at Sligo and presented the prize for a mares' maiden hurdle named in their honour."
+  ],
+  "home": [
+    "Sligo is shown live on <strong>Racing TV</strong>, which carries every Irish fixture in Ireland and the UK.",
+    "Sligo races from May to October, with most summer cards in the evening, so there is no racing there over the winter: the 2027 season starts on Sunday 2 May. When it is back, check our tips in the morning and watch on TV or a bookmaker's live stream; you usually need a funded account or a bet to stream, so check the terms."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-05-02",
+      "session": "Afternoon",
+      "note": "Season opener"
+    },
+    {
+      "date": "2027-05-11",
+      "session": "Evening"
+    },
+    {
+      "date": "2027-06-08",
+      "session": "Evening"
+    },
+    {
+      "date": "2027-07-11",
+      "session": "Afternoon"
+    },
+    {
+      "date": "2027-08-04",
+      "session": "Evening"
+    },
+    {
+      "date": "2027-08-05",
+      "session": "Evening"
+    },
+    {
+      "date": "2027-08-18",
+      "session": "Evening"
+    },
+    {
+      "date": "2027-09-29",
+      "session": "Afternoon"
+    }
+  ],
+  "fixturesSource": "https://www.hri.ie/fixture-list",
+  "sources": [
+    [
+      "Discover Ireland: Sligo Racecourse",
+      "https://discoverireland.ie/sligo/sligo-racecourse"
+    ],
+    [
+      "The Irish Field: Royal approval for picturesque Sligo",
+      "https://www.theirishfield.ie/amp/racing/inside-racing/royal-approval-for-picturesque-sligo-227139"
+    ],
+    [
+      "Racing Post course map",
+      "https://www.racingpost.com/profile/course/197/sligo/course-map/"
+    ],
+    [
+      "Sligo Racecourse (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Sligo_Racecourse"
+    ],
+    [
+      "British Racecourses guide",
+      "https://britishracecourses.org/sligo-racecourse/"
+    ],
+    [
+      "Racing TV coverage (via Roscommon Racecourse)",
+      "https://roscommonracecourse.ie/racing-tv/"
+    ]
+  ]
+}

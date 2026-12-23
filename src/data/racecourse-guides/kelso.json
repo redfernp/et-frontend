@@ -1,0 +1,137 @@
+{
+  "name": "Kelso",
+  "updated": "2026-12-12",
+  "kicker": "Kelso racing tips, results and course guide",
+  "seoTitle": "Kelso Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Kelso, with results and our record, plus a guide to the uphill run-in, the Morebattle Hurdle and getting to the Borders.",
+  "intro": "Our Top Rated tip for every race at Kelso, the Borders jumps course that was Scotland's first purpose-built racecourse, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Kelso has two <strong>sharp, left-handed tracks</strong>: a chase course of about 1m600y and a hurdles course of about 1m330y. It stages jump racing only, from September to the end of May.",
+    "The turns are tight, but the finish is not: there is an <strong>uphill run-in of about two furlongs</strong>, and races here tend to be well run. That combination means a horse needs to be handy enough for the bends and still have stamina left for the climb to the line. The lead can change quickly in the closing stages.",
+    "In winter the ground is often soft or heavy, which makes the climb harder still. On testing going, give extra credit to horses with proven form in the mud and over the trip."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Left-handed"
+    ],
+    [
+      "Chase circuit",
+      "About 1m600y"
+    ],
+    [
+      "Hurdles circuit",
+      "About 1m330y"
+    ],
+    [
+      "Run-in",
+      "About 2f, uphill"
+    ],
+    [
+      "Racing",
+      "Jumps only, September to May"
+    ],
+    [
+      "Suits",
+      "Handy horses that stay"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>bet365 Morebattle Hurdle Day</strong>, Saturday 6 March 2027. The Morebattle Hurdle, a two-mile handicap, was worth £120,000 in 2026, making it Scotland's most valuable hurdle race, and its winner has been offered a £100,000 bonus for going on to win at the Cheltenham Festival.",
+    "<strong>Festive Fling Raceday</strong> on Tuesday 29 December 2026, with a free after party for over-18s holding a raceday ticket.",
+    "<strong>Buccleuch Cup Day</strong> on Monday 19 April 2027, and <strong>Ladies Day</strong> on Sunday 30 May 2027 to close the season."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "The course is a mile north of Kelso town centre on the B6461 Ednam road. Kelso is off the A698; from Edinburgh (about 45 miles) come down the A68, and from Newcastle (about 69 miles) use the A1 and A696. Postcode TD5 7SX. The nearest stations are Tweedbank, at the end of the Borders Railway from Edinburgh, and Berwick-upon-Tweed, about 22 miles away, which has taxis. On race days the Track2Track bus runs a return transfer from Tweedbank station, but it must be booked in advance online or on 01573 221221. Border Buses runs between Berwick and Galashiels via Kelso."
+    ],
+    [
+      "Parking",
+      "Free for cars and buses. You can also book Trackside Parking alongside the finishing straight with your raceday tickets; charges vary by raceday. Blue Badge spaces are at the front of the car park, subject to availability."
+    ],
+    [
+      "Tickets and enclosures",
+      "Raceday tickets are a single admission price. For the Festive Fling on 29 December 2026 they are £25, standard 2027 fixtures are £16, Morebattle Day and the Party in the Paddock £20, and Ladies Day £30. Accompanied children aged 17 and under get in free and do not need a ticket: they are given a wristband on arrival."
+    ],
+    [
+      "What to wear",
+      "No dress code is enforced, but smart casual is the norm. The course recommends sensible shoes for walking around the site and warm clothing for the Scottish weather."
+    ],
+    [
+      "Food and drink",
+      "The ground-floor bar of the Tweedie Stand is a quick self-service spot for drinks and snacks. Rosie's Bistro is a carvery using local produce, with dishes such as roast beef, beef and ale pie and roast ham. Pre-booked hospitality is available in the Tweedie Grandstand, the glass-fronted Final Furlong Marquee by the last hurdle, and the Hamilton Room."
+    ],
+    [
+      "Families and accessibility",
+      "Younger children can collect a free activity pack from the entrance office, and guide and assistance dogs are allowed in all public areas. Most public areas are tarmac, with raised viewing ramps in front of the Younger Stand and beside the Tweedie Stand, and accessible \"huddle\" platforms at the parade ring. There are accessible toilets on both floors of the Tweedie Grandstand and a lift to its hospitality, but the Younger Grandstand and the old John Carr grandstand have stepped access only."
+    ]
+  ],
+  "facts": [
+    "Kelso was the first purpose-built racecourse in Scotland. The first meeting on the current site, at Berrymoss, was a Flat race run in heats on 16 April 1823.",
+    "The listed grandstand, designed by the architect John Carr, had its foundation stone laid on 12 July 1822. It is still in use: its ground floor houses the weighing room and the stewards' room.",
+    "Kelso was a Flat course to begin with. Jump racing started in 1883, and the Flat was dropped five years later, in 1888."
+  ],
+  "home": [
+    "Kelso's meetings are shown on <strong>Racing TV</strong>. The biggest day, Morebattle Hurdle day in late February or early March, has been on <strong>ITV</strong>: the 2026 running was listed on the Racing Post card as live on ITV.",
+    "Racing here is almost all in the afternoon, from September to the end of May, with one evening meeting in September. Our tips go up in the morning. If you are not making the trip to the Borders, a bookmaker's live stream is an easy way to watch, but most need a funded account or a bet on the race, so read the terms first."
+  ],
+  "fixtures": [
+    {
+      "date": "2026-12-29",
+      "session": "Afternoon",
+      "note": "Festive Fling Raceday"
+    },
+    {
+      "date": "2027-01-17",
+      "session": "Afternoon",
+      "note": "Chairman's Cup Raceday"
+    },
+    {
+      "date": "2027-03-06",
+      "session": "Afternoon",
+      "note": "bet365 Morebattle Hurdle Day"
+    },
+    {
+      "date": "2027-04-19",
+      "session": "Afternoon",
+      "note": "Buccleuch Cup Day"
+    },
+    {
+      "date": "2027-05-30",
+      "session": "Afternoon",
+      "note": "Ladies Day"
+    }
+  ],
+  "fixturesSource": "https://kelso-races.co.uk/fixtures/",
+  "sources": [
+    [
+      "Kelso Races",
+      "https://kelso-races.co.uk/"
+    ],
+    [
+      "Getting here",
+      "https://kelso-races.co.uk/getting-here/"
+    ],
+    [
+      "About Kelso Races (history)",
+      "https://kelso-races.co.uk/about/"
+    ],
+    [
+      "Venue accessibility",
+      "https://kelso-races.co.uk/venue-accessibility/"
+    ],
+    [
+      "Racing Post course info",
+      "https://www.racingpost.com/profile/course/27/kelso/course-info/"
+    ],
+    [
+      "Racing Post Morebattle Day 2026 card",
+      "https://www.racingpost.com/racecards/27/kelso/2026-02-28"
+    ],
+    [
+      "Wikipedia: Kelso Racecourse",
+      "https://en.wikipedia.org/wiki/Kelso_Racecourse"
+    ]
+  ]
+}

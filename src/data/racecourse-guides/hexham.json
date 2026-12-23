@@ -1,0 +1,88 @@
+{
+  "name": "Hexham",
+  "updated": "2026-12-12",
+  "kicker": "Hexham racing tips, results and course guide",
+  "seoTitle": "Hexham Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Hexham, with results and our record, plus a guide to the stiff uphill finish, the Heart of All England and 2027 prices.",
+  "intro": "Our Top Rated tip for every race at Hexham, the hilltop jumps course above the Tyne Valley with a steep uphill finish, plus the result of every past tip.",
+  "track": [
+    "Hexham is a <strong>left-handed jumps course with a circuit of about 1m4f</strong>, high on the hills above the town at around 800 feet. The Racing Post calls it severe and undulating, placing the emphasis on stamina.",
+    "The key feature is the <strong>steep climb from the end of the back straight</strong> towards the finish. Horses that look to be going well turning for home can empty quickly, so proven stayers and horses that have handled stiff, hilly tracks before are the ones to trust. Be wary of speed horses dropping in from sharp, flat courses.",
+    "Because the course is so exposed, there is no racing in January or February. Ground conditions on a hilltop site can change quickly, so check the going on the day."
+  ],
+  "trackFacts": [
+    ["Direction", "Left-handed"],
+    ["Circuit", "About 1m4f"],
+    ["Character", "Severe and undulating"],
+    ["Finish", "Steep uphill climb"],
+    ["Racing", "Jumps, March to December"],
+    ["Suits", "Proven stayers"]
+  ],
+  "bigRaces": [
+    "<strong>Heart of All England Raceday</strong>, Saturday 8 May 2027. The Heart of All England Cup was presented by the town's traders and first run in 1907, and it is still Hexham's biggest race.",
+    "<strong>Country & Western Race Night</strong>, an evening meeting on Saturday 1 May 2027.",
+    "<strong>Cheltenham Raceday</strong> on Thursday 18 March 2027 opens the spring season."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "The course is at High Yarridge, above Hexham; the postcode is NE46 2JP. Hexham has a station on the Tyne Valley line between Newcastle and Carlisle. On race days free courtesy buses, run by Tyne Valley Coaches, go to and from Hexham railway station and Hexham bus station; seats are first come, first served, and times are posted on the course website before each meeting. Newcastle Airport is about 35 miles away."
+    ],
+    [
+      "Parking",
+      "Free for cars and coaches. Blue Badge parking is on the tarmac behind the Bramble Tudor Bars and Henderson Suite; tell the stewards when you arrive."
+    ],
+    [
+      "Tickets and enclosures",
+      "The Paddock Enclosure has the bars, food, bookmakers, parade ring and winners' enclosure. The Club Enclosure adds the Chase Bar in the Ramshaw Stand and the Club Lawn. 2027 Paddock tickets are £12 in advance or £15 on the day midweek, £14 or £17 on Saturdays, and £17 or £20 on Ladies Day, with concessions for over-65s and students. Club Enclosure tickets are £20 to £25. Under-18s go free with an adult, and groups of 15 or more get 10% off advance Paddock tickets."
+    ],
+    [
+      "What to wear",
+      "No strict dress code: jeans and shorts are fine, but football tops are not. The course is high and exposed, so bring warm layers whatever the season."
+    ],
+    [
+      "Food and drink",
+      "The Princess Anne Bar and Shire Bar serve drinks and hot snacks, the Bramble Tudor Bar and Café is at the top of the parade ring, and the Henderson Suite serves a four-course buffet as part of hospitality packages. Picnics are allowed outdoors (not inside the buildings), but you cannot bring alcohol: bags are searched. There is no cash machine on site (the nearest are on Hexham's main street), but cash and cards are taken."
+    ],
+    [
+      "Families and accessibility",
+      "Under-18s go free, and dogs on leads are welcome in the outdoor areas. The Ramshaw Stand has a lift to the second floor, there are accessible toilets at the top of the parade ring and behind the Princess Anne Bar, and a viewing area below the parade ring. Carers of paying disabled visitors get in free (book through the office), and two free mobility scooters can be reserved in advance."
+    ]
+  ],
+  "facts": [
+    "The copper beech hedges used as wings on the steeplechase fences were planted in 1907 by owner Charles Henderson, and they are still there.",
+    "The buildings are painted blue and yellow, the racing colours of Charles Henderson, who revived racing at Hexham in 1890.",
+    "In the Second World War the racecourse was requisitioned and used as an ammunition store. Racing returned in 1946."
+  ],
+  "home": [
+    "Hexham's racing is shown live on <strong>Sky Sports Racing</strong>.",
+    "Most meetings are afternoon cards in spring, early summer and autumn, with a couple of evening meetings in May. Check our tips above before racing, then watch on Sky Sports Racing or a bookmaker's live stream. Bookmakers usually want a funded account or a bet on the race before you can watch, so read the terms."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-03-18",
+      "session": "Afternoon",
+      "note": "Cheltenham Raceday"
+    },
+    {
+      "date": "2027-05-01",
+      "session": "Evening",
+      "note": "Country & Western Race Night"
+    },
+    {
+      "date": "2027-05-08",
+      "session": "Afternoon",
+      "note": "Heart of All England Raceday"
+    }
+  ],
+  "fixturesSource": "https://hexham-racecourse.co.uk/racedays",
+  "sources": [
+    ["Hexham Racecourse", "https://hexham-racecourse.co.uk/"],
+    ["Plan your raceday", "https://hexham-racecourse.co.uk/page/racing-guide/plan-your-raceday"],
+    ["Admission", "https://hexham-racecourse.co.uk/page/racing-guide/admission"],
+    ["Facilities", "https://hexham-racecourse.co.uk/page/racing-guide/facilities"],
+    ["Racecourse history", "https://hexham-racecourse.co.uk/page/racing-guide/racecourse-history"],
+    ["Racing Post course map", "https://www.racingpost.com/profile/course/25/hexham/course-map/"],
+    ["Wikipedia", "https://en.wikipedia.org/wiki/Hexham_Racecourse"]
+  ]
+}

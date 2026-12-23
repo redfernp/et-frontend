@@ -1,0 +1,153 @@
+{
+  "name": "The Curragh",
+  "updated": "2026-12-12",
+  "kicker": "Curragh racing tips, results and course guide",
+  "seoTitle": "The Curragh Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at the Curragh today, with results and our record, plus a guide to the Irish Classics, the uphill finish and getting there.",
+  "intro": "Our Top Rated tip for every race at the Curragh, home of all five Irish Classics, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "The Curragh stages Flat racing only, on the open grass plains of County Kildare. It is a <strong>right-handed, horseshoe-shaped course</strong> of about two miles, wide and galloping, with no tight bends. Races up to a mile start from a chute that runs into the home straight, and the 5f and 6f races are run on a straight course.",
+    "The feature that matters most for betting is the <strong>stiff uphill finish</strong>, with a run-in of about three furlongs. Horses that race too freely early often get caught in the last furlong, so stamina for the trip and a horse that settles count for more here than on a sharp, flat track.",
+    "Because the track is big and fair, the Curragh attracts plenty of high-class two-year-olds, many of them making their first racecourse appearance here. The plains are open to the wind, which can make a difference to how a race is run on a blustery day."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Right-handed"
+    ],
+    [
+      "Shape",
+      "Horseshoe, galloping"
+    ],
+    [
+      "Circuit",
+      "About 2 miles, with a 1m chute"
+    ],
+    [
+      "Run-in",
+      "About 3 furlongs, uphill"
+    ],
+    [
+      "Straight course",
+      "5f and 6f"
+    ],
+    [
+      "Racing",
+      "Flat only, March to October"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Tattersalls Irish Guineas Weekend</strong>: the Irish 2,000 Guineas and Irish 1,000 Guineas (both Group 1), on Saturday 22 and Sunday 23 May 2027.",
+    "<strong>Dubai Duty Free Irish Derby Festival</strong>, Friday 25 to Sunday 27 June 2027, with the Irish Derby (Group 1, 1m4f) on the Sunday.",
+    "<strong>Juddmonte Irish Oaks Weekend</strong>, Saturday 17 and Sunday 18 July 2027, with the Irish Oaks the Saturday feature.",
+    "<strong>Irish Champions Festival</strong>: the second day of the weekend, home of the Irish St Leger, is at the Curragh on Sunday 12 September 2027."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "Mainline trains run from Dublin Heuston to Kildare and Newbridge. A free shuttle bus (sponsored by Manguard Plus) meets trains at Kildare town and station on every race day, and serves Newbridge on Classic days and some local race days. The buses run to a timetable rather than all day, so check times on the course website before you travel. By car from Dublin, leave the M50 at Exit 9 onto the N7, then take Exit 12 off the M7. The Eircode is R56 RR67."
+    ],
+    [
+      "Parking",
+      "Free and signposted on arrival, with accessible spaces for blue badge holders at every meeting."
+    ],
+    [
+      "Tickets and enclosures",
+      "An early bird price is available online until midnight the night before each meeting, and you can also pay on the day at the ticket desk. There is no group discount. Turnstiles usually open about two hours before the first race. Under-18s go free with a parent or guardian on most race days; on Classic days, 13 to 18-year-olds may pay a small charge."
+    ],
+    [
+      "What to wear",
+      "There is no dress code at the Curragh, or at any Irish racecourse, and smart casual is a safe choice. The course is exposed, so bring a warm layer and a raincoat; it suggests heavier fabrics or longer dresses because of the wind. Fancy dress is welcome if it is not offensive."
+    ],
+    [
+      "Food and drink",
+      "You cannot bring in your own food or drink. Orby's by Lucy, a café beside the main entrance with a view of the parade ring, is open to racegoers, and there are bars and food outlets around the grandstand. Both the Tote and on-course bookmakers operate at every meeting."
+    ],
+    [
+      "Families and accessibility",
+      "There is a playground and the Moyglare Kids Zone marquee with free activities, and kids' menus around the course. Accessible parking is provided, one carer goes free (book by phone), and only assistance dogs are allowed past the turnstiles."
+    ]
+  ],
+  "facts": [
+    "The first recorded race meeting on the Curragh was in 1727, and the Irish Derby was first run here in 1866.",
+    "The name comes from the Irish word Cuirreach, meaning 'place of the running horse'. The Curragh of Kildare Act of 1868 protected the plains for racing and training.",
+    "The course once had its own railway station, Curragh Racecourse, at the end of a short branch line to the grandstand. It opened in 1875 and closed in 1977."
+  ],
+  "home": [
+    "Every Curragh meeting is live on <strong>Racing TV</strong> in the UK and Ireland, which shows all Irish racing. In Ireland, RTÉ usually shows the biggest days free to air, with Irish Derby weekend split between <strong>RTÉ2</strong> and <strong>RTÉ One</strong>.",
+    "The season runs from March to October, mostly with afternoon racing and the odd evening meeting in June. Our tips go up in the morning, so check them before racing and follow the action on TV or a bookmaker's live stream. Most bookmakers that stream Irish racing ask for a funded account or a bet on the race, so read the terms first."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-03-20",
+      "session": "Afternoon",
+      "note": "Flat"
+    },
+    {
+      "date": "2027-03-26",
+      "session": "Afternoon",
+      "note": "Flat (Good Friday)"
+    },
+    {
+      "date": "2027-04-03",
+      "session": "Afternoon",
+      "note": "Flat"
+    },
+    {
+      "date": "2027-04-18",
+      "session": "Afternoon",
+      "note": "Flat"
+    },
+    {
+      "date": "2027-05-03",
+      "session": "Afternoon",
+      "note": "Flat"
+    },
+    {
+      "date": "2027-05-22",
+      "session": "Afternoon",
+      "note": "Tattersalls Irish Guineas Weekend"
+    },
+    {
+      "date": "2027-05-23",
+      "session": "Afternoon",
+      "note": "Tattersalls Irish Guineas Weekend"
+    },
+    {
+      "date": "2027-06-02",
+      "session": "Evening",
+      "note": "Flat"
+    }
+  ],
+  "fixturesSource": "https://www.curragh.ie/event/2027-fixtures/",
+  "sources": [
+    [
+      "The Curragh: 2027 fixtures",
+      "https://www.curragh.ie/event/2027-fixtures/"
+    ],
+    [
+      "How to get here",
+      "https://www.curragh.ie/plan-your-visit/how-to-get-here/"
+    ],
+    [
+      "FAQs",
+      "https://www.curragh.ie/plan-your-visit/faqs/"
+    ],
+    [
+      "What to wear",
+      "https://www.curragh.ie/plan-your-visit/what-to-wear/"
+    ],
+    [
+      "Irish Times TV guide, Irish Derby 2026",
+      "https://www.irishtimes.com/sport/2026/06/21/three-sporting-events-to-watch-this-week-your-handy-guide-to-sport-on-television/"
+    ],
+    [
+      "Racing Post course map",
+      "https://www.racingpost.com/profile/course/178/curragh/course-map/"
+    ],
+    [
+      "Wikipedia: Curragh Racecourse",
+      "https://en.wikipedia.org/wiki/Curragh_Racecourse"
+    ]
+  ]
+}

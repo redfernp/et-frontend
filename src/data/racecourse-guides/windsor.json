@@ -1,0 +1,142 @@
+{
+  "name": "Windsor",
+  "updated": "2026-12-12",
+  "kicker": "Royal Windsor racing tips, results and course guide",
+  "seoTitle": "Windsor Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Windsor, with results and our record, plus a guide to the figure-of-eight track, the river boat and Monday night racing.",
+  "intro": "Our Top Rated tip for every race at Windsor, the figure-of-eight course on the Thames, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Royal Windsor is a <strong>figure-of-eight course</strong> on an island in the River Thames, one of only two in the UK (Fontwell is the other). The full figure of eight is never used: races of a mile and further are run <strong>right-handed only</strong>.",
+    "Sprints are run on a <strong>six-furlong course that is almost straight</strong>, so there is no bend to negotiate over the shortest trips. The full circuit is a little over 1m4f (it was about 1m6f until the late 1970s), and races over 1m, 1m2f and 1m3f all use the right-handed part of the track.",
+    "Windsor gave up jump racing in December 1998 to race only on the Flat, but jumps racing returned on 15 December 2024. It now stages a handful of winter jumps fixtures, including two days of the Berkshire Winter Million in January, alongside its summer Flat season."
+  ],
+  "trackFacts": [
+    [
+      "Shape",
+      "Figure of eight (only one loop used)"
+    ],
+    [
+      "Direction",
+      "Right-handed"
+    ],
+    [
+      "Circuit",
+      "A little over 1m4f"
+    ],
+    [
+      "Sprint course",
+      "6 furlongs, almost straight"
+    ],
+    [
+      "Setting",
+      "Island in the River Thames"
+    ],
+    [
+      "Racing",
+      "Flat May to September, jumps in winter"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Berkshire Winter Million</strong>, shared with Ascot, from 22 to 24 January 2027. Windsor stages Day 1 (Friday 22 January) and Day 3 (Sunday 24 January), when the feature is the Fleur de Lys Chase over 2m6f.",
+    "<strong>New Year's Day Jumps Racing</strong> on Friday 1 January 2027. The 2026 fixture was Windsor's first New Year's Day meeting since 1998.",
+    "<strong>Monday Night Racing</strong> from May to September, with a different theme each week, and <strong>Summer Saturdays</strong>, including Ladies Day on 26 June 2027."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "The most enjoyable way in is the French Brothers river boat from Barry Avenue Promenade in Windsor town centre, opposite Browns, which takes about 10 minutes and has a bar on board (book on 01753 851900). Windsor and Eton Central station (trains from Slough) is about a 25-minute walk and Windsor and Eton Riverside (direct trains from London Waterloo) about 35 minutes. Buses 8 and 703 stop at Windsor Boys School, a short walk from the course. By car, leave the M4 at Junction 6; the entrance is on the A308 Maidenhead Road. Use postcode SL4 5EZ for sat nav."
+    ],
+    [
+      "Parking",
+      "Free for racegoers."
+    ],
+    [
+      "Tickets and enclosures",
+      "The <strong>Club Enclosure</strong> is next to the winning post, with its own big screen, the Jubilee and Sprint bars, the Paddock Lawn, and the parade ring and winners' enclosure close by. The <strong>Grandstand</strong> (sold as Trackside) is within 75 yards of the winning post and has plenty of bars, food and betting. Under-18s go free with a paying adult, up to three per adult, with some exclusions at festival fixtures and Live After Racing events. Students and over-60s get £5 off on the day, Grandstand only for over-60s."
+    ],
+    [
+      "What to wear",
+      "Smart casual in the Club Enclosure: smart trousers or tailored shorts with a collared shirt, or a smart dress, skirt or trousers; smart jeans and trainers are fine. The Grandstand is more relaxed. In winter, wrap up warm; tweed is popular at the jumps meetings. Team sports shirts and offensive fancy dress are not allowed anywhere."
+    ],
+    [
+      "Food and drink",
+      "Choices vary by meeting but usually include fish and chips, pizza at the Sprint Bar, Greek food, burgers and loaded fries, and Ronnie's Coffee Shop. You cannot bring your own alcohol, and picnics are only allowed on the Grandstand Lawn at Family Fun Days. The bars and food outlets are cashless with no cash machine on site, but the bookmakers take cash. American Express is not accepted."
+    ],
+    [
+      "Families and accessibility",
+      "Bank Holiday Family Fun Days are the best fixtures for children. There is an accessible viewing area overlooking the finishing line, reached by ramp in the Club Enclosure, lifts to all floors of the Royal Windsor Grandstand, accessible toilets and a hearing loop at the Racecourse Office. A personal assistant ticket is free for visitors receiving DLA, AA, PIP or AFIP, or who are registered blind. Only assistance dogs are allowed."
+    ]
+  ],
+  "facts": [
+    "On 15 October 2012 Richard Hughes rode the winners of seven of the eight races at Windsor.",
+    "For the 2012 Olympics a temporary bridge linked the racecourse to the rowing venue at Dorney Lake.",
+    "In 1949 Winston Churchill watched his horse Colonist II win the Lime Tree Stakes here."
+  ],
+  "home": [
+    "Windsor is part of Arena Racing Company, so its racing is shown on <strong>Sky Sports Racing</strong>. When the Berkshire Winter Million was first held at Windsor in January 2025, every race was on Sky Sports Racing and a few races were also shown on <strong>ITV</strong>.",
+    "In summer Windsor is best known for its Monday evening meetings, with a few Saturday and bank holiday afternoons; winter jumps cards are in the afternoon. Our tips go up on the morning of each meeting. You can watch on Sky Sports Racing or a bookmaker's live stream, which usually needs a funded account or a bet on the race, so check the terms."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-01-01",
+      "session": "Afternoon",
+      "note": "New Year's Day Jumps Racing"
+    },
+    {
+      "date": "2027-01-22",
+      "session": "Afternoon",
+      "note": "Berkshire Winter Million Day 1"
+    },
+    {
+      "date": "2027-01-24",
+      "session": "Afternoon",
+      "note": "Berkshire Winter Million Day 3"
+    },
+    {
+      "date": "2027-05-10",
+      "session": "Evening",
+      "note": "Flat Season Opener"
+    },
+    {
+      "date": "2027-05-31",
+      "session": "Afternoon",
+      "note": "Bank Holiday Family Fun Day"
+    },
+    {
+      "date": "2027-06-26",
+      "session": "Afternoon",
+      "note": "Ladies Day"
+    }
+  ],
+  "fixturesSource": "https://www.windsor-racecourse.co.uk/whats-on",
+  "sources": [
+    [
+      "Royal Windsor Racecourse: what's on",
+      "https://www.windsor-racecourse.co.uk/whats-on"
+    ],
+    [
+      "Official 2027 race calendar",
+      "https://www.windsor-racecourse.co.uk/news/racing/official-2027-race-calendar-is-announced"
+    ],
+    [
+      "Getting here",
+      "https://www.windsor-racecourse.co.uk/raceday-experience/get-here"
+    ],
+    [
+      "FAQs",
+      "https://www.windsor-racecourse.co.uk/raceday-experience/faqs"
+    ],
+    [
+      "Dress code",
+      "https://www.windsor-racecourse.co.uk/raceday-experience/dress-code"
+    ],
+    [
+      "Berkshire Winter Million guide (Racing Post)",
+      "https://racingpost.com/news/britain/all-you-need-to-know-about-the-berkshire-winter-million-at-windsor-and-ascot-the-races-star-runners-and-trainers-to-follow-apk6D0N6BrgA"
+    ],
+    [
+      "Windsor Racecourse (Wikipedia)",
+      "https://en.wikipedia.org/wiki/Windsor_Racecourse"
+    ]
+  ]
+}

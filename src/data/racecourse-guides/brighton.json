@@ -1,0 +1,148 @@
+{
+  "name": "Brighton",
+  "updated": "2026-12-12",
+  "kicker": "Brighton racing tips, results and course guide",
+  "seoTitle": "Brighton Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Brighton today, with results, plus a guide to the horseshoe track, the August Festival of Racing and watching from home.",
+  "intro": "Our Top Rated tip for every race at Brighton, the horseshoe-shaped track on Whitehawk Hill, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Brighton is a <strong>Flat-only turf course</strong>, racing from April to October. It is one of the few British courses without a complete circuit: the track is a <strong>left-handed horseshoe of about 1½ miles</strong>.",
+    "It is <strong>markedly undulating and sharp</strong>. The 1m4f start is the lowest point and the winning post the highest, with a climb from two furlongs out. The Racing Post says it suits handy types, so horses that race close to the pace and can handle the cambers and gradients tend to do best, while big, long-striding gallopers can struggle.",
+    "Because the course is so different from most tracks, previous form at Brighton counts for more than usual. Guides disagree about the draw over 5f, so we would not rely on it."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Left-handed"
+    ],
+    [
+      "Shape",
+      "Horseshoe (no full circuit)"
+    ],
+    [
+      "Length",
+      "About 1½ miles"
+    ],
+    [
+      "Character",
+      "Sharp, markedly undulating"
+    ],
+    [
+      "Finish",
+      "Uphill from two furlongs out"
+    ],
+    [
+      "Suits",
+      "Handy, prominent racers"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Season Opener</strong>, an evening meeting on Saturday 24 April 2027.",
+    "<strong>Festival of Racing</strong>, three days from Wednesday 4 to Friday 6 August 2027, with Ladies Day on Thursday 5 August. The opening day has featured the Brighton Mile Challenge and the finale the Brighton Bullet.",
+    "<strong>Football Family Funday</strong> on Sunday 27 June 2027, an afternoon meeting."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "Trains from London (Victoria and London Bridge) take under an hour to Brighton, with coastway services from Eastbourne, Lewes, Hastings, Worthing and Portsmouth. From the station, walk about 10 minutes to Churchill Square and take bus 2 or 22 from Stop H to the Race Hill stop outside the course. There is no longer a race-day courtesy bus, and the walk up from the city is very steep. By car, come off the A27 and take the B2123 to Woodingdean, turn right at the lights, and the course is about a mile on the left. Postcode BN2 9XZ."
+    ],
+    [
+      "Parking",
+      "The main car park, on grass, is on the left as you drive in. Accessible parking is in the Owners and Trainers car park on the right, with dedicated bays."
+    ],
+    [
+      "Tickets and enclosures",
+      "The Grandstand and Paddock Enclosure covers the grandstand and lawns, the parade ring, the Long Bar, betting and a picnic area. The Premier Enclosure, by the finishing post, adds the Premier Bar, the Parade Ring Lawn and the Silks Restaurant (for restaurant guests). Under-18s go free with a paying adult, up to three per adult, with some exclusions; students get £4 off Grandstand tickets on the day."
+    ],
+    [
+      "What to wear",
+      "There is no set dress code: wear what you are comfortable in. The only rules are no sports team shirts and no offensive fancy dress. Ladies Day is the time to dress up, with prizes for the best outfit."
+    ],
+    [
+      "Food and drink",
+      "Picnics are allowed in the outdoor Grandstand and Paddock areas but not in Premier, and no drinks of any kind can be brought in. Food and drink outlets are cashless; bookmakers and britbet take cash, and there are no cash machines on site."
+    ],
+    [
+      "Families and accessibility",
+      "Most facilities are on the ground floor, with wheelchair access to the main public areas and toilets. The accessible viewing platform is on the third floor of the grandstand, reached by the Premier suite lift. The course runs the sunflower lanyard scheme for hidden disabilities, and personal assistants get in free."
+    ]
+  ],
+  "facts": [
+    "The first official race meeting at Brighton was in 1783. The Prince of Wales, later George IV, came the next year and brought his big-betting friends back with him.",
+    "The course once ran a further half mile across what is now the golf course towards Roedean, and four-mile races started by going the wrong way round first.",
+    "Brighton staged a Derby Trial for six years in the 1960s. None of the winners won the Derby, but two went on to win the St Leger."
+  ],
+  "home": [
+    "Brighton belongs to Arena Racing Company, so its meetings are live on <strong>Sky Sports Racing</strong>, which also provides the course's race replays going back to 2009.",
+    "Racing runs from late April to October, mostly in the afternoon, with a handful of evening meetings in spring and summer. Look at our tips on the morning of racing, then watch on TV or a bookmaker's live stream. Most bookmakers need a funded account or a bet on the race before they let you stream, so check first."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-04-24",
+      "session": "Evening",
+      "note": "Season Opener"
+    },
+    {
+      "date": "2027-04-27",
+      "session": "Afternoon",
+      "note": "Flat"
+    },
+    {
+      "date": "2027-04-28",
+      "session": "Evening",
+      "note": "Flat"
+    },
+    {
+      "date": "2027-05-11",
+      "session": "Afternoon",
+      "note": "Flat"
+    },
+    {
+      "date": "2027-05-18",
+      "session": "Afternoon",
+      "note": "Flat"
+    },
+    {
+      "date": "2027-05-28",
+      "session": "Afternoon",
+      "note": "Flat"
+    },
+    {
+      "date": "2027-06-10",
+      "session": "Evening",
+      "note": "Flat"
+    },
+    {
+      "date": "2027-06-27",
+      "session": "Afternoon",
+      "note": "Football Family Funday"
+    }
+  ],
+  "fixturesSource": "https://www.brighton-racecourse.co.uk/downloads/Brighton%20Fixture%20list%202027%20V1.pdf",
+  "sources": [
+    [
+      "Brighton Racecourse: about us and history",
+      "https://www.brighton-racecourse.co.uk/brighton-racecourse/about-us"
+    ],
+    [
+      "Getting here",
+      "https://www.brighton-racecourse.co.uk/raceday-experience/get-here"
+    ],
+    [
+      "FAQs",
+      "https://www.brighton-racecourse.co.uk/raceday-experience/faqs"
+    ],
+    [
+      "Festival of Racing",
+      "https://www.brighton-racecourse.co.uk/racing-highlights/festival-of-racing"
+    ],
+    [
+      "What's on",
+      "https://www.brighton-racecourse.co.uk/whats-on"
+    ],
+    [
+      "Racing Post course map",
+      "https://www.racingpost.com/profile/course/7/brighton/course-map/"
+    ]
+  ]
+}

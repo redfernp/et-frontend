@@ -1,0 +1,128 @@
+{
+  "name": "Limerick",
+  "updated": "2026-12-12",
+  "kicker": "Limerick racing tips, results and course guide",
+  "seoTitle": "Limerick Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Limerick today, with results and our record, plus a guide to the Christmas Festival, the Munster National and getting there.",
+  "intro": "Our Top Rated tip for every race at Limerick, whose four-day Christmas Festival starts on St Stephen's Day, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Limerick Racecourse, at Greenmount Park near Patrickswell, opened in October 2001. It is a <strong>right-handed oval of about 1m3f</strong>, staging both jump racing and Flat racing.",
+    "Course guides describe it as undulating, with a rise on the far side, a wide sweeping turn into the straight and a run-in of about two and a half furlongs that climbs slightly to the line.",
+    "Over jumps, five fences come in quick succession down the back straight, and with the climb on the far side the course is a fair but proper test of stamina."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Right-handed"
+    ],
+    [
+      "Shape",
+      "Undulating oval"
+    ],
+    [
+      "Circuit",
+      "About 1m3f"
+    ],
+    [
+      "Run-in",
+      "About 2½ furlongs, rising slightly"
+    ],
+    [
+      "Racing",
+      "Jumps and Flat, about 18 meetings a year"
+    ],
+    [
+      "Opened",
+      "October 2001"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Mr. Binman Christmas Racing Festival</strong>, Saturday 26 to Tuesday 29 December 2026, with the Grade 1 Faugheen Novice Chase on Faugheen Day, Monday 28 December.",
+    "<strong>Munster National weekend</strong> in October, featuring the JT McNamara Ladbrokes Munster National. HRI's 2027 list has Limerick racing on Saturday 16 and Sunday 17 October.",
+    "<strong>Martin Molony Stakes</strong> (Listed), the course's most valuable Flat race, in June."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "The course is at Greenmount Park, Patrickswell, about six miles south of Limerick city, off the M20 at Exit 4 (Eircode V94 K858). Limerick Colbert station is about 15 minutes away, and Shannon Airport is 15km from the course."
+    ],
+    [
+      "Tickets and enclosures",
+      "Book through the course website. The 2026 Christmas Festival days are St Stephen's Day (Saturday 26 December), Ladies Day (Sunday 27th), Faugheen Day (Monday 28th) and Family Fun Day (Tuesday 29th)."
+    ],
+    [
+      "Families and accessibility",
+      "The last day of the Christmas Festival is a Family Fun Day, with children's amusements and entertainers."
+    ]
+  ],
+  "facts": [
+    "When it opened in October 2001, Limerick was the first purpose-built racecourse in Ireland for 50 years.",
+    "Greenmount Park is the seventh racing venue in Limerick since 1790. The previous course, Greenpark near the city, closed in 1999 after 130 years of racing.",
+    "Three of the Christmas Festival's feature races are named after famous Irish jumpers: the Doran's Pride Novice Hurdle, the Dawn Run Mares Novice Chase and the Faugheen Novice Chase."
+  ],
+  "home": [
+    "Every Limerick meeting, including all four days of the Christmas Festival, is live on <strong>Racing TV</strong> in the UK and Ireland.",
+    "Winter racing is in the afternoon, and summer brings evening meetings with live music after racing. Have a look at our tips in the morning, then watch on TV or a bookmaker's live stream. Bookmakers usually ask for a funded account or a bet on the race before you can watch, so check the terms."
+  ],
+  "fixtures": [
+    {
+      "date": "2026-12-26",
+      "session": "Afternoon",
+      "note": "Christmas Festival: St Stephen's Day"
+    },
+    {
+      "date": "2026-12-27",
+      "session": "Afternoon",
+      "note": "Christmas Festival: Ladies Day"
+    },
+    {
+      "date": "2026-12-28",
+      "session": "Afternoon",
+      "note": "Christmas Festival: Faugheen Day"
+    },
+    {
+      "date": "2026-12-29",
+      "session": "Afternoon",
+      "note": "Christmas Festival: Family Fun Day"
+    },
+    {
+      "date": "2027-02-02",
+      "session": "Afternoon"
+    },
+    {
+      "date": "2027-03-18",
+      "session": "Afternoon"
+    },
+    {
+      "date": "2027-03-21",
+      "session": "Afternoon"
+    },
+    {
+      "date": "2027-04-06",
+      "session": "Evening"
+    }
+  ],
+  "fixturesSource": "https://www.hri.ie/fixture-list",
+  "sources": [
+    [
+      "HRI: Limerick Racecourse",
+      "https://www.hri.ie/limerick-racecourse"
+    ],
+    [
+      "Limerick.ie: Christmas Racing Festival 2026",
+      "https://www.limerick.ie/discover/whats-on/festivals/mr-binman-christmas-racing-festival-2026"
+    ],
+    [
+      "HRI fixture list",
+      "https://www.hri.ie/fixture-list"
+    ],
+    [
+      "Irishracing.com course guide",
+      "https://www.irishracing.com/racecourses/limerick"
+    ],
+    [
+      "Wikipedia: Limerick Racecourse",
+      "https://en.wikipedia.org/wiki/Limerick_Racecourse"
+    ]
+  ]
+}

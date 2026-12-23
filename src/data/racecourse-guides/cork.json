@@ -1,0 +1,149 @@
+{
+  "name": "Cork",
+  "updated": "2026-12-12",
+  "kicker": "Cork racing tips, results and course guide",
+  "seoTitle": "Cork Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Cork today, with results and our record, plus a guide to the Easter Festival, the Hilly Way Chase and getting to Mallow.",
+  "intro": "Our Top Rated tip for every race at Cork, the course at Mallow on the banks of the Blackwater, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Cork Racecourse, at Mallow, is a <strong>right-handed, galloping track</strong> about a mile and a half round, with jump racing and Flat racing spread through the year. It also has a straight sprint course.",
+    "Course guides describe it as level, with a 10-furlong inner circuit and a 12-furlong outer one, and a two-furlong chute for straight sprints. They call it a fair track where horses that race prominently tend to do well, on the Flat and over jumps.",
+    "The chase course has eight fences on a circuit, three of them in the home straight."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Right-handed"
+    ],
+    [
+      "Shape",
+      "Level, galloping oval"
+    ],
+    [
+      "Circuit",
+      "About 1m4f"
+    ],
+    [
+      "Straight course",
+      "Sprint course from a chute"
+    ],
+    [
+      "Fences",
+      "8 per circuit, 3 in the straight"
+    ],
+    [
+      "Racing",
+      "Jumps and Flat, about 20 fixtures a year"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Easter Festival</strong>, Saturday 27 to Monday 29 March 2027: Flat racing on the Saturday and jumps on Easter Sunday and Monday.",
+    "<strong>Munster Oaks</strong> (Group 3), Sunday 13 June 2027.",
+    "<strong>Cork National Day</strong>, Sunday 31 October 2027.",
+    "<strong>Hilly Way Chase</strong> (Grade 2), Sunday 5 December 2027."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "The course is on the Killarney Road just outside Mallow, 35km north of Cork city and 64km south of Limerick (Eircode P51 XV74). From Cork or Limerick on the N20, go under the railway bridge at the roundabout in Mallow and head out the Killarney road. Mallow station has trains from Cork, Dublin, Tralee and Killarney, and a free shuttle bus runs to every meeting from the station and from the car park behind the Hibernian Hotel in the town; times go on the course website about a week before each meeting. Cork Airport is about 45 minutes away."
+    ],
+    [
+      "Tickets and enclosures",
+      "Adult admission is from €15 online or €20 at the gate, and OAPs and full-time students pay from €15 with ID. Children 14 and under go free with an adult. A Premium Level ticket (€40, book online) gives access to the top floor of the grandstand, with the Owners and Trainers bar and the balcony overlooking the track."
+    ],
+    [
+      "What to wear",
+      "The course's dress code is smart casual."
+    ],
+    [
+      "Food and drink",
+      "There are restaurants and bars in both stands, and restaurant packages (from €75) include admission, a four-course meal and a reserved table. There is no cash machine on site, so bring cash if you want to bet with the bookmakers; the Tote has counters in the main Tote building and on every level of the stands, and Paddy Power has a shop in the Pavilion Stand."
+    ],
+    [
+      "Families and accessibility",
+      "There is a playground, baby changing in the accessible toilets in both stands, and free children's entertainment on certain days, such as face painting and an Easter egg hunt. The course describes its facilities as disabled friendly."
+    ]
+  ],
+  "facts": [
+    "The course opened in 1924 as Mallow Racecourse.",
+    "In April 1983 a Gulfstream jet, short of fuel and diverted by fog, was forced to come down on the racecourse. It was stuck for 39 days until a temporary runway was built, and the story inspired the 2010 film The Runway.",
+    "Nearby Buttevant and Doneraile are linked with the first steeplechase, said to have been run in 1752."
+  ],
+  "home": [
+    "All Cork racing is live on <strong>Racing TV</strong> in the UK and Ireland, along with every other Irish fixture.",
+    "Winter and spring jumps cards are run in the afternoon, and from April to September there are Friday and midweek evening Flat meetings. Our tips are ready in the morning, so check them before racing and watch on TV or a bookmaker's live stream, which usually needs a funded account or a bet on the race. Check the terms before you rely on it."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-01-02",
+      "session": "Afternoon",
+      "note": "Jumps"
+    },
+    {
+      "date": "2027-03-15",
+      "session": "Afternoon",
+      "note": "Jumps (Student Raceday)"
+    },
+    {
+      "date": "2027-03-27",
+      "session": "Afternoon",
+      "note": "Easter Festival (Flat)"
+    },
+    {
+      "date": "2027-03-28",
+      "session": "Afternoon",
+      "note": "Easter Festival (Jumps)"
+    },
+    {
+      "date": "2027-03-29",
+      "session": "Afternoon",
+      "note": "Easter Festival (Jumps)"
+    },
+    {
+      "date": "2027-04-23",
+      "session": "Evening",
+      "note": "Flat"
+    },
+    {
+      "date": "2027-05-02",
+      "session": "Afternoon",
+      "note": "Flat"
+    },
+    {
+      "date": "2027-05-08",
+      "session": "Afternoon",
+      "note": "Jumps"
+    }
+  ],
+  "fixturesSource": "https://www.corkracecourse.ie/2027-fixture-list/",
+  "sources": [
+    [
+      "Cork Racecourse Mallow: our location",
+      "https://www.corkracecourse.ie/our-location/"
+    ],
+    [
+      "Admission fees",
+      "https://www.corkracecourse.ie/admission-fees/"
+    ],
+    [
+      "FAQ",
+      "https://www.corkracecourse.ie/faq-page-1/"
+    ],
+    [
+      "2027 fixture list",
+      "https://www.corkracecourse.ie/2027-fixture-list/"
+    ],
+    [
+      "HRI: Cork Racecourse",
+      "https://www.hri.ie/cork-racecourse"
+    ],
+    [
+      "Irishracing.com course guide",
+      "https://www.irishracing.com/racecourses/cork"
+    ],
+    [
+      "Wikipedia: Cork Racecourse",
+      "https://en.wikipedia.org/wiki/Cork_Racecourse"
+    ]
+  ]
+}

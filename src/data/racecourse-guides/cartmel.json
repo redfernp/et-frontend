@@ -1,0 +1,99 @@
+{
+  "name": "Cartmel",
+  "updated": "2026-12-12",
+  "kicker": "Cartmel racing tips, results and course guide",
+  "seoTitle": "Cartmel Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Cartmel, with results and our record, plus a guide to the tight track, the long run-in and summer race days in the Lakes.",
+  "intro": "Our Top Rated tip for every race at Cartmel, the summer jumps course in the Lake District with one of the longest run-ins in Britain, plus the result of every past tip.",
+  "track": [
+    "Cartmel is a <strong>left-handed jumps course with a circuit of only about a mile</strong>, a small, tight track. The Racing Post describes it as sharp and undulating, with stiff fences.",
+    "The quirk is the finish. After the last fence in chases there is a <strong>run-in of about four furlongs</strong>, said to be the longest in Britain, up a finishing straight that cuts through the middle of the course. Over hurdles the run-in is under two furlongs. A horse that jumps the last in front in a chase still has a long way to go, so stamina and a finishing kick count for more than the tight circuit suggests.",
+    "The tight bends favour handy horses that can hold a position, while the long chase run-in gives hold-up horses time to close. Racing is in summer only, so check the going on the day and give more weight to form on similar summer ground than to heavy-ground winter runs."
+  ],
+  "trackFacts": [
+    ["Direction", "Left-handed"],
+    ["Circuit", "About 1 mile"],
+    ["Character", "Sharp and undulating"],
+    ["Run-in (chases)", "About 4 furlongs"],
+    ["Racing", "Jumps, May to August"],
+    ["Fixtures", "9 race days a year"]
+  ],
+  "bigRaces": [
+    "<strong>Cartmel Cup Day</strong>, the Feastival of Racing on Saturday 28 August 2027, followed by the Season Finale and Family Fun Day on Bank Holiday Monday 30 August.",
+    "<strong>Ladies' Day: Cartmel Style</strong>, Saturday 17 July 2027.",
+    "<strong>The late May meeting</strong> opens the season with three race days over five days, with a day off in between: 29 May, 31 May and 2 June in 2027."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "By car, leave the M6 at Junction 36 and take the A590 towards Barrow, then turn off for High Newton and follow the signs to Cartmel. The lanes are narrow and several are one-way on race days, so follow the yellow event signs rather than your sat-nav, and follow the sign for your enclosure. The postcode is LA11 6QF. The nearest station is Cark-in-Cartmel, about two miles away, with a paid shuttle to the village. Taxis drop off opposite Cartmel Priory School on Headless Cross, not at the main entrances."
+    ],
+    [
+      "Parking",
+      "Parking at Seven Acres car park is free every race day, and so is parking for coaches and minibuses staying all day. Parking in the Paddock or Course Enclosure costs £10 a car and must be booked in advance, including Blue Badge spaces; there is also free Blue Badge parking at Seven Acres. Rail-side pitches with gazebo space can be booked in either enclosure."
+    ],
+    [
+      "Tickets and enclosures",
+      "There are two enclosures, the Course and the Paddock, plus restaurant packages. Booking online in advance is a little cheaper than paying on the day, and Course tickets can be upgraded to the Paddock on the day. Under-18s go free with a paying adult, except at Madness in the Lakes on 25 June 2027. You cannot cross between enclosures while a race is being run."
+    ],
+    [
+      "What to wear",
+      "There is no dress code in the enclosures, though tops must be worn; the Louis Roederer and Parade Ring restaurants ask for smart casual, with no jeans or trainers. Otherwise wear what you are comfortable in and bring a waterproof: the course is outdoors with little shelter, and Lake District weather changes fast."
+    ],
+    [
+      "Food and drink",
+      "You can bring your own food and drink, including alcohol, and picnics and barbecues by the rail are part of the day, though gas barbecues and gas canisters are not allowed. There are also trackside vendors selling wood-fired pizza, burgers, seafood and street food, and the Louis Roederer and Parade Ring restaurants for a sit-down meal. Bookmakers take cash or card."
+    ],
+    [
+      "Families and accessibility",
+      "There is a funfair at every fixture and plenty of grass to play on, and dogs on leads are welcome except in indoor areas. Most public areas are uneven grass. There are accessible toilets on both the Paddock and Course sides, and a free Personal Assistant ticket for eligible visitors who buy a Paddock adult ticket."
+    ]
+  ],
+  "facts": [
+    "Winning connections at Cartmel traditionally take home a Cartmel Sticky Toffee Pudding from the village shop, and many races are named after the pudding.",
+    "In 1974 Cartmel was the scene of the Gay Future betting coup. The small course had a single phone line, which was kept busy so bookmakers could not get through, and the story became the TV film Murphy's Stroke, starring Pierce Brosnan.",
+    "The racecourse has always been owned by the Holker Estate, home of the Cavendish family, and the course dates its first race meeting to Whit Monday 1856."
+  ],
+  "home": [
+    "Cartmel's racing is shown live on <strong>Racing TV</strong>, which the course promotes on its own website.",
+    "All nine fixtures are summer afternoons between late May and the August Bank Holiday, often on Bank Holiday weekends. Check our tips above before racing, then watch on Racing TV or with a bookmaker's live stream. Bookmakers usually need a funded account or a bet on the race before you can watch, so read the terms first."
+  ],
+  "fixtures": [
+    {
+      "date": "2027-05-29",
+      "session": "Afternoon",
+      "note": "Season Opener"
+    },
+    {
+      "date": "2027-06-25",
+      "session": "Afternoon",
+      "note": "Madness in the Lakes"
+    },
+    {
+      "date": "2027-07-17",
+      "session": "Afternoon",
+      "note": "Ladies' Day"
+    },
+    {
+      "date": "2027-08-28",
+      "session": "Afternoon",
+      "note": "Cartmel Cup Day"
+    },
+    {
+      "date": "2027-08-30",
+      "session": "Afternoon",
+      "note": "Season Finale"
+    }
+  ],
+  "fixturesSource": "https://cartmel-racecourse.co.uk/race-days/",
+  "sources": [
+    ["Getting here", "https://cartmel-racecourse.co.uk/plan-your-visit/getting-here/"],
+    ["FAQ", "https://cartmel-racecourse.co.uk/plan-your-visit/faq/"],
+    ["Visitors with disabilities", "https://cartmel-racecourse.co.uk/plan-your-visit/visitors-with-disabilities/"],
+    ["Cartmel history", "https://cartmel-racecourse.co.uk/racecourse-history/"],
+    ["Racing Post course map", "https://www.racingpost.com/profile/course/9/cartmel/course-map/"],
+    ["Parking", "https://cartmel-racecourse.co.uk/parking"],
+    ["Gay Future (Wikipedia)", "https://en.wikipedia.org/wiki/Gay_Future"],
+    ["Daryl Jacob Cartmel winner (Racing Post)", "https://www.racingpost.com/news/ive-tried-to-do-this-for-a-while-daryl-jacob-rides-landmark-cartmel-winner-agL137L7OpRk/"]
+  ]
+}

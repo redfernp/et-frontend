@@ -1,0 +1,99 @@
+{
+  "name": "Fontwell",
+  "updated": "2026-12-12",
+  "kicker": "Fontwell Park racing tips, results and course guide",
+  "seoTitle": "Fontwell Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Fontwell, with results and our record, plus a guide to the figure-of-eight chase course, Boxing Day and the train.",
+  "intro": "Our Top Rated tip for every race at Fontwell Park, home of the only figure-of-eight jumps course left in the UK, plus the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Fontwell Park, between Chichester and Arundel in West Sussex, stages jump racing only, on two different layouts. The <strong>hurdles course is a left-handed oval of about a mile</strong>, so a two-mile hurdle is roughly two laps with plenty of bends.",
+    "The <strong>chase course is a figure of eight</strong>, the only one left in British jump racing, so chasers turn both left and right during a race. The Racing Post notes that it does not suit long-striding gallopers. A nimble, well-balanced jumper that handles the changes of direction has a real edge, so previous course form is worth a look.",
+    "The Racing Post also warns that the ground can be testing. In winter, look for horses with proven form on soft ground and a liking for tight tracks, and be wary of big, scopey types who need a galloping course to show their best."
+  ],
+  "trackFacts": [
+    ["Direction", "Hurdles left-handed; chase course both ways"],
+    ["Shape", "Oval (hurdles), figure of eight (chases)"],
+    ["Circuit", "About 1 mile"],
+    ["Racing", "Jumps only, most of the year"],
+    ["Going", "Can be testing"],
+    ["Suits", "Nimble, handy jumpers"]
+  ],
+  "bigRaces": [
+    "<strong>National Spirit Hurdle</strong> (Grade 2, about 2m3f), run since 1965 and the feature of National Spirit Raceday, on <strong>Sunday 28 February 2027</strong>.",
+    "<strong>Boxing Day Racing</strong>, Saturday 26 December 2026 (first race 11.52am) and Sunday 26 December 2027.",
+    "<strong>The Southern National</strong>, the feature of the Southern National Countryside Raceday, run on Sunday 15 November in 2026. The 2027 date has not been named yet."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "Fontwell is at the A27/A29 roundabout between Chichester and Arundel; on race days the main car park is entered from Fontwell Avenue (A29), 300 yards from the roundabout. The postcode is BN18 0SY. The nearest station is Barnham, about two miles away, with trains from London Victoria, Brighton, Portsmouth and Southampton. A shuttle bus runs from Barnham station before the first race and back after the last, but not on Boxing Day. The Stagecoach 500 between Chichester and Littlehampton stops at Fontwell roundabout, a few minutes' walk away."
+    ],
+    [
+      "Parking",
+      "The main car park is free. Trackside Parking in the centre of the course (postcode BN18 0SX, off the A27) costs £7 in advance or £10 on the day, rising to £15 in advance or £20 on the day for big fixtures such as Boxing Day."
+    ],
+    [
+      "Tickets and enclosures",
+      "Choose between the Grandstand and Paddock, with views of the finish, home straight, parade ring and winners' enclosure, and the Premier Enclosure by the winning post. For Boxing Day 2026, advance general admission is £31 and Premier was £35 (sold out at the time of writing). Booking in advance saves around £5 on the gate price, and children under 17 go free with an adult."
+    ],
+    [
+      "What to wear",
+      "There is no strict dress code. In Premier and hospitality, smart casual is suggested (smart jeans or tailored shorts and a collared shirt are fine). The Grandstand and Paddock is more relaxed and the only area where fancy dress is allowed; sporting team shirts and offensive fancy dress are not. Offensive dress anywhere can get you refused entry. Wrap up in winter: you will be outside most of the day."
+    ],
+    [
+      "Food and drink",
+      "Outlets include The Bake House, the Figure of Eight Bar and the Comedy of Errors Bar, though what is open varies by fixture. You cannot bring food or drink in, except for picnics in Trackside Parking. Bars and food outlets are cashless and there are no cash machines, but bookmakers take cash."
+    ],
+    [
+      "Families and accessibility",
+      "Only assistance dogs are allowed. There are wheelchair viewing platforms in the Paddock and Premier enclosures, and a personal assistant or carer gets in free with a paying guest who has accessibility needs."
+    ]
+  ],
+  "facts": [
+    "Fontwell is the only remaining figure-of-eight jumps course in the UK, and a three-mile chase takes the runners round it three times.",
+    "The future Queen Elizabeth II had her first winner as an owner at Fontwell in October 1949, when Monaveen, owned jointly with her mother, won a handicap chase.",
+    "National Spirit, the dual Champion Hurdler after whom Fontwell's big February hurdle is named, won the course's Rank Challenge Cup three years running from 1948 to 1950."
+  ],
+  "home": [
+    "Fontwell is owned by Arena Racing Company, so day-to-day racing is shown on <strong>Sky Sports Racing</strong>.",
+    "Fontwell races almost all year round, mostly in the afternoon, with a few evening meetings between April and August and an early start on Boxing Day. Check our tips above in the morning, then watch on Sky Sports Racing or a bookmaker's live stream. Bookmakers usually ask for a funded account or a bet on the race first, so check the terms."
+  ],
+  "fixtures": [
+    {
+      "date": "2026-12-26",
+      "session": "Afternoon",
+      "note": "Boxing Day Racing"
+    },
+    {
+      "date": "2027-01-08",
+      "session": "Afternoon",
+      "note": "New Year Opener"
+    },
+    {
+      "date": "2027-02-28",
+      "session": "Afternoon",
+      "note": "National Spirit Hurdle Day"
+    },
+    {
+      "date": "2027-08-20",
+      "session": "Evening",
+      "note": "Ladies Evening"
+    },
+    {
+      "date": "2027-12-26",
+      "session": "Afternoon",
+      "note": "Boxing Day Racing"
+    }
+  ],
+  "fixturesSource": "https://www.fontwellpark.co.uk/whats-on",
+  "sources": [
+    ["Fontwell Park Racecourse", "https://www.fontwellpark.co.uk/"],
+    ["Get here", "https://www.fontwellpark.co.uk/raceday-experience/get-here"],
+    ["FAQs", "https://www.fontwellpark.co.uk/raceday-experience/faqs"],
+    ["Dress code", "https://fontwellpark.co.uk/raceday-experience/dress-code"],
+    ["Boxing Day Racing 2026", "https://fontwellpark.co.uk/whats-on/boxing-day-racing-2026"],
+    ["About us", "https://www.fontwellpark.co.uk/fontwell-park/about-us"],
+    ["2027 race dates", "https://www.fontwellpark.co.uk/news/Racing/book-your-place-2027-race-dates-revealed"],
+    ["Racing Post course map", "https://www.racingpost.com/profile/course/20/fontwell/course-map/"]
+  ]
+}

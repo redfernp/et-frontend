@@ -1,0 +1,153 @@
+{
+  "name": "Cheltenham",
+  "updated": "2026-12-12",
+  "kicker": "Cheltenham racing tips, results and course guide",
+  "seoTitle": "Cheltenham Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Cheltenham today, with results and our record, plus a guide to the Old and New courses, the Festival and tickets.",
+  "intro": "Our Top Rated tip for every race at Cheltenham, home of the Festival, with the result of every past tip and a guide to the Old and New courses and the famous hill.",
+  "track": [
+    "Cheltenham is a jumps-only course at Prestbury Park, below Cleeve Hill. There are two main tracks side by side, the <strong>Old Course</strong> and the <strong>New Course</strong>, both <strong>left-handed, undulating and about 1m4f round</strong>, with a stiff <strong>uphill finish</strong> in front of the stands. A separate cross-country course in the middle, with banks, hedges and a 'canal turn', is used for a handful of races a season.",
+    "The Old Course is the sharper of the two, and horses that race prominently tend to do well on it. The New Course is stiffer and puts more emphasis on stamina, so hold-up horses fare better there. It also has a tricky downhill fence and a longer run-in for chases. Check which course a meeting is on before you bet: the Old Course is used for the first two days of the Festival and the New Course for the last two, including the Gold Cup.",
+    "The fences are stiff and the hill has caught out plenty of horses that travelled well into the straight. Favour sound jumpers that are proven at the trip, and be wary of horses that have only won on sharp, flat tracks."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Left-handed"
+    ],
+    [
+      "Courses",
+      "Old, New and Cross Country"
+    ],
+    [
+      "Circuit",
+      "About 1m4f (Old and New)"
+    ],
+    [
+      "Finish",
+      "Stiff uphill climb to the line"
+    ],
+    [
+      "Racing",
+      "Jumps only, October to April"
+    ],
+    [
+      "Suits",
+      "Sound jumpers with stamina"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>The DPD Cheltenham Festival</strong>, <strong>Tuesday 16 to Friday 19 March 2027</strong>, with the Champion Hurdle on the Tuesday and the Gold Cup on the Friday.",
+    "<strong>Festival Trials Day</strong> on <strong>Saturday 30 January 2027</strong>, the main dress rehearsal for the Festival.",
+    "<strong>New Year's Day Racing</strong> on <strong>Friday 1 January 2027</strong>.",
+    "<strong>The William Hill Showcase</strong> (22 and 23 October 2027) and <strong>The November Meeting</strong> (12 to 14 November 2027) open the season."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "The nearest station is Cheltenham Spa; there is no racecourse station. Stagecoach raceday shuttles run continuously from the station and the town centre (£6.50 single for the afternoon, £10 return). Stagecoach service D also runs past the course every 10 minutes during the day. By car, the course is on Evesham Road about five minutes from the town centre and just off M5 Junction 11; the postcode is GL50 4SH. On racedays follow the yellow temporary signs rather than the brown ones."
+    ],
+    [
+      "Parking",
+      "Free at all meetings except the Saturday of The November Meeting and the four days of the Festival, when you must buy a parking pass in advance. Overnight parking is not allowed."
+    ],
+    [
+      "Tickets and enclosures",
+      "There are three enclosures: Club, Tattersalls and Best Mate. New Year's Day and Festival Trials Day tickets start at £13.50, the April Meeting at £16 and the Festival at £49. Under-18s go free with a full-paying adult at every meeting except the Festival, where children aged 5 and over need a full-price ticket."
+    ],
+    [
+      "What to wear",
+      "There is no formal dress code at Cheltenham, though plenty of people dress up for the Festival. Fancy dress is not allowed in the Club Enclosure, hospitality or the restaurants. On a winter afternoon on the side of a hill, warm layers and sensible shoes matter more than anything."
+    ],
+    [
+      "Food and drink",
+      "Mobile catering in every enclosure sells fish and chips, burgers, hot dogs, sandwiches, hot drinks and doughnuts. You cannot bring food or drink into Club or Tattersalls; food for your own use is allowed in the Best Mate enclosure (not at the Festival), but no drinks, and hip flasks are banned. The course is cashless, but on-course bookmakers take cash and there are cash points on site."
+    ],
+    [
+      "Families and accessibility",
+      "Under-15s must stay with their adult throughout, and each adult can bring up to three under-18s. Accessible viewing areas include the Centaur balcony, a spot opposite the weighing room by the Paddock, the rails opposite the Princess Royal Stand and a platform in the Best Mate Stand. A free personal assistant ticket is available if you apply in writing at least a week before the meeting."
+    ]
+  ],
+  "facts": [
+    "Golden Miller won five Cheltenham Gold Cups in a row (1932 to 1936), still the record, and in 1934 he also won the Grand National.",
+    "Arkle (1964 to 1966) and Best Mate (2002 to 2004) each won the Gold Cup three times.",
+    "Racing in Cheltenham began on Nottingham Hill in 1815, but it only settled on the present course at Prestbury Park in 1902. The Gold Cup was first run as a steeplechase in 1924."
+  ],
+  "home": [
+    "Cheltenham is a Jockey Club course, so its meetings are shown on <strong>Racing TV</strong>. The Festival is broadcast live on <strong>ITV</strong>.",
+    "All racing here is in daylight, with most meetings on Fridays and Saturdays between October and April and the Festival running Tuesday to Friday in March. Read our tips above in the morning, then watch on Racing TV or a bookmaker's live stream. Most bookmakers need a funded account or a bet on the race before you can stream, so check the terms."
+  ],
+  "fixtures": [
+    {
+      "date": "2026-12-12",
+      "session": "Afternoon",
+      "note": "The Christmas Meeting"
+    },
+    {
+      "date": "2027-01-01",
+      "session": "Afternoon",
+      "note": "New Year's Day Racing"
+    },
+    {
+      "date": "2027-01-30",
+      "session": "Afternoon",
+      "note": "Festival Trials Day"
+    },
+    {
+      "date": "2027-03-16",
+      "session": "Afternoon",
+      "note": "Cheltenham Festival, Champion Hurdle"
+    },
+    {
+      "date": "2027-03-17",
+      "session": "Afternoon",
+      "note": "Cheltenham Festival"
+    },
+    {
+      "date": "2027-03-18",
+      "session": "Afternoon",
+      "note": "Cheltenham Festival"
+    },
+    {
+      "date": "2027-03-19",
+      "session": "Afternoon",
+      "note": "Cheltenham Festival, Gold Cup"
+    },
+    {
+      "date": "2027-04-14",
+      "session": "Afternoon",
+      "note": "The April Meeting"
+    }
+  ],
+  "fixturesSource": "https://www.thejockeyclub.co.uk/cheltenham/the-racing/",
+  "sources": [
+    [
+      "Cheltenham Racecourse (The Jockey Club)",
+      "https://www.thejockeyclub.co.uk/cheltenham/the-racing/"
+    ],
+    [
+      "Cheltenham FAQs",
+      "https://www.thejockeyclub.co.uk/cheltenham/visitor-info/faqs/"
+    ],
+    [
+      "Directions and parking",
+      "https://www.thejockeyclub.co.uk/cheltenham/visitor-info/directions-and-parking/"
+    ],
+    [
+      "Dress code",
+      "https://www.thejockeyclub.co.uk/cheltenham/plan-your-day/dress-code"
+    ],
+    [
+      "Racing Post: Old and New courses",
+      "https://www.racingpost.com/news/festivals/cheltenham-festival/the-old-course-differs-from-the-new-and-its-not-to-do-with-age-at0mb9l7Z04I/"
+    ],
+    [
+      "British Racecourses guide",
+      "https://www.britishracecourses.org/cheltenham/"
+    ],
+    [
+      "Wikipedia: Cheltenham Gold Cup",
+      "https://en.wikipedia.org/wiki/Cheltenham_Gold_Cup"
+    ]
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "name": "Newbury",
+  "updated": "2026-12-12",
+  "kicker": "Newbury racing tips, results and course guide",
+  "seoTitle": "Newbury Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Newbury today, with results and our Newbury record, plus a guide to the straight mile, its own station and tickets.",
+  "intro": "Our Top Rated tip for every race at Newbury, with the result of every past tip, plus a guide to a course with its own railway station and racing all year round.",
+  "track": [
+    "Newbury is a <strong>left-handed, almost flat course</strong> with long straights and easy bends, used for both Flat and jump racing. On the Flat there is a <strong>straight mile</strong> with minor undulations, and races on the round course finish with a run-in of about 4½ furlongs. Round-course races over 7f and a mile start from a chute.",
+    "The jumps course is about 1m5f round with 11 fences, four of them in the home straight. With few undulations and long straights, it is a fair, galloping test where good jumping and a strong finish count.",
+    "In winter, check the going: soft ground turns races into more of a stamina test."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Left-handed"
+    ],
+    [
+      "Shape",
+      "Almost flat, long straights"
+    ],
+    [
+      "Jumps circuit",
+      "About 1m5f, 11 fences"
+    ],
+    [
+      "Run-in (Flat round course)",
+      "About 4½ furlongs"
+    ],
+    [
+      "Straight course",
+      "1 mile"
+    ],
+    [
+      "Racing",
+      "Flat and jumps, about 31 racedays a year"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Coral Challow Hurdle</strong> (Grade 1 novices' hurdle), <strong>Tuesday 29 December 2026</strong>, now its permanent date.",
+    "<strong>William Hill Super Saturday</strong>, <strong>Saturday 13 February 2027</strong>.",
+    "<strong>BOYLE Sports Lockinge with Ladies Day</strong>, <strong>Saturday 15 May 2027</strong>, with the Group 1 Lockinge Stakes.",
+    "<strong>Coral Gold Cup Day</strong>, <strong>Saturday 27 November 2027</strong>; the race was formerly the Hennessy Gold Cup."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "Newbury Racecourse has its own station, one stop from Newbury, and the gates are a one or two minute walk from the platform. Direct trains run from London Paddington on major racedays (about 58 minutes); Reading is about 24 minutes away. Newbury station is a 10 to 15 minute walk. Drivers from the M4 (north, east or west) should use the Hambridge Road entrance, postcode RG14 7PN; from the south via the A339, use the Racecourse Road entrance, postcode RG14 7GL."
+    ],
+    [
+      "Parking",
+      "Free on-site parking at every raceday. Car Parks 4 and 5 open on all racedays and Car Park 1 on Saturdays and selected Fridays. Blue Badge holders get free forward parking, best in Car Park 4."
+    ],
+    [
+      "Tickets and enclosures",
+      "The Premier Enclosure is open every raceday; the Grandstand Enclosure on weekends and selected Fridays. For the Coral Challow Hurdle on 29 December 2026, Grandstand tickets run from £20 (super early bird) to £29 on the day, and Premier from £31 to £44. Under-18s go free to 29 of the 31 racedays."
+    ],
+    [
+      "What to wear",
+      "Premier: smart attire encouraged; smart jeans, smart shorts and trainers are fine, but not ripped denim, fancy dress, sports shirts or vests. Grandstand: relaxed, and non-offensive fancy dress is welcome, but no football or sports shirts. There is no dress code for under-12s."
+    ],
+    [
+      "Food and drink",
+      "The Berkshire and Hampshire Stands have bars, Costa Coffee and the Berkshire Kitchen café, and the Grandstand has its own bars and a fish and chip shop. You cannot bring your own food or drink, and the course asks racegoers not to bring anything containing nuts. Newbury is cashless, but the bookmakers and Tote take cash and there are cash machines on site."
+    ],
+    [
+      "Families and accessibility",
+      "There are ten passenger lifts, wheelchair viewing positions in both enclosures, accessible toilets (RADAR key), induction loops and a sensory guide. A personal assistant comes in free, and assistance dogs are welcome."
+    ]
+  ],
+  "facts": [
+    "Newbury opened on 26 September 1905. The Jockey Club first turned down trainer John Porter's plan for the course, and King Edward VII's backing helped it go ahead.",
+    "In the Second World War the US Army took over the course, laying 22 miles of railway sidings across the turf.",
+    "Queen Elizabeth II was a regular at Newbury and marked her 86th birthday there in 2012."
+  ],
+  "home": [
+    "Newbury moved from Racing TV to <strong>Sky Sports Racing</strong> in January 2024, so its day-to-day racing is shown there. Its biggest jumps days are on <strong>ITV</strong>: the Coral Gold Cup was shown live in November 2026, and the Coral Challow Hurdle on 29 December 2026 is part of ITV's Christmas schedule.",
+    "Racing here is spread across the year: winter jumps cards in the afternoon, Flat racing from April and a summer series of evening meetings with music. Check our tips above in the morning, then watch on Sky Sports Racing or a bookmaker's live stream, after checking the terms (most want a funded account or a bet on the race)."
+  ],
+  "fixtures": [
+    {
+      "date": "2026-12-16",
+      "session": "Afternoon",
+      "note": "BetVictor Christmas Raceday (Jumps)"
+    },
+    {
+      "date": "2026-12-29",
+      "session": "Afternoon",
+      "note": "Coral Challow Hurdle"
+    },
+    {
+      "date": "2027-01-20",
+      "session": "Afternoon",
+      "note": "BOYLE Sports January Raceday (Jumps)"
+    },
+    {
+      "date": "2027-02-13",
+      "session": "Afternoon",
+      "note": "William Hill Super Saturday"
+    },
+    {
+      "date": "2027-02-25",
+      "session": "Afternoon",
+      "note": "BOYLE Sports February Raceday (Jumps)"
+    },
+    {
+      "date": "2027-03-05",
+      "session": "Afternoon",
+      "note": "BetVictor Weekend Raceday (Jumps)"
+    },
+    {
+      "date": "2027-03-06",
+      "session": "Afternoon",
+      "note": "BetVictor Weekend Raceday (Jumps)"
+    },
+    {
+      "date": "2027-04-02",
+      "session": "Afternoon",
+      "note": "BetVictor Jumps Season Finale"
+    }
+  ],
+  "fixturesSource": "https://newburyracecourse.co.uk/racing/racedays/",
+  "sources": [
+    [
+      "Newbury Racecourse racedays",
+      "https://newburyracecourse.co.uk/racing/racedays/"
+    ],
+    [
+      "Getting here",
+      "https://newburyracecourse.co.uk/racing/how-to-find-us/"
+    ],
+    [
+      "Plan your visit",
+      "https://newburyracecourse.co.uk/racing/on-raceday/"
+    ],
+    [
+      "Coral Challow Hurdle 2026",
+      "https://newburyracecourse.co.uk/racing/event/coral-challow-hurdle-2026/"
+    ],
+    [
+      "Racing Post course map",
+      "https://www.racingpost.com/profile/course/36/newbury/course-map/"
+    ],
+    [
+      "Racing Post: Newbury switch to Sky Sports Racing",
+      "https://www.racingpost.com/news/newbury-to-switch-to-sky-sports-racing-from-2024-after-new-deal-struck-aHrCY5X9DhZW/"
+    ],
+    [
+      "Wikipedia: Newbury Racecourse",
+      "https://en.wikipedia.org/wiki/Newbury_Racecourse"
+    ],
+    [
+      "BHA: ITV-backed changes to Christmas period fixtures",
+      "https://www.britishhorseracing.com/?p=34929"
+    ]
+  ]
+}

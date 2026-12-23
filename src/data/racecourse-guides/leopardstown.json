@@ -1,0 +1,153 @@
+{
+  "name": "Leopardstown",
+  "updated": "2026-12-12",
+  "kicker": "Leopardstown racing tips, results and course guide",
+  "seoTitle": "Leopardstown Tips Today: Free Racing Tips, Results & Course Guide | EveryTip",
+  "seoDescription": "Our Top Rated tip for every race at Leopardstown today, with results and our record, plus a guide to the Christmas Festival, Dublin Racing Festival and the Luas.",
+  "intro": "Our Top Rated tip for every race at Leopardstown, home of the Dublin Racing Festival, with the result of every past tip and a guide for racegoers and home viewers.",
+  "track": [
+    "Leopardstown, six miles south of Dublin city centre, races under both codes. It is a <strong>left-handed, galloping track</strong> with a circuit of about 1m6f and a run-in of about three furlongs, and course guides describe the bends as easy, so big, long-striding horses are not inconvenienced.",
+    "Over jumps the track is fair, but course guides point out that three fences come up quickly down the back straight, which tests a horse's jumping rhythm. The inner hurdles course is sharper, and there it tends to pay to race close to the pace.",
+    "Leopardstown says it is the only racecourse in Ireland to stage both Grade 1 jump races and Group 1 Flat races. Expect strong, competitive fields on the big days: seven Grade 1s at Christmas, eight at the Dublin Racing Festival and the Irish Champion Stakes in September."
+  ],
+  "trackFacts": [
+    [
+      "Direction",
+      "Left-handed"
+    ],
+    [
+      "Shape",
+      "Galloping, easy bends"
+    ],
+    [
+      "Circuit",
+      "About 1m6f"
+    ],
+    [
+      "Run-in",
+      "About 3 furlongs"
+    ],
+    [
+      "Racing",
+      "Flat and jumps, 23 days a year"
+    ],
+    [
+      "Inside the track",
+      "A golf course"
+    ]
+  ],
+  "bigRaces": [
+    "<strong>Christmas Festival</strong>, Saturday 26 to Tuesday 29 December 2026: four days of jump racing with seven Grade 1 races.",
+    "<strong>Dublin Racing Festival</strong>, Saturday 30 and Sunday 31 January 2027: eight Grade 1s, with the Paddy Power Irish Gold Cup on the Saturday and the Howden Irish Champion Hurdle on the Sunday.",
+    "<strong>Irish Champions Festival</strong> day one, Saturday 11 September 2027, featuring the Group 1 Royal Bahrain Irish Champion Stakes.",
+    "<strong>Bulmers Live @ Leopardstown</strong>: Thursday evening racing with live music in June and July 2027."
+  ],
+  "going": [
+    [
+      "Getting there",
+      "Take the Luas Green Line to Sandyford (about 20 minutes from the city centre), then walk or use the free shuttle bus that runs from Sandyford on every race day; for the big festivals, extra shuttles run from Blackrock DART station and Heuston. Dublin Bus route 114 from Blackrock DART stops at the main gate, and the E1 and E2 run along the N11, about 15 minutes' walk away. From Dublin Airport, Aircoach route 700 runs to the Clayton Hotel in Leopardstown. Drivers should use M50 Junction 15 and Car Park G to avoid queues on the Leopardstown Road. Eircode D18 C9V6."
+    ],
+    [
+      "Parking",
+      "Free, with a free shuttle from all the car parks to the entrance. Allow plenty of time on festival days. There are EV chargers on site."
+    ],
+    [
+      "Tickets and enclosures",
+      "A General Enclosure ticket covers the whole enclosure, including the lower level of the grandstand, and there are cheaper online prices plus concessions for students, OAPs and 15 to 17-year-olds. Children under 14 go free with a paying adult. Premium Level tickets add an unreserved seat on the third floor of the grandstand and the Circle Lounge. At some meetings, bundle tickets include admission, a food voucher, a Tote voucher and a racecard."
+    ],
+    [
+      "What to wear",
+      "There is no dress code. The course recommends smart casual and dressing for the weather, which at Christmas means a warm coat."
+    ],
+    [
+      "Food and drink",
+      "For a sit-down meal, choose the 1888 Restaurant or the Leopardstown Pavilion, with floor-to-ceiling windows over the track. There are bars and food outlets around the enclosure, and at Christmas there is live music in the festival marquee every day."
+    ],
+    [
+      "Families and accessibility",
+      "The course is fully accessible, with lifts to every level of the grandstand, accessible toilets on each floor, disabled parking and a drop-off at the main entrance. A carer goes free. The Pavilion has baby changing facilities."
+    ]
+  ],
+  "facts": [
+    "Captain George Quin built Leopardstown in 1888 and modelled it on Sandown Park in England.",
+    "In 1941 an RAF pilot, Hugh Verity, was forced to put his plane down on the racecourse. He was interned briefly, then escaped back to England.",
+    "The Leopardstown Hall of Fame honours names such as Vincent O'Brien, Pat Taaffe, Arkle, Dawn Run and Nijinsky."
+  ],
+  "home": [
+    "Every Leopardstown meeting is live on <strong>Racing TV</strong> in the UK and Ireland. In Ireland, RTÉ usually shows racing from the Christmas Festival free to air on <strong>RTÉ2</strong>.",
+    "Winter meetings are afternoon cards, and in summer the course switches to Thursday evenings with music after racing. Have a look at our tips in the morning, then watch on TV or through a bookmaker's live stream. Streams usually need a funded account or a bet on the race, so check the terms."
+  ],
+  "fixtures": [
+    {
+      "date": "2026-12-26",
+      "session": "Afternoon",
+      "note": "Christmas Festival"
+    },
+    {
+      "date": "2026-12-27",
+      "session": "Afternoon",
+      "note": "Christmas Festival"
+    },
+    {
+      "date": "2026-12-28",
+      "session": "Afternoon",
+      "note": "Christmas Festival"
+    },
+    {
+      "date": "2026-12-29",
+      "session": "Afternoon",
+      "note": "Christmas Festival"
+    },
+    {
+      "date": "2027-01-30",
+      "session": "Afternoon",
+      "note": "Dublin Racing Festival: Irish Gold Cup Day"
+    },
+    {
+      "date": "2027-01-31",
+      "session": "Afternoon",
+      "note": "Dublin Racing Festival: Irish Champion Hurdle Day"
+    },
+    {
+      "date": "2027-03-07",
+      "session": "Afternoon",
+      "note": "National Hunt Finale"
+    },
+    {
+      "date": "2027-03-08",
+      "session": "Afternoon",
+      "note": "National Hunt Finale"
+    }
+  ],
+  "fixturesSource": "https://www.leopardstown.com/getattachment/655b7bc6-982f-4992-a228-06ff34e98e38/LeopardstownRC-Fixture-List-2027df.pdf?lang=en-IE",
+  "sources": [
+    [
+      "Leopardstown: about us",
+      "https://www.leopardstown.com/about-us"
+    ],
+    [
+      "Directions and parking",
+      "https://www.leopardstown.com/plan-your-day/directions-and-parking"
+    ],
+    [
+      "Ticket types",
+      "https://www.leopardstown.com/tickettypes"
+    ],
+    [
+      "Irishracing.com course guide",
+      "https://www.irishracing.com/racecourses/leopardstown"
+    ],
+    [
+      "Racing Post course map",
+      "https://www.racingpost.com/profile/course/187/leopardstown/course-map/"
+    ],
+    [
+      "RTÉ Christmas sport schedule (2023)",
+      "https://presspack.rte.ie/?p=1676458"
+    ],
+    [
+      "Wikipedia: Leopardstown Racecourse",
+      "https://en.wikipedia.org/wiki/Leopardstown_Racecourse"
+    ]
+  ]
+}
