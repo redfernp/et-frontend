@@ -9,6 +9,7 @@ import { verifiedLegacyRedirects } from '../src/lib/legacy-redirects.mjs';
 import { workerArchiveRedirects } from '../src/lib/archive-redirects.mjs';
 import { racecourseFor, filterCourseTable, racecourseGuides } from '../src/lib/racecourse-tips.mjs';
 import { hubTipUris } from '../src/lib/tissue-hub.mjs';
+import { footballTableCount } from '../src/lib/football-tips.mjs';
 import { competitionFor, filterCompetitionTables } from '../src/lib/league-tips.mjs';
 const source = JSON.parse(await readFile('outputs/launch-source.json', 'utf8'));
 const origin = process.argv.find(arg=>arg.startsWith('--origin='))?.slice('--origin='.length);
@@ -81,7 +82,9 @@ async function inspect(record) {
   // Course pages with a guide use the racecourse template: tips come from the tracker, not WordPress tables.
   const guidePage = course && racecourseGuides()[course.id];
   const filtered = guidePage || hubTipUris.has(record.uri) ? '' : course ? filterCourseTable(record.content || '', course) : competition ? filterCompetitionTables(record.content || '', competition) : record.content || '';
-  const sourceTables = elements(parseDocument(filtered), 'table').filter(node => /ninja/i.test(JSON.stringify(node.attribs)));
+  const sourceTables = elements(parseDocument(filtered), 'table').filter(node => /ninja/i.test(JSON.stringify(node.attribs)))
+    // Football pages: the hub replaces the tip tables, the team tables below them stay.
+    .slice(footballTableCount(record.uri));
   for (const table of sourceTables) {
     const built = elements(doc, 'table').find(node => node.attribs.id === table.attribs.id);
     // Rows listing a former partner (first cell) are removed by the build on purpose.

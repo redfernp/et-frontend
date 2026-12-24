@@ -23,7 +23,7 @@ async function load(path) {
   console.warn(`Tissue Hub: no answer for ${path}`);
   return null;
 }
-async function get(path) {
+export async function get(path) {
   if (!hubEnabled) return null;
   if (!cache.has(path)) cache.set(path, load(path));
   return cache.get(path);
@@ -129,6 +129,20 @@ export function replaceTipTable(html, replacement) {
   const marker = parseDocument('<div data-hub-slot></div>').children[0];
   DomUtils.replaceElement(wrapper, marker);
   return render(doc).replace('<div data-hub-slot></div>', replacement);
+}
+
+/** Swap a page's first Ninja tip tables, in order, for the given HTML; any tables after those stay. */
+export function replaceTipTables(html, replacements) {
+  const doc = parseDocument(html, { decodeEntities: true });
+  const tables = DomUtils.findAll((node) => node.name === 'table' && 'data-ninja_table_instance' in (node.attribs ?? {}), doc.children);
+  const slot = (i) => `<div data-hub-slot="${i}"></div>`;
+  replacements.forEach((_, i) => {
+    if (!tables[i]) return;
+    const wrapper = tables[i].parent?.attribs?.class?.includes('footable_parent') ? tables[i].parent : tables[i];
+    DomUtils.replaceElement(wrapper, parseDocument(slot(i)).children[0]);
+  });
+  const missing = replacements.slice(tables.length).join('');
+  return replacements.reduce((out, replacement, i) => out.replace(slot(i), () => replacement), render(doc)) + missing;
 }
 
 export const overallRecord = () => get('/v1/everytip/record');

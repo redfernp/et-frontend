@@ -21,6 +21,7 @@ import top3UnderTips from '../../data/top3-under-tips.json';
 import { courseFixtures } from '../../lib/racecourse-fixtures.mjs';
 import { racecourseFor, filterCourseTable, racecourseHistoryHtml, racecourseGuides, racecourseDirectoryHtml } from '../../lib/racecourse-tips.mjs';
 import LaunchRacecourse from '../../components/launch/LaunchRacecourse.astro';
+import { footballBody } from '../../lib/football-tips.mjs';
 import { overallRecord, hubEnabled, courseFeed, courseFailed, darkHorses, courseTipsHtml, courseHistoryHtml, darkHorsesHtml, replaceTipTable, hubTipPage, datedHeadings } from '../../lib/tissue-hub.mjs';
 import { competitionFor, filterCompetitionTables } from '../../lib/league-tips.mjs';
 import { launchHtml } from '../../lib/builder-cleanup.mjs';
@@ -131,9 +132,12 @@ const hubTips = await hubTipPage(record.uri, londonToday);
 if (hubTips) body = replaceTipTable(datedHeadings(body, londonToday), hubTips);
 // The calculator has its own Betfred button, so the older "Back this at Betfred" line under the table goes.
 if (hubTips?.includes('data-bet-calc')) body = body.replace(/<p>\s*<a [^>]*\/go\/betfred[^>]*>\s*Back this at Betfred[^<]*<\/a>\s*<\/p>/i, '');
+// Football tip pages: the hub's tips replace the tables fed from Google Sheets.
+const hubFootball = bridge ? null : await footballBody(record.uri, body, londonToday);
+if (hubFootball) body = datedHeadings(hubFootball, londonToday);
 // Competition pages (Champions League, Premier League, World Cup) keep only that competition's rows.
 const competition = bridge ? null : competitionFor(record);
-if (competition) body = filterCompetitionTables(body, competition);
+if (competition && !hubFootball) body = filterCompetitionTables(body, competition);
 const racecourseHistory = hubCourse ? courseHistoryHtml(hubCourse, racecourse.name) : racecourse ? racecourseHistoryHtml(racecourse, londonToday) : '';
 const betType = bridge ? null : top3UnderTips.betTypes[record.uri] ?? (racecourse ? `${racecourse.name} bet` : null);
 // Hub tables end with a marker: the Top 3 goes straight after today's tips, then the history.
@@ -233,6 +237,10 @@ guide ? <BaseLayout title={record.title} wide={true} publicPage={true} seo={seo}
   // Treble and Lucky 15 calculator, loaded only where there is one.
   const calculators = document.querySelectorAll('form[data-bet-calc]');
   if (calculators.length) import('../../lib/multiple-calculator.mjs').then(({ initMultipleCalculator }) => calculators.forEach(initMultipleCalculator));
+
+  // Football tips: day tabs and filters, loaded only where there are some.
+  const football = document.querySelectorAll('section[data-ft]');
+  if (football.length) import('../../lib/football-filter.mjs').then(({ initFootball }) => initFootball(football));
 
   // "+" expander for Ninja tip-table columns hidden at the current width (as on the live site).
   // Date / Country / League dropdowns, as on the live site, for tables Ninja flags as filterable.
