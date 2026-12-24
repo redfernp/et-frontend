@@ -160,8 +160,11 @@ function calculatorHtml(picks, page) {
     + `<label>Place terms <select name="terms"><option value="0.2">1/5 odds</option><option value="0.25">1/4 odds</option></select></label></div>`
     + `<p class="bet-calc-error" data-out="error" role="alert" hidden>Enter a stake, and odds for every horse such as 11/4 or 3.75.</p>`
     + `<dl class="bet-calc-totals" aria-live="polite"><div><dt>Total stake</dt><dd data-out="staked">-</dd></div><div><dt>Total return</dt><dd data-out="returns">-</dd></div><div><dt>Profit</dt><dd data-out="profit">-</dd></div></dl>`
+    + '<p class="bet-calc-parts" data-out="parts" hidden></p>'
+    + (treble ? '' : '<div class="bet-calc-offer"><label><input type="checkbox" name="onewinner"> Only one winner? Betfred pays 3x the odds</label><p data-out="onewinner" aria-live="polite"></p>'
+      + '<p class="bet-calc-note">#Ad. New and existing verified customers. Win or each way Lucky 15s on horse racing. All four horses must run and only one can win. The bonus is paid in cash on winnings, not stakes. Not on voided bets or bets placed with Free Bets. We add it to the win part only. Check Betfred’s terms before you bet. 18+. GambleAware.org.</p></div>')
     + `<p class="bet-calc-cta"><a href="/go/betfred-horse-racing?pl=calc" rel="nofollow">Bet this ${page.bet} with Betfred</a></p>`
-    + `<p class="bet-calc-note">#Ad. 18+. GambleAware.org. A guide only: starts with every horse set to win, and leaves out bookmaker bonuses. Prices change, so check the odds and place terms before you bet.</p></form>`;
+    + `<p class="bet-calc-note">#Ad. 18+. GambleAware.org. A guide only: starts with every horse set to win, ${treble ? 'and leaves out bookmaker bonuses' : 'and leaves out bookmaker bonuses unless you tick the box above'}. Prices change, so check the odds and place terms before you bet.</p></form>`;
 }
 
 /** Hub HTML for one of these pages, or null when it is another page or the hub cannot be reached. */

@@ -235,6 +235,7 @@ html .page-shell:not(.with-sidebar) .cms-content p, html .page-shell:not(.with-s
   .cms-content .table-scroll.hub-tips .hub-table { font-size: 13px; }
   .cms-content .table-scroll.hub-tips .hub-table :is(th, td) { padding: 5px 3px; font-size: 12px; }
   .cms-content .table-scroll.hub-tips .hub-table td.hub-horse { min-width: 62px; overflow-wrap: anywhere; }
+  .cms-content .table-scroll.hub-dated.hub-results .hub-table td.hub-horse { min-width: 50px; }
   .cms-content .table-scroll.hub-results .hub-table :is(.hub-ours, .hub-time) { display: none; }
   .cms-content .table-scroll.hub-tips .hub-table .hub-people, .cms-content .table-scroll.hub-dated .hub-table .hub-time { display: none; }
   .cms-content .hub-tips :is(.hub-won, .hub-placed, .hub-lost, .hub-void, .hub-pending) { padding: 1px 4px; font-size: 11px; }
@@ -256,6 +257,10 @@ html .page-shell:not(.with-sidebar) .cms-content p, html .page-shell:not(.with-s
 .bet-calc-totals div { padding: 8px; border-radius: 6px; background: #fff; }
 .bet-calc-totals dt { font-size: 12px; color: var(--et-muted); }
 .bet-calc-totals dd { margin: 0; font-size: clamp(14px, 4.2vw, 18px); white-space: nowrap; font-weight: 800; color: var(--et-navy); }
+.cms-content .bet-calc .bet-calc-parts { font-size: 13px; }
+.bet-calc-offer { margin: 0 0 12px; padding: 10px 12px; border: 1px solid #d5e2ea; border-radius: 6px; background: #fff; }
+.bet-calc-offer label { font-weight: 700; }
+.cms-content .bet-calc .bet-calc-offer p { margin: 4px 0 0; }
 .cms-content .bet-calc-cta a { display: block; padding: 12px 16px; border-radius: 6px; background: var(--et-commercial); color: #fff; font-weight: 900; text-align: center; text-decoration: none; }
 .cms-content .bet-calc .bet-calc-note { margin: 0; font-size: 12px; color: var(--et-muted); }
 

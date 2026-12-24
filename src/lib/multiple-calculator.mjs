@@ -20,9 +20,22 @@ export function settle(legs, { bet, stake, eachWay = false, placeTerms = 0.2 }) 
   const win = (leg) => (leg.result === 'won' ? leg.odds : leg.result === 'nr' ? 1 : 0);
   const place = (leg) => (leg.result === 'nr' ? 1 : leg.result === 'lost' ? 0 : 1 + (leg.odds - 1) * placeTerms);
   const pay = (line, part) => legs.reduce((total, leg, i) => (line & (1 << i) ? total * part(leg) : total), stake);
-  const returns = lines.reduce((sum, line) => sum + pay(line, win) + (eachWay ? pay(line, place) : 0), 0);
+  const winPart = lines.reduce((sum, line) => sum + pay(line, win), 0);
+  const placePart = eachWay ? lines.reduce((sum, line) => sum + pay(line, place), 0) : 0;
+  const returns = winPart + placePart;
   const staked = lines.length * stake * (eachWay ? 2 : 1);
-  return { bets: lines.length * (eachWay ? 2 : 1), staked, returns, profit: returns - staked };
+  return { bets: lines.length * (eachWay ? 2 : 1), staked, winPart, placePart, returns, profit: returns - staked };
+}
+
+/**
+ * Betfred "Multiply Your Odds": a Lucky 15 with exactly one winner is paid at 3 times that horse's odds, when
+ * every horse runs. The bonus is on winnings, not stakes. Betfred does not say how the place part of an each
+ * way bet is treated, so it is left alone here. Returns the extra paid, or 0 when the offer does not apply.
+ */
+export function oneWinnerBonus(legs, stake, multiplier = 3) {
+  const winners = legs.filter((leg) => leg.result === 'won');
+  if (legs.length !== 4 || winners.length !== 1 || legs.some((leg) => leg.result === 'nr')) return 0;
+  return (winners[0].odds - 1) * (multiplier - 1) * stake;
 }
 
 export function initMultipleCalculator(form) {
@@ -41,6 +54,16 @@ export function initMultipleCalculator(form) {
     const ok = stake > 0 && legs.every((leg) => leg.odds !== null);
     out('error').hidden = ok;
     const bet = ok ? settle(legs, { bet: form.dataset.betCalc, stake, eachWay, placeTerms: Number(form.elements.terms.value) }) : null;
+    const parts = out('parts');
+    parts.hidden = !(bet && eachWay);
+    if (bet && eachWay) parts.textContent = `Win part: ${money(bet.winPart)} from ${money(bet.staked / 2)} staked. Place part: ${money(bet.placePart)} from ${money(bet.staked / 2)} staked.`;
+    const option = form.elements.onewinner;
+    if (option) {
+      const extra = bet ? oneWinnerBonus(legs, stake) : 0;
+      if (option.checked && extra) { bet.returns += extra; bet.profit += extra; }
+      out('onewinner').textContent = !extra ? 'Set one horse to Won and the rest to Lost or Placed to see it.'
+        : option.checked ? `Includes ${money(extra)} extra from Betfred’s 3x odds.` : `Betfred’s 3x odds would add ${money(extra)}.`;
+    }
     for (const name of ['staked', 'returns', 'profit']) out(name).textContent = bet ? money(bet[name]) : '-';
   };
   form.addEventListener('input', update);
