@@ -20,11 +20,11 @@ export function homeEditorialHtml(record) {
 }
 
 // Newest four John Newsome and Seymour Biz columns for the homepage cards.
-export function columnistCards(records) {
-  return records.filter((record) => record.kind === 'posts' && columnistKeyForUri(record.uri))
-    .sort((a, b) => b.date.localeCompare(a.date)).slice(0, 4)
-    .map((record) => ({ uri: record.uri, title: plain(record.title), date: record.date.slice(0, 10),
-      type: columnistKeyForUri(record.uri) === 'john' ? 'Football' : 'Horse racing' }));
+/** A columnist's latest columns, newest first. The card already names the writer, so the title leaves the name off. */
+export function latestColumns(records, key, count = 2) {
+  return records.filter((record) => record.kind === 'posts' && columnistKeyForUri(record.uri) === key)
+    .sort((a, b) => b.date.localeCompare(a.date)).slice(0, count)
+    .map((record) => ({ uri: record.uri, title: plain(record.title).replace(/\s*[-\u2013\u2014]\s*(John Newsome|Seymour Biz)\s*$/i, ''), date: record.date.slice(0, 10) }));
 }
 
 let profiles;

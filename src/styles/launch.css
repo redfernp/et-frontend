@@ -212,13 +212,17 @@ html .page-shell:not(.with-sidebar) .cms-content p, html .page-shell:not(.with-s
 @media (max-width: 600px) {
   .cms-content .et-offer-hero { flex-direction: column; align-items: flex-start; }
 }
-/* Tissue Hub tips tables (Daily Top Rated, Dark Horses, racecourse pages) */
+/* Breadcrumb on racing pages that have no styles of their own (ET Daily Top Rated) */
+.racing-breadcrumb { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; font-size: 13px; color: var(--et-muted); }
+.racing-breadcrumb a { color: var(--et-blue-ink); font-weight: 700; }
+/* Tissue Hub tips tables (ET Daily Top Rated, Dark Horses, racecourse pages) */
 .cms-content .table-scroll.hub-tips .hub-table { width: 100%; min-width: 0; border-collapse: collapse; font-size: 14px; line-height: 1.3; }
 .cms-content .table-scroll.hub-tips .hub-table :is(th, td) { padding: 5px 8px; text-align: left; vertical-align: middle; white-space: normal; }
 .cms-content .table-scroll.hub-tips .hub-table th { background: #17476c; color: #fff; }
 .cms-content .table-scroll.hub-tips .hub-table :is(.hub-time, .hub-price, .hub-date) { white-space: nowrap; }
 .cms-content .table-scroll.hub-tips .hub-table td.hub-price { font-weight: 700; }
 .cms-content .table-scroll.hub-tips .hub-table td.hub-people { color: var(--et-muted); font-size: 13px; }
+.cms-content .table-scroll.hub-tips .hub-table td.hub-race { color: var(--et-muted); font-size: 13px; }
 .hub-tips tr.hub-row-won td { background: #eaf6ee; }
 .hub-tips .hub-won, .hub-tips .hub-placed, .hub-tips .hub-lost, .hub-tips .hub-void, .hub-tips .hub-pending { display: inline-block; padding: 1px 8px; border-radius: 20px; font-size: 12px; font-weight: 800; white-space: nowrap; }
 .hub-tips .hub-won { background: #1f7a44; color: #fff !important; }
@@ -237,6 +241,8 @@ html .page-shell:not(.with-sidebar) .cms-content p, html .page-shell:not(.with-s
   .cms-content .table-scroll.hub-tips .hub-table td.hub-horse { min-width: 62px; overflow-wrap: anywhere; }
   .cms-content .table-scroll.hub-dated.hub-results .hub-table td.hub-horse { min-width: 50px; }
   .cms-content .table-scroll.hub-results .hub-table :is(.hub-ours, .hub-time) { display: none; }
+  .cms-content .table-scroll.hub-tips .hub-table .hub-race { display: none; }
+  .hub-tips td.hub-horse[data-race]::after { content: attr(data-race); display: block; color: var(--et-muted); font-size: 12px; }
   .cms-content .table-scroll.hub-tips .hub-table .hub-people, .cms-content .table-scroll.hub-dated .hub-table .hub-time { display: none; }
   .cms-content .hub-tips :is(.hub-won, .hub-placed, .hub-lost, .hub-void, .hub-pending) { padding: 1px 4px; font-size: 11px; }
 }

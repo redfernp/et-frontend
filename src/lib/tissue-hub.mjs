@@ -57,30 +57,36 @@ const result = (tip) => {
 };
 const price = (frac) => (frac ? esc(frac) : 'SP');
 
+// Race details for the ET Daily Top Rated filters. Irish races have no class.
+export const RACE_TYPES = { HDL: 'Hurdle', CHS: 'Chase', NHF: 'Bumper', FLT: 'Flat (turf)', AWF: 'Flat (all-weather)' };
+export const raceClass = (tip) => (tip.class ? String(tip.class) : 'none');
+const raceWords = (t) => [RACE_TYPES[t.type]?.replace(/ \(.*/, ''), t.class && `Class ${t.class}`, Number(t.handicap) === 1 && 'handicap'].filter(Boolean).join(', ');
+
 /** Never show the official race name anywhere on the site: we have no rights to use it.
  * Tips as one compact table, a line per tip, ordered by racecourse then time (newest day first when dated). Results are for past days only. */
-export function tipsTable(tips, { showCourse = true, showDate = false, showResult = false } = {}) {
-  const head = [showDate && 'Date', showCourse && 'Course', 'Time', 'Horse', 'Jockey / trainer', 'Our price', 'Forecast', showResult && 'Result'].filter(Boolean);
+export function tipsTable(tips, { showCourse = true, showDate = false, showResult = false, showRace = false } = {}) {
+  const head = [showDate && 'Date', showCourse && 'Course', 'Time', 'Horse', showRace && 'Race', 'Jockey / trainer', 'Our price', 'Forecast', showResult && 'Result'].filter(Boolean);
   const ordered = [...tips].sort((a, b) => (showDate ? b.date.localeCompare(a.date) : 0)
     || (a.course ?? '').localeCompare(b.course ?? '') || a.time.localeCompare(b.time));
-  const rows = ordered.map((t) => `<tr${t.won === 'Y' ? ' class="hub-row-won"' : ''}>${[
+  const rows = ordered.map((t) => `<tr${t.won === 'Y' ? ' class="hub-row-won"' : ''}${showRace ? ` data-course="${esc(t.course_id)}" data-type="${esc(t.type)}" data-handicap="${Number(t.handicap) === 1 ? 1 : 0}" data-class="${esc(raceClass(t))}"${showResult && t.won ? ` data-won="${t.won}" data-placed="${t.placed}"` : ''}` : ''}>${[
     showDate && `<td class="hub-date">${esc(new Date(`${t.date}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' }))}</td>`,
     showCourse && `<td>${esc((t.course ?? '').replace(/ \(AW\)$/, ''))}</td>`,
     `<td class="hub-time">${esc(t.time)}</td>`,
-    `<td class="hub-horse"><strong>${esc(t.horse)}</strong></td>`,
+    `<td class="hub-horse"${showRace ? ` data-race="${esc(raceWords(t))}"` : ''}><strong>${esc(t.horse)}</strong></td>`,
+    showRace && `<td class="hub-race">${esc(raceWords(t))}</td>`,
     `<td class="hub-people">${esc([t.jockey, t.trainer].filter(Boolean).join(' / '))}</td>`,
     `<td class="hub-price hub-ours">${price(t.tissue_frac ?? t.tissue)}</td>`,
     `<td class="hub-price">${price(t.forecast_frac ?? t.forecast_sp)}</td>`,
     showResult && `<td>${result(t)}</td>`,
   ].filter(Boolean).join('')}</tr>`).join('');
-  const th = (h) => `<th scope="col"${h === 'Jockey / trainer' ? ' class="hub-people"' : h === 'Our price' ? ' class="hub-ours"' : h === 'Time' ? ' class="hub-time"' : ''}>${h}</th>`;
+  const th = (h) => `<th scope="col"${h === 'Jockey / trainer' ? ' class="hub-people"' : h === 'Race' ? ' class="hub-race"' : h === 'Our price' ? ' class="hub-ours"' : h === 'Time' ? ' class="hub-time"' : ''}>${h}</th>`;
   return `<div class="table-scroll hub-tips${showDate ? ' hub-dated' : ''}${showResult && showCourse ? ' hub-results' : ''}"><table class="hub-table"><thead><tr>${head.map(th).join('')}</tr></thead><tbody>${rows}</tbody></table></div>`;
 }
 
 /** Racecourse page: today's (and upcoming) Top Rated tips at this course, or a no-racing note. */
 export function courseTipsHtml(feed, courseName) {
   if (!feed?.upcoming?.length) {
-    return `<p class="racecourse-no-racing">No racing at ${esc(courseName)} today. Our Daily Top Rated tip for every race appears here on race days, and you can see our previous tips and results below.</p><!--hub-tips-end-->`;
+    return `<p class="racecourse-no-racing">No racing at ${esc(courseName)} today. Our ET Daily Top Rated tip for every race appears here on race days, and you can see our previous tips and results below.</p><!--hub-tips-end-->`;
   }
   const byDate = Map.groupBy ? Map.groupBy(feed.upcoming, (t) => t.date) : feed.upcoming.reduce((m, t) => m.set(t.date, [...(m.get(t.date) ?? []), t]), new Map());
   return [...byDate].map(([date, tips]) =>
@@ -187,9 +193,9 @@ export async function hubTipPage(uri, today) {
     const feed = await topRatedDay(today);
     if (!feed) return null;
     const tips = feed.tips.length
-      ? `<h2 class="hub-day">Our Daily Top Rated, ${esc(longDate(today))}</h2>${tipsTable(feed.tips)}`
+      ? `<h2 class="hub-day">ET Daily Top Rated, ${esc(longDate(today))}</h2>${tipsTable(feed.tips)}`
       : '<p class="racecourse-no-racing">Our Top Rated tip for every race appears here once the day’s tips are published.</p>';
-    return `${tips}<p class="course-more">See our <a href="/daily-top-rated-tips">Daily Top Rated</a> page for past days and results.</p><!--hub-tips-end-->`;
+    return `${tips}<p class="course-more">See our <a href="/daily-top-rated-tips">ET Daily Top Rated</a> page for past days and results.</p><!--hub-tips-end-->`;
   }
   const page = multiples[uri];
   if (!page) return null;

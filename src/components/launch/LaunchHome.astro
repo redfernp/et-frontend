@@ -13,13 +13,15 @@ import NewsletterSignup from './NewsletterSignup.astro';
 import TopRatedPromo from './TopRatedPromo.astro';
 import SportIcon from './SportIcon.astro';
 import RaceWeek from './RaceWeek.astro';
+import FootballWeek from './FootballWeek.astro';
+import { footballWeek } from '../../lib/football-week.mjs';
 import { raceWeek } from '../../lib/race-week.mjs';
 import { racecourseGuides } from '../../lib/racecourse-tips.mjs';
 import { publicMenuFallback, publicNavigation } from '../../lib/menu-tree';
 import { launchHtml } from '../../lib/builder-cleanup.mjs';
 import { removeExPartnerPromotion } from '../../lib/ranked-cards.mjs';
 import { endpoint } from '../../lib/launch-content.mjs';
-import { homeEditorialHtml, columnistCards, launchMenuItems, linksUnderHeading } from '../../lib/launch-templates.mjs';
+import { homeEditorialHtml, columnistArchives, latestColumns, launchMenuItems, linksUnderHeading } from '../../lib/launch-templates.mjs';
 
 const { record, records, paths, offers, seo } = Astro.props;
 const available = new Set(paths);
@@ -27,7 +29,14 @@ const navigation = publicNavigation(await launchMenuItems(), paths);
 // Same link rewriting as every other page, so staging hosts become site-relative paths.
 const homeHtml = removeExPartnerPromotion(launchHtml(record.content, endpoint));
 const editorial = homeEditorialHtml({ ...record, content: homeHtml });
-const cards = columnistCards(records);
+// The shoutouts come from John's and Seymour's own author pages.
+const columnists = [
+  { key: 'john', name: 'John Newsome', first: 'John', role: 'Football columnist', photo: '/authors/john-newsome.webp', author: '/author/jnewsome',
+    about: 'Lifelong Barnsley fan and author of the book Three Days at Anfield. Every game week John previews the Premier League fixtures and gives his correct score predictions.' },
+  { key: 'seymour', name: 'Seymour Biz', first: 'Seymour', role: 'Saturday horse racing columnist', photo: '/authors/seymour-biz.webp', author: '/author/seymourb',
+    about: 'Seymour goes through the big Saturday races and handicaps runner by runner, puts together his Lucky 15, and previews festivals like Cheltenham and Royal Ascot.' },
+].map((c) => ({ ...c, archive: columnistArchives[c.key], columns: latestColumns(records, c.key) })).filter((c) => c.columns.length);
+const columnDate = (date) => new Date(`${date}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', timeZone: 'UTC' });
 const linkIf = (entries) => entries.filter(([, href]) => available.has(href));
 
 const tipLinks = linkIf([
@@ -66,6 +75,7 @@ const reviews = wpReviews.length ? wpReviews : fallbackReviews;
 const guides = wpGuides.length ? wpGuides : fallbackGuides;
 const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(new Date());
 const raceDays = await raceWeek(records, today);
+const football = await footballWeek(today);
 const courseCount = Object.keys(racecourseGuides()).length;
 ---
 <!doctype html>
@@ -131,6 +141,10 @@ const courseCount = Object.keys(racecourseGuides()).length;
         </div>
       </section>
 
+      <RaceWeek days={raceDays} today={today} courseCount={courseCount} />
+
+      <FootballWeek week={football} today={today} paths={paths} />
+
       <section class="sb-guide" aria-labelledby="own-title">
         <div class="wrap">
           <p class="sb-kicker">From the EveryTip team</p>
@@ -141,23 +155,28 @@ const courseCount = Object.keys(racecourseGuides()).length;
             <a href="/author/everyt"><strong>JP, Chief Editor</strong><span>Editor and tipster at EveryTip</span></a>
             <a href="/value-bet-tips-dark-horses.html"><strong>EveryTip Outsider Tips</strong><span>Our daily horse racing outsiders</span></a>
           </div>
+          {columnists.length > 0 && <div class="sb-columns">
+            {columnists.map((c) => <article class="sb-columnist" aria-labelledby={`columnist-${c.key}`}>
+              <header>
+                <img src={c.photo} alt={c.name} width="112" height="112" loading="lazy" />
+                <div>
+                  <h3 id={`columnist-${c.key}`}><a href={c.author}>{c.name}</a></h3>
+                  <p class="sb-role">{c.role}</p>
+                </div>
+              </header>
+              <p class="sb-about">{c.about}</p>
+              <ul>{c.columns.map((column, i) => <li>
+                <span>{i ? 'Previous column' : 'Latest column'}, {columnDate(column.date)}</span>
+                <a href={column.uri}>{column.title}</a>
+              </li>)}</ul>
+              <a class="sb-all" href={c.archive}>All of {c.first}’s columns</a>
+            </article>)}
+          </div>}
         </div>
       </section>
 
       <div class="wrap">
         <div id="offers"><HomeOfferLadder offers={offers} /></div>
-
-        {cards.length > 0 && <section class="home-section" aria-labelledby="features-title">
-          <div class="home-section-heading"><h2 id="features-title">Columnist Articles</h2><span>Latest from John Newsome and Seymour Biz</span></div>
-          <div class="home-feature-grid">
-            {cards.map((article) => <article class="home-feature-card">
-              <span>{article.type}</span>
-              <h3>{article.title}</h3>
-              <p>{article.date}</p>
-              <a class="home-text-link" href={article.uri}>Read the column</a>
-            </article>)}
-          </div>
-        </section>}
 
         <section id="free-tips" class="home-section" aria-labelledby="tips-title">
           <div class="home-section-heading"><h2 id="tips-title">Browse Free Betting Tips</h2><span>Browse by sport and tipster</span></div>
@@ -177,8 +196,6 @@ const courseCount = Object.keys(racecourseGuides()).length;
           <NewsletterSignup source="homepage-footer" tone="dark" />
         </div>
       </section>
-
-      <RaceWeek days={raceDays} today={today} courseCount={courseCount} />
 
       <div class="wrap">
         {editorial && <section class="home-section home-intro" aria-labelledby="intro-title">
@@ -205,6 +222,7 @@ const courseCount = Object.keys(racecourseGuides()).length;
 <style>
   .home-list-panel ul a{color:inherit}
   .home-main{padding-bottom:20px}
+  #offers{padding-top:32px}
   .sb-kicker{margin:0 0 10px;color:#ffb37a;font-size:13px;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
   .sb-guide .sb-kicker{color:var(--et-orange-ink)}
   .sb-primary{display:inline-flex;align-items:center;gap:10px;padding:16px 24px;border-radius:12px;background:var(--et-orange);color:#fff;font-size:17px;font-weight:900;text-decoration:none;box-shadow:0 6px 18px #f2680040;transition:transform .15s,box-shadow .2s}
@@ -226,13 +244,13 @@ const courseCount = Object.keys(racecourseGuides()).length;
   .sb-grid-3 p{margin:0;color:var(--et-muted)}
   .sb-problem article>span{font-size:28px}
   .sb-plan li>span{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#eaf2f9;color:#1c598f;font-weight:900}
-  .sb-guide{margin-top:40px;background:#eef5fa}
+  .sb-guide{background:#eef5fa}
   .sb-guide-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center;padding:44px 0}
   .sb-guide p{margin:0;font-size:17px;line-height:1.65;color:#33495c}
   .sb-proof{display:grid;gap:12px;margin:0;padding:0;list-style:none}
   .sb-proof li{display:grid;padding:16px 18px;border-left:4px solid var(--et-orange);border-radius:10px;background:#fff}
   .sb-proof strong{color:#183f60;font-size:17px}.sb-proof span{color:var(--et-muted);font-size:14px}
-  .sb-final{margin:48px 0 0;background:linear-gradient(135deg,#183f60,#1c598f);color:#fff}
+  .sb-final{margin:48px 0 10px;background:linear-gradient(135deg,#183f60,#1c598f);color:#fff}
   .sb-final-inner{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;padding:40px 0}
   .sb-final h2{margin:0 0 8px;color:#fff;font-size:clamp(24px,3vw,32px)}
   .sb-final p{margin:0;color:#d7e5f1}
@@ -245,6 +263,21 @@ const courseCount = Object.keys(racecourseGuides()).length;
   .sb-own-grid a{display:grid;gap:4px;padding:16px 18px;border-left:4px solid var(--et-orange);border-radius:10px;background:#fff;color:inherit;text-decoration:none;transition:transform .15s}
   .sb-own-grid a:hover{transform:translateY(-2px);text-decoration:none}
   .sb-own-grid strong{color:#183f60;font-size:17px}.sb-own-grid span{color:var(--et-muted);font-size:14px}
-  @media(max-width:860px){.sb-own-grid{grid-template-columns:1fr 1fr}}
-  @media(max-width:520px){.sb-own-grid{grid-template-columns:1fr}}
+  .sb-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}
+  .sb-columnist{display:flex;flex-direction:column;padding:24px;border-radius:16px;background:#fff;border:1px solid #d6e3ed}
+  .sb-columnist header{display:flex;align-items:center;gap:18px}
+  .sb-columnist img{flex:none;width:112px;height:112px;border-radius:50%;object-fit:cover}
+  .sb-columnist h3{margin:0;font-size:25px;line-height:1.2}
+  .sb-columnist h3 a{color:#183f60;text-decoration:none}.sb-columnist h3 a:hover{text-decoration:underline}
+  .sb-columnist .sb-role{margin:3px 0 0;color:var(--et-orange-ink);font-size:15px;font-weight:700;line-height:1.35}
+  .sb-columnist .sb-about{margin:16px 0 18px;font-size:16px;line-height:1.55}
+  .sb-columnist ul{margin:0 0 16px;padding:0;list-style:none}
+  .sb-columnist li{padding:12px 0;border-top:1px solid #e1eaf2}
+  .sb-columnist li span{display:block;color:var(--et-muted);font-size:14px}
+  .sb-columnist li a{color:var(--et-blue-ink);font-size:16px;font-weight:700;line-height:1.35}
+  .sb-columnist li:first-child a{font-size:19px;font-weight:800}
+  .sb-all{align-self:flex-start;margin-top:auto;padding:11px 18px;border:2px solid var(--et-navigation);border-radius:10px;color:var(--et-navigation);font-weight:800;text-decoration:none}
+  .sb-all:hover{background:var(--et-navigation);color:#fff;text-decoration:none}
+  @media(max-width:860px){.sb-own-grid{grid-template-columns:1fr 1fr}.sb-columns{grid-template-columns:minmax(0,1fr)}}
+  @media(max-width:520px){.sb-own-grid{grid-template-columns:1fr}.sb-columnist{padding:18px}.sb-columnist header{gap:14px}.sb-columnist img{width:84px;height:84px}.sb-columnist h3{font-size:22px}}
 </style>

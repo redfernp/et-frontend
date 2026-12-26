@@ -1,0 +1,252 @@
+---
+// Homepage: the week's biggest football, under the race meetings. Same day tabs as RaceWeek (.rw styles).
+// Every day is in the HTML; the script picks the tab, filters by competition, hides games once they
+// are over and keeps the countdown and day names right between builds.
+import { DAYS_SHOWN, shiftDay } from '../../lib/football-week.mjs';
+
+const { week, today, paths = [] } = Astro.props;
+const { days, big, later, counts } = week;
+const available = new Set(paths);
+const format = (date, options) => new Date(`${date}T12:00:00Z`).toLocaleDateString('en-GB', { timeZone: 'UTC', ...options });
+const nameOf = (date) => (date === today ? 'Today' : date === shiftDay(today, 1) ? 'Tomorrow' : format(date, { weekday: 'long' }));
+const count = (n) => `${n} ${n === 1 ? 'game' : 'games'}`;
+const total = days.slice(0, DAYS_SHOWN).reduce((sum, day) => sum + day.count, 0);
+const nameFor = Object.fromEntries(days.flatMap((day) => day.groups.map((g) => [g.id, g.name])));
+const chips = Object.entries(counts).filter(([, n]) => n);
+const tipLinks = [
+  ['Correct score tips', '/football-correct-score-tips.html'], ['Accumulator tips', '/football-accumulator-tips.html'],
+  ['Both teams to score tips', '/both-teams-to-score-btts-tips.html'], ['Over 2.5 goals tips', '/over-2-5-goals-tips.html'], ['1X2 tips', '/1x2-betting-tips.html'],
+].filter(([, href]) => available.has(href));
+---
+{total > 0 && <section class="rw fw" aria-labelledby="fw-title" data-football-week>
+  <div class="wrap">
+    <div class="rw-head">
+      <div>
+        <p class="rw-kicker">Football this week</p>
+        <h2 id="fw-title">The week’s big games and our football tips</h2>
+        <p class="rw-lede">The biggest games coming up at home and in Europe, with our match result and correct score tips as soon as the odds are out.</p>
+      </div>
+    </div>
+
+    <div class="rw-tabs" role="tablist" aria-label="Choose a day of football" data-fw-tabs hidden>
+      {big.length > 0 && <button type="button" role="tab" id="fw-tab-big" aria-controls="fw-big" aria-selected="false" tabindex="-1" data-day="big"><strong>Big games</strong><span>This week</span><em>Our pick of {big.length}</em></button>}
+      {days.map((day) => <button type="button" role="tab" id={`fw-tab-${day.date}`} aria-controls={`fw-${day.date}`} aria-selected="false" tabindex="-1" data-day={day.date}>
+        <strong data-fw-name>{nameOf(day.date)}</strong><span>{format(day.date, { day: 'numeric', month: 'short' })}</span><em data-fw-count>{day.count ? count(day.count) : 'No games'}</em>
+      </button>)}
+    </div>
+
+    <div class="fw-body">
+      {big.length > 0 && <div class="fw-panel" id="fw-big" role="tabpanel" aria-labelledby="fw-big-h" data-day="big">
+        <h3 id="fw-big-h">Big games this week</h3>
+        <ul class="fw-big">
+          {big.map((m) => <li class="fw-game" data-kick={`${m.date} ${m.time}`} data-comp={m.competition}>
+            <p class="fw-when"><b>{nameFor[m.competition]}</b><span><i data-fw-day={m.date}>{nameOf(m.date)}</i> {m.time}</span></p>
+            <p class="fw-countdown" data-fw-countdown hidden></p>
+            <p class="fw-match">{m.home} <i>v</i> {m.away}</p>
+            {m.tips ? <p class="fw-tip"><span>Our tip</span>{m.tips.result && <><strong>{m.tips.result.text}</strong>{m.tips.result.odds && <em>{m.tips.result.odds}</em>}</>}
+              {(m.tips.score || m.tips.btts) && <small>{[m.tips.score && `Correct score ${m.tips.score}`, m.tips.btts && `both teams to score: ${m.tips.btts.text.toLowerCase()}`].filter(Boolean).join(', ').replace(/^b/, 'B')}</small>}</p>
+              : <p class="fw-tip fw-soon">Our tip goes up nearer kick-off</p>}
+          </li>)}
+        </ul>
+      </div>}
+
+      {chips.length > 1 && <div class="fw-chips" role="group" aria-label="Choose a competition" data-fw-chips hidden>
+        <button type="button" data-comp="" aria-pressed="true">All</button>
+        {chips.map(([id, n]) => <button type="button" data-comp={id} aria-pressed="false">{nameFor[id]} <span>{n}</span></button>)}
+      </div>}
+
+      {days.map((day) => <div class="fw-panel" id={`fw-${day.date}`} role="tabpanel" aria-labelledby={`fw-h-${day.date}`} data-day={day.date}>
+        <h3 id={`fw-h-${day.date}`}>{format(day.date, { weekday: 'long', day: 'numeric', month: 'long' })}</h3>
+        {day.count === 0 && <p class="rw-count">No games in these competitions.</p>}
+        <div class="fw-groups">
+          {day.groups.map((group) => <section class="fw-group" data-comp={group.id}>
+            <h4>{group.uri && available.has(group.uri) ? <a href={group.uri}>{group.name} tips</a> : group.name}</h4>
+            <ul>{group.games.map((m) => <li data-kick={`${m.date} ${m.time}`}>
+              <time datetime={`${m.date}T${m.time}`}>{m.time}</time>
+              <span class="fw-teams">{m.home} <i>v</i> {m.away}</span>
+              {m.tips?.result && <span class="fw-pick"><b>{m.tips.result.text}</b>{m.tips.score && <em title="Correct score tip"><span class="vh">Correct score </span>{m.tips.score}</em>}</span>}
+            </li>)}</ul>
+          </section>)}
+        </div>
+        {day.groups.some((g) => g.games.some((m) => !m.tips)) && <p class="fw-key">Games without a tip get one when the odds are out.</p>}
+      </div>)}
+    </div>
+
+    {later.length > 0 && <div class="fw-later">
+      <h3>Back soon</h3>
+      <ul>{later.map((c) => <li>
+        <b>{c.uri && available.has(c.uri) ? <a href={c.uri}>{c.name}</a> : c.name}</b>
+        {c.date ? <><span>{format(c.date, { weekday: 'short', day: 'numeric', month: 'short' })}</span><small>{c.game.home} v {c.game.away}</small></> : <span>Next fixtures to be confirmed</span>}
+      </li>)}</ul>
+    </div>}
+
+    <nav class="rw-more" aria-label="More football tips">
+      {tipLinks.map(([label, href], i) => <a class={i ? undefined : 'rw-cta'} href={href}>{label}</a>)}
+    </nav>
+    <p class="rw-small">Kick-offs are UK time and can move for television. Odds were right when the tips were made and may have changed.</p>
+  </div>
+</section>}
+
+<script is:inline>
+(() => {
+  const root = document.querySelector('[data-football-week]');
+  if (!root) return;
+  const all = (selector, from = root) => [...from.querySelectorAll(selector)];
+  const SHOWN = 7;
+  const london = (at = new Date()) => {
+    const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23' }).formatToParts(at).map((x) => [x.type, x.value]));
+    return { date: `${p.year}-${p.month}-${p.day}`, secs: Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second) / 1000 };
+  };
+  const kick = (el) => Date.parse(`${el.dataset.kick.replace(' ', 'T')}:00Z`) / 1000;   // UK clock time, compared with london().secs
+  const shift = (date, n) => { const d = new Date(`${date}T12:00:00Z`); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+  const nameOf = (date, today) => (date === today ? 'Today' : date === shift(today, 1) ? 'Tomorrow' : new Date(`${date}T12:00:00Z`).toLocaleDateString('en-GB', { weekday: 'long', timeZone: 'UTC' }));
+  const tabs = all('[role=tab]'), panels = all('.fw-panel'), games = all('.fw-game'), chips = all('[data-fw-chips] button');
+  const chipBox = root.querySelector('[data-fw-chips]');
+  const OVER = 2 * 3600;
+  let selected = null, comp = '', live = [];
+
+  const groupsOn = (date) => all('.fw-group', panels.find((p) => p.dataset.day === date)).filter((g) => !comp || g.dataset.comp === comp);
+  function select(day, focus) {
+    selected = day;
+    for (const tab of tabs) {
+      const on = tab.dataset.day === day;
+      tab.setAttribute('aria-selected', String(on)); tab.tabIndex = on ? 0 : -1;
+      if (on && focus) tab.focus();
+    }
+    for (const panel of panels) panel.hidden = panel.dataset.day !== day;
+    if (chipBox) chipBox.hidden = day === 'big';
+  }
+  function filter() {
+    for (const chip of chips) chip.setAttribute('aria-pressed', String(chip.dataset.comp === comp));
+    for (const group of all('.fw-group')) group.hidden = !!comp && group.dataset.comp !== comp;
+    for (const tab of tabs) {
+      if (tab.dataset.day === 'big') continue;
+      const n = groupsOn(tab.dataset.day).reduce((sum, g) => sum + g.querySelectorAll('li').length, 0);
+      tab.querySelector('[data-fw-count]').textContent = n ? `${n} ${n === 1 ? 'game' : 'games'}` : 'No games';
+      tab.classList.toggle('is-empty', !n);
+    }
+  }
+  function tick() {
+    const { date: today, secs } = london();
+    let next = null;
+    for (const game of games) {
+      const wait = kick(game) - secs;
+      game.hidden = wait < -OVER;
+      if (!next && wait > 0) next = game;
+      game.classList.toggle('is-live', wait <= 0 && wait >= -OVER);
+    }
+    for (const game of games) {
+      const line = game.querySelector('[data-fw-countdown]'), wait = kick(game) - secs;
+      game.classList.toggle('is-next', game === next);
+      line.hidden = game !== next && !game.classList.contains('is-live');
+      if (line.hidden) continue;
+      const d = Math.floor(wait / 86400), h = Math.floor(wait / 3600) % 24, m = Math.floor(wait / 60) % 60, s = wait % 60;
+      line.textContent = wait <= 0 ? 'Kicked off' : d ? `Kicks off in ${d}d ${h}h ${m}m` : h ? `Kicks off in ${h}h ${m}m ${s}s` : `Kicks off in ${m}m ${s}s`;
+    }
+    for (const label of all('[data-fw-day]')) label.textContent = nameOf(label.dataset.fwDay, today);
+    for (const row of all('.fw-group li')) row.classList.toggle('is-past', kick(row) <= secs);
+    const dates = tabs.map((t) => t.dataset.day).filter((d) => d !== 'big' && d >= today).slice(0, SHOWN);
+    const hasBig = games.some((g) => !g.hidden);
+    live = [...(hasBig ? ['big'] : []), ...dates];
+    for (const tab of tabs) {
+      tab.hidden = !live.includes(tab.dataset.day);
+      const name = tab.querySelector('[data-fw-name]');
+      if (name) name.textContent = nameOf(tab.dataset.day, today);
+    }
+    if (!live.length) { root.hidden = true; return; }
+    if (!live.includes(selected)) select(live[0]);
+  }
+
+  root.classList.add('is-live-ready');
+  root.querySelector('[data-fw-tabs]').hidden = false;
+  tick();
+  // Only runs while the section is on screen.
+  let timer = null;
+  new IntersectionObserver(([entry]) => {
+    clearInterval(timer);
+    if (entry.isIntersecting) { tick(); timer = setInterval(() => { if (!document.hidden) tick(); }, 1000); }
+  }).observe(root);
+
+  for (const tab of tabs) {
+    tab.addEventListener('click', () => select(tab.dataset.day));
+    tab.addEventListener('keydown', (event) => {
+      const at = live.indexOf(tab.dataset.day);
+      const to = { ArrowRight: at + 1, ArrowLeft: at - 1, Home: 0, End: live.length - 1 }[event.key];
+      if (to === undefined) return;
+      event.preventDefault();
+      select(live[(to + live.length) % live.length], true);
+    });
+  }
+  for (const chip of chips) chip.addEventListener('click', () => {
+    comp = chip.dataset.comp;
+    filter();
+    // Nothing on this day in that competition: go to its next day.
+    if (!groupsOn(selected).length) { const day = live.find((d) => d !== 'big' && groupsOn(d).length); if (day) select(day); }
+  });
+})();
+</script>
+
+<style is:global>
+  .fw{background:#fff}
+  .fw .rw-tabs{grid-auto-columns:minmax(0,1fr)}
+  .fw .rw-tabs .is-empty{color:#566878}
+  .fw-body{margin-bottom:18px;padding:24px;border:1px solid #cfdfeb;border-radius:14px;background:#f7fafc}
+  .is-live-ready .fw-body{margin-top:-1px;border-radius:0 0 14px 14px}
+  .fw .rw-tabs [aria-selected=true]{background:#f7fafc}
+  .fw-panel+.fw-panel{margin-top:26px}.is-live-ready .fw-panel{margin-top:0}
+  .fw-panel h3,.fw-later h3{margin:0 0 14px;font-size:22px;line-height:1.25;color:var(--et-navy)}
+  .fw-big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  .fw-game{display:flex;flex-direction:column;padding:16px 18px;border:1px solid #d6e3ed;border-radius:14px;background:#fff;color:var(--et-navy)}
+  .fw-game p{margin:0}
+  .fw-when{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 10px;font-size:14px;color:#41586b}
+  .fw-when i{font-style:normal}
+  .fw-countdown{font-size:14px;font-weight:800;color:#a94400;font-variant-numeric:tabular-nums}
+  .fw-game .fw-match{margin:8px 0 14px;font-size:19px;font-weight:800;line-height:1.3;text-wrap:balance}
+  .fw-match i{font-style:normal;font-weight:400;color:#4f5f6c}
+  .fw-tip{margin-top:auto!important;padding-top:11px;border-top:1px solid #e4edf3;font-size:15px;line-height:1.4}
+  .fw-tip>span{display:block;font-size:13px;color:#4f5f6c}
+  .fw-tip strong{font-size:18px}
+  .fw-tip em{margin-left:8px;padding:1px 7px;border-radius:6px;background:#dfecf6;font-style:normal;font-weight:800;font-size:14px}
+  .fw-tip small{display:block;font-size:13px;color:#4f5f6c}
+  .fw-soon{color:#4f5f6c;font-size:14px}
+  .fw-game.is-next{background:var(--et-navy);border-color:var(--et-navy);color:#fff}
+  .is-next :is(.fw-when,.fw-match i,.fw-tip>span,.fw-tip small,.fw-soon){color:#d5e3ee}
+  .is-next .fw-countdown{color:#ffc295}
+  .is-next .fw-tip{border-color:#3c5d7a}.is-next .fw-tip em{color:var(--et-navy)}
+  .fw-key{margin:14px 0 0;font-size:13px;color:#4f5f6c}
+
+  .fw-chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+  .fw-chips button{min-height:38px;padding:7px 14px;border:1px solid #bfd3e2;border-radius:20px;background:#fff;color:var(--et-navy);font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+  .fw-chips button span{font-weight:500;color:#4f5f6c}
+  .fw-chips button:hover{border-color:var(--et-blue)}
+  .fw-chips [aria-pressed=true]{background:var(--et-navy);border-color:var(--et-navy);color:#fff}
+  .fw-chips [aria-pressed=true] span{color:#d5e3ee}
+  .fw-group ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:0 28px}
+  .fw-group{margin:0 0 14px;padding:14px 16px 6px;border:1px solid #d6e3ed;border-radius:12px;background:#fff}
+  .fw-group h4{margin:0 0 6px;font-size:16px;color:var(--et-navy)}
+  .fw-group h4 a{color:var(--et-blue-ink)}
+  .fw-group li{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:2px 10px;align-items:baseline;align-content:start;padding:8px 0;border-top:1px solid #e9f0f5;font-size:15px;line-height:1.35}
+  .fw-group time{font-weight:700;font-size:14px;color:#41586b;font-variant-numeric:tabular-nums}
+  .fw-teams{color:var(--et-navy);font-weight:700}.fw-teams i{font-style:normal;font-weight:400;color:#4f5f6c}
+  .fw-pick{grid-column:2/-1;display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline;font-size:14px;color:#41586b}
+  .fw-pick b{font-weight:500}.fw-pick b::before{content:"Tip: "}
+  .fw-pick em{padding:0 7px;border-radius:6px;background:#dfecf6;color:var(--et-navy);font-style:normal;font-weight:800}
+  .fw-group .is-past{opacity:.72}
+
+  .fw-later{margin:0 0 22px}
+  .fw-later h3{margin-bottom:10px;font-size:18px}
+  .fw-later ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:10px}
+  .fw-later li{display:grid;align-content:start;gap:1px;padding:11px 13px;border-radius:10px;background:#eef5fa;font-size:14px;line-height:1.4;color:#41586b}
+  .fw-later b{color:var(--et-navy);font-size:15px}.fw-later b a{color:var(--et-blue-ink)}
+  .fw-later span{font-weight:700}.fw-later small{font-size:13px}
+
+  @media(max-width:1080px){.fw-big{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:760px){
+    .fw .rw-tabs{grid-auto-columns:minmax(104px,1fr)}
+    .fw-body{padding:18px 14px}
+    .fw-big{grid-template-columns:minmax(0,1fr)}
+    .fw-group ul{grid-template-columns:minmax(0,1fr)}
+    .fw-chips{flex-wrap:nowrap;overflow-x:auto;margin-inline:-14px;padding-inline:14px;scrollbar-width:none}.fw-chips button{flex:none}
+    .fw-later ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+</style>

@@ -1,5 +1,5 @@
 ---
-// Homepage: every UK and Irish race meeting today, tomorrow and for the week, under the email sign-up.
+// Homepage: every UK and Irish race meeting today, tomorrow and for the week, above our own tipsters.
 // All seven days are in the HTML, each course linked to its tips page, so search engines find the
 // next days' pages early. The script picks the day, marks races as they go off and moves the day
 // names on after midnight, so the section stays right between builds.
@@ -117,9 +117,9 @@ const data = JSON.stringify({ races, courses, shown: DAYS_SHOWN }).replace(/</g,
   const { races, courses, shown } = JSON.parse(root.querySelector('[data-rw-data]').textContent);
   const all = (selector, from = root) => [...from.querySelectorAll(selector)];
   const london = () => {
-    const parts = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+    const parts = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', second: '2-digit', hourCycle: 'h23' })
       .formatToParts(new Date()).map((p) => [p.type, p.value]));
-    return { date: `${parts.year}-${parts.month}-${parts.day}`, mins: parts.hour * 60 + Number(parts.minute) };
+    return { date: `${parts.year}-${parts.month}-${parts.day}`, mins: parts.hour * 60 + Number(parts.minute), secs: Number(parts.second) };
   };
   const toMins = (time) => { const [h, m] = time.split(':').map(Number); return h * 60 + m; };
   const tabs = all('[role=tab]'), panels = all('.rw-day');
@@ -172,7 +172,8 @@ const data = JSON.stringify({ races, courses, shown: DAYS_SHOWN }).replace(/</g,
       const when = !isToday ? 'First races' : wait < 1 ? 'Off now' : wait < 60 ? `In ${wait} min` : `In ${Math.floor(wait / 60)}h ${wait % 60}m`;
       const card = el('a', i === 0 ? 'rw-off rw-off-first' : 'rw-off');
       card.href = courses[id].uri;
-      card.append(el('span', 'rw-off-when', i === 0 && isToday ? `Next off · ${when}` : when), el('strong', '', `${time} ${courses[id].name}`));
+      card.append(el('span', 'rw-off-when', i === 0 && isToday ? `Next off ${when.toLowerCase()}` : when), el('strong', '', `${time} ${courses[id].name}`));
+      if (i === 0 && isToday) card.firstChild.dataset.rwCountdown = time;
       const tip = el('span', 'rw-off-tip', 'ET Top Rated: ');
       tip.append(el('b', '', horse));
       if (jockey) tip.append(el('small', '', jockey));
@@ -210,7 +211,23 @@ const data = JSON.stringify({ races, courses, shown: DAYS_SHOWN }).replace(/</g,
   root.classList.add('is-live');
   root.querySelector('[data-rw-tabs]').hidden = false;
   tick();
-  setInterval(tick, 30000);
+  // The next race counts down by the second, and everything else moves on with each new minute.
+  let lastMinute = null, timer = null;
+  const second = () => {
+    if (document.hidden) return;
+    const { mins, secs } = london();
+    if (mins !== lastMinute) { lastMinute = mins; tick(); }
+    const label = root.querySelector('[data-rw-countdown]');
+    if (!label) return;
+    const wait = toMins(label.dataset.rwCountdown) * 60 - mins * 60 - secs, h = Math.floor(wait / 3600), m = Math.floor(wait / 60) % 60;
+    label.textContent = wait <= 0 ? 'Next off: now' : `Next off in ${h ? `${h}h ` : ''}${m}m ${wait % 60}s`;
+  };
+  second();
+  // Only while the section is on screen.
+  new IntersectionObserver(([entry]) => {
+    clearInterval(timer);
+    if (entry.isIntersecting) { second(); timer = setInterval(second, 1000); }
+  }).observe(root);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) tick(); });
 
   for (const tab of tabs) {
@@ -294,7 +311,7 @@ const data = JSON.stringify({ races, courses, shown: DAYS_SHOWN }).replace(/</g,
   .rw-next{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:10px;margin-bottom:22px}
   .rw-off{display:grid;align-content:start;gap:2px;padding:13px 15px;border:1px solid #d6e3ed;border-radius:12px;background:#f3f8fb;color:var(--et-navy);text-decoration:none}
   .rw-off:hover{border-color:var(--et-blue);text-decoration:none}
-  .rw-off-when{font-size:13px;font-weight:700;color:#41586b}
+  .rw-off-when{font-variant-numeric:tabular-nums;font-size:13px;font-weight:700;color:#41586b}
   .rw-off>strong{font-size:18px;line-height:1.25}
   .rw-off-tip{font-size:14px;color:#41586b}
   .rw-off-tip b{color:var(--et-navy)}

@@ -1,12 +1,11 @@
 ---
-// EveryTip Daily Top Rated Tips (/daily-top-rated-tips): our top-rated horse in every UK and Irish
+// ET Daily Top Rated (/daily-top-rated-tips): our top-rated horse in every UK and Irish
 // race, from Tissue Hub. Never the full race cards (those are OddsTips only).
-// Name: page "Daily Top Rated", short "Top Rated", in full "Our Top Rated Horse Racing Tips for
-// Every Race in UK and Ireland Daily".
+// Name: page "ET Daily Top Rated", one tip "ET Top Rated" (Paul, 26 December 2026).
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { launchContent } from '../../lib/launch-content.mjs';
 import { launchOfferLineup, renderTopOffers } from '../../lib/launch-offers.mjs';
-import { hubEnabled, topRatedDay, tipsTable, recordLine } from '../../lib/tissue-hub.mjs';
+import { hubEnabled, topRatedDay, tipsTable, recordLine, RACE_TYPES, raceClass } from '../../lib/tissue-hub.mjs';
 
 const records = await launchContent();
 const paths = [...records.map((record) => record.uri), '/daily-top-rated-tips'];
@@ -30,51 +29,130 @@ const week = pastDays.reduce((sum, day) => ({
   selections: sum.selections + day.record.selections, won: sum.won + day.record.won, placed: sum.placed + day.record.placed,
 }), { selections: 0, won: 0, placed: 0 });
 const courses = current ? [...new Set(current.tips.map((tip) => tip.course))] : [];
-const ladder = renderTopOffers('[everytip_top_offers count="3"]').replace(/<h2>Today’s Top \d+ Betting Offers<\/h2>/, '<h2>Recommended bookies for today’s Top Rated tips</h2>');
+// Filter choices: today's races first, plus any type or class in the past week's results.
+const everyTip = [...(current?.tips ?? []), ...pastDays.flatMap((day) => day.tips)];
+const values = (pick) => [...new Set(everyTip.map(pick))];
+const courseNames = new Map(everyTip.map((tip) => [tip.course_id, tip.course.replace(/ \(AW\)$/, '')]));
+const racing = new Set(current?.tips.map((tip) => tip.course_id));
+const options = {
+  course: [...racing].map((id) => [id, courseNames.get(id)]).sort((a, b) => a[1].localeCompare(b[1])),
+  type: Object.entries(RACE_TYPES).filter(([code]) => values((tip) => tip.type).includes(code)),
+  class: values(raceClass).sort().map((value) => [value, value === 'none' ? 'No class (Irish racing)' : `Class ${value}`]),
+};
+const ladder = renderTopOffers('[everytip_top_offers count="3"]').replace(/<h2>Today’s Top \d+ Betting Offers<\/h2>/, '<h2>Recommended bookies for today’s ET Top Rated tips</h2>');
 
 const seo = {
-  title: 'Daily Top Rated Horse Racing Tips for Every Race | EveryTip',
-  description: 'EveryTip Daily Top Rated: our top rated horse racing tips for every race in UK and Ireland daily, with our price, the forecast SP and every result.',
+  title: 'ET Daily Top Rated Horse Racing Tips for Every Race | EveryTip',
+  description: 'ET Daily Top Rated: our top rated horse racing tips for every race in UK and Ireland daily, with our price, the forecast SP and every result.',
   canonical: 'https://www.everytip.co.uk/daily-top-rated-tips',
   robots: 'index,follow',
   ogType: 'website',
 };
 ---
-<BaseLayout title="Daily Top Rated" wide={true} publicPage={true} seo={seo} verifiedPublicPaths={paths} offers={offers}>
+<BaseLayout title="ET Daily Top Rated" wide={true} publicPage={true} seo={seo} verifiedPublicPaths={paths} offers={offers}>
   <div class="free-tips-hub racing-hub top-rated-page">
-    <nav class="racing-breadcrumb" aria-label="Breadcrumb"><a href="/">EveryTip</a><span aria-hidden="true">›</span><a href="/free-horse-racing-tips">Horse racing tips</a><span aria-hidden="true">›</span><span>Daily Top Rated</span></nav>
+    <nav class="racing-breadcrumb" aria-label="Breadcrumb"><a href="/">EveryTip</a><span aria-hidden="true">›</span><a href="/free-horse-racing-tips">Horse racing tips</a><span aria-hidden="true">›</span><span>ET Daily Top Rated</span></nav>
     <header class="hub-heading">
-      <p class="kicker">EveryTip Daily Top Rated Tips</p>
-      <h1>Daily Top Rated</h1>
-      <p>Our Top Rated horse racing tips for every race in UK and Ireland daily. Each tip is the horse our own ratings make the most likely winner, with our price next to the forecast SP.</p>
+      <p class="kicker">EveryTip’s own horse racing tips</p>
+      <h1>ET Daily Top Rated</h1>
+      <p>Our top rated horse racing tips for every race in UK and Ireland daily. Each tip is the horse our own ratings make the most likely winner, with our price next to the forecast SP.</p>
     </header>
+
+    {current && <form class="tr-filters" data-tr-filters hidden aria-label="Filter the tips" autocomplete="off">
+      <label><span>Course</span><select name="course"><option value="">All courses</option>{options.course.map(([value, label]) => <option value={value}>{label}</option>)}</select></label>
+      <label><span>Race type</span><select name="type"><option value="">All types</option>{options.type.map(([value, label]) => <option value={value}>{label}</option>)}</select></label>
+      <label><span>Class</span><select name="class"><option value="">All classes</option>{options.class.map(([value, label]) => <option value={value}>{label}</option>)}</select></label>
+      <fieldset><legend>Handicap</legend><div>{[['', 'All'], ['1', 'Handicaps'], ['0', 'Non-handicaps']].map(([value, label]) => <label><input type="radio" name="handicap" value={value} checked={value === ''} /><span>{label}</span></label>)}</div></fieldset>
+      <p><strong data-tr-count role="status">{current.tips.length} races</strong> <button type="button" data-tr-reset hidden>Clear filters</button></p>
+    </form>}
 
     <section class="cms-content" aria-labelledby="top-rated-today">
       {current ? <>
-        <h2 id="top-rated-today">Top Rated tips, {longDate(current.date)}</h2>
+        <h2 id="top-rated-today">ET Top Rated tips, {longDate(current.date)}</h2>
         <p>{current.tips.length} races at {courses.join(', ')}.</p>
-        <Fragment set:html={tipsTable(current.tips)} />
+        <Fragment set:html={tipsTable(current.tips, { showRace: true })} />
+        <p class="tr-none" data-tr-none hidden>No races today match those filters. <button type="button" data-tr-reset>Clear filters</button></p>
       </> : <>
-        <h2 id="top-rated-today">Today’s Top Rated tips</h2>
-        <p class="racecourse-no-racing">Today’s Top Rated tips appear here once the day’s tips are published.</p>
+        <h2 id="top-rated-today">Today’s ET Top Rated tips</h2>
+        <p class="racecourse-no-racing">Today’s ET Top Rated tips appear here once the day’s tips are published.</p>
       </>}
       <div class="template-offers" data-template-offers set:html={ladder} />
     </section>
 
     {pastDays.length > 0 && <section class="cms-content racecourse-history" aria-labelledby="top-rated-results">
-      <h2 id="top-rated-results">Daily Top Rated results</h2>
-      {week.selections > 0 && <p class="hub-record"><strong>Last 7 days:</strong> {recordLine(week)}.</p>}
-      {pastDays.map((day) => <details class="racecourse-meeting">
+      <h2 id="top-rated-results">ET Daily Top Rated results</h2>
+      {week.selections > 0 && <p class="hub-record" data-tr-week><strong>Last 7 days:</strong> <span>{recordLine(week)}.</span></p>}
+      {pastDays.map((day) => <details class="racecourse-meeting" data-tr-day>
         <summary><span>{longDate(day.date)}</span><span class="racecourse-meeting-count">{day.record.selections} selections, {day.record.won} won</span></summary>
-        <div class="racecourse-meeting-body" set:html={tipsTable(day.tips, { showResult: true })} />
+        <div class="racecourse-meeting-body" set:html={tipsTable(day.tips, { showResult: true, showRace: true })} />
       </details>)}
     </section>}
 
     <section class="cms-content" aria-labelledby="top-rated-how">
-      <h2 id="top-rated-how">How our Top Rated tips work</h2>
-      <p>Every morning we rate every runner in every UK and Irish race on recent form, connections and the race conditions. The horse with the highest rating is our Top Rated tip, and we turn each rating into our own price.</p>
+      <h2 id="top-rated-how">How our ET Top Rated tips work</h2>
+      <p>Every morning we rate every runner in every UK and Irish race on recent form, connections and the race conditions. The horse with the highest rating is our ET Top Rated tip, and we turn each rating into our own price.</p>
       <p>When our price is shorter than the forecast SP, we think the horse has a better chance than the market does. Results are added after racing, so you can see exactly how the tips did.</p>
       <p>Looking for bigger prices? See our <a href="/value-bet-tips-dark-horses.html">Dark Horses</a>, or find the tips for one course on our <a href="/racecourses">racecourse pages</a>.</p>
     </section>
   </div>
 </BaseLayout>
+<script is:inline>
+(() => {
+  const form = document.querySelector('[data-tr-filters]');
+  if (!form) return;
+  const page = document.querySelector('.top-rated-page');
+  const KEYS = ['course', 'type', 'class', 'handicap'];
+  const rows = [...page.querySelectorAll('tr[data-course]')];
+  const week = page.querySelector('[data-tr-week] span'), weekText = week?.textContent;
+  const pct = (n, of) => (of ? Math.round((100 * n) / of) : 0);
+  const today = rows.filter((row) => !row.closest('[data-tr-day]'));
+  const days = [...page.querySelectorAll('[data-tr-day]')].map((el) => ({ el, count: el.querySelector('.racecourse-meeting-count'), text: el.querySelector('.racecourse-meeting-count').textContent, rows: [...el.querySelectorAll('tr[data-course]')] }));
+  const tally = (list) => ({ n: list.filter((r) => r.dataset.won).length, won: list.filter((r) => r.dataset.won === 'Y').length, placed: list.filter((r) => r.dataset.placed === 'Y').length });
+
+  function apply() {
+    const data = new FormData(form), chosen = KEYS.filter((key) => data.get(key));
+    for (const row of rows) row.hidden = chosen.some((key) => row.dataset[key] !== data.get(key));
+    const shown = today.filter((row) => !row.hidden).length;
+    form.querySelector('[data-tr-count]').textContent = chosen.length ? `${shown} of ${today.length} races` : `${today.length} races`;
+    form.querySelector('[data-tr-reset]').hidden = !chosen.length;
+    page.querySelector('[data-tr-none]').hidden = shown > 0;
+    today[0].closest('.hub-tips').hidden = !shown;
+    // Past results follow the same filters, with the record worked out again.
+    for (const day of days) {
+      const left = day.rows.filter((row) => !row.hidden), t = tally(left);
+      day.el.hidden = !left.length;
+      day.count.textContent = chosen.length ? `${t.n} ${t.n === 1 ? 'selection' : 'selections'}, ${t.won} won` : day.text;
+    }
+    if (week) {
+      const t = tally(days.flatMap((day) => day.rows.filter((row) => !row.hidden)));
+      week.textContent = !chosen.length ? weekText : t.n
+        ? `${t.n} ${t.n === 1 ? 'selection' : 'selections'} matching your filters, ${t.won} won (${pct(t.won, t.n)}%), ${t.placed} placed (${pct(t.placed, t.n)}%).`
+        : 'no results match your filters.';
+    }
+  }
+  form.hidden = false;
+  form.addEventListener('change', apply);
+  form.addEventListener('submit', (event) => event.preventDefault());
+  for (const button of page.querySelectorAll('[data-tr-reset]')) button.addEventListener('click', () => { form.reset(); apply(); form.querySelector('select').focus(); });
+})();
+</script>
+<style is:global>
+  .top-rated-page [hidden]{display:none!important}
+  .tr-filters{display:flex;flex-wrap:wrap;align-items:flex-end;gap:14px 16px;margin:0 0 22px;padding:16px 18px;border:1px solid #cfdfeb;border-radius:12px;background:#f3f8fb;color:var(--et-navy)}
+  .tr-filters>label{display:grid;gap:4px;flex:1 1 165px;max-width:240px}
+  .tr-filters>label>span,.tr-filters legend{padding:0;font-size:14px;font-weight:700}
+  .tr-filters select{width:100%;height:44px;padding:0 10px;border:1px solid #9db7c9;border-radius:8px;background:#fff;color:inherit;font:inherit;font-size:16px}
+  .tr-filters fieldset{margin:0;padding:0;border:0;min-width:0}
+  .tr-filters legend{margin-bottom:4px}
+  .tr-filters fieldset>div{display:flex;height:44px;border:1px solid #9db7c9;border-radius:8px;background:#fff;overflow:hidden}
+  .tr-filters fieldset label{position:relative;display:flex;cursor:pointer}
+  .tr-filters fieldset label+label{border-left:1px solid #cfdfeb}
+  .tr-filters input{position:absolute;inset:0;margin:0;opacity:0;cursor:pointer}
+  .tr-filters fieldset span{display:flex;align-items:center;padding:0 14px;font-size:15px;font-weight:700;white-space:nowrap}
+  .tr-filters input:checked+span{background:var(--et-navy);color:#fff}
+  .tr-filters input:focus-visible+span{outline:3px solid var(--et-orange);outline-offset:-3px}
+  .tr-filters :is(select,button):focus-visible,.tr-none button:focus-visible{outline:3px solid var(--et-orange);outline-offset:2px}
+  .tr-filters>p{flex:1 0 100%;margin:0;font-size:15px}
+  .tr-filters button,.tr-none button{padding:6px 4px;border:0;background:none;color:var(--et-blue-ink);font:inherit;font-weight:700;text-decoration:underline;cursor:pointer}
+  @media(max-width:640px){.tr-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:14px}.tr-filters>label{max-width:none}.tr-filters>label:first-child,.tr-filters fieldset,.tr-filters>p{grid-column:1/-1}.tr-filters fieldset label{flex:1 1 auto}.tr-filters fieldset span{flex:1;justify-content:center;padding:0 8px}}
+</style>

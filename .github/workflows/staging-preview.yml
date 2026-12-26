@@ -51,6 +51,9 @@ jobs:
           key: content-${{ env.WPGRAPHQL_ENDPOINT }}-${{ github.run_id }}
           restore-keys: content-${{ env.WPGRAPHQL_ENDPOINT }}-
       - run: npm run build
+        env:
+          # Homepage football fixtures. Without it the homepage uses the Tissue Hub matches only.
+          FOOTYSTATS_API_KEY: ${{ secrets.FOOTYSTATS_API_KEY }}
       - run: node scripts/check-launch-parity.mjs ${{ env.WPGRAPHQL_FRESH == '1' && '--fresh' || '' }}
       - uses: actions/cache/save@v4
         with:
