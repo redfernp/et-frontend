@@ -1,0 +1,97 @@
+---
+// Homepage: introduces EveryTip's own racing tips, ET Top Rated and Dark Horses, with today's picks
+// from Tissue Hub. Never say how Dark Horses are chosen: that rule stays private.
+import { darkHorses, overallRecord, topRatedDay } from '../../lib/tissue-hub.mjs';
+
+const { today } = Astro.props;
+const [day, dark, overall] = await Promise.all([topRatedDay(today), darkHorses(), overallRecord()]);
+const tips = day?.tips ?? [];
+// The horses our ratings make most likely to win today, in race order.
+const strongest = [...tips].filter((tip) => tip.tissue).sort((a, b) => a.tissue - b.tissue).slice(0, 4).sort((a, b) => a.time.localeCompare(b.time));
+const outsiders = (dark?.picks ?? []).filter((pick) => pick.date === today).sort((a, b) => a.time.localeCompare(b.time)).slice(0, 4);
+const record = overall?.topRated;
+const pct = (n) => Math.round((100 * n) / record.selections);
+const course = (name) => name.replace(/ \(AW\)$/, '');
+const date = new Date(`${today}T12:00:00Z`).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
+---
+<section class="wrap tr" aria-labelledby="tr-title">
+  <div class="tr-main">
+    <p class="tr-new">New: EveryTip’s own racing tips</p>
+    <h2 id="tr-title">ET Top Rated: our highest rated horse in every race</h2>
+    <p class="tr-lede">Each morning we rate every runner in Britain and Ireland on three things. The best score in each race is our ET Top Rated tip, so you can shortlist your best bets of the day in minutes.</p>
+    <dl class="tr-how">
+      <div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-5 4 3 8-9M15 6h5v5" /></svg>Recent form</dt><dd>How well the horse has been running lately.</dd></div>
+      <div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.500" cy="8" r="3.500" /><path d="M2.500 20c0-4 2.500-6 6-6s6 2 6 6M15.500 5a3.500 3.500 0 0 1 0 6.500M17.500 14.500c2.500.6 4 2.500 4 5.500" /></svg>Connections</dt><dd>The people behind the horse: jockey, trainer and owner.</dd></div>
+      <div><dt><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17a4.500 4.500 0 1 1 1-8.900A5.500 5.500 0 0 1 18.500 10 3.500 3.500 0 0 1 18 17zM8 20.500h.01M12 20.500h.01M16 20.500h.01" /></svg>Conditions</dt><dd>How today’s race should suit it.</dd></div>
+    </dl>
+    {strongest.length > 0 && <>
+      <h3>Our strongest ratings, {date}</h3>
+      <ul class="tr-picks">{strongest.map((tip) => <li><span>{tip.time} {course(tip.course)}</span><strong>{tip.horse}</strong><em>Our price {tip.tissue_frac}</em></li>)}</ul>
+    </>}
+    <div class="tr-foot">
+      <a class="tr-cta" href="/daily-top-rated-tips">{tips.length ? `See all ${tips.length} ET Top Rated tips` : 'See ET Top Rated tips'}</a>
+      {record?.selections > 0 && <p><strong>{pct(record.won)}% won, {pct(record.placed)}% placed</strong> from {record.selections.toLocaleString('en-GB')} tips so far</p>}
+    </div>
+  </div>
+  <div class="tr-dark">
+    <h2>Dark Horses</h2>
+    <p>Our pick of the day’s outsiders. They win less often than ET Top Rated tips but pay more when they do.</p>
+    {outsiders.length > 0 && <>
+      <h3>Today’s Dark Horses</h3>
+      <ul class="tr-picks">{outsiders.map((pick) => <li><span>{pick.time} {course(pick.course)}</span><strong>{pick.horse}</strong><em>Forecast {pick.forecast_sp}</em></li>)}</ul>
+    </>}
+    <dl class="tr-expect">
+      <div><dt>How many</dt><dd>Usually two or three a day, and some days none</dd></div>
+      <div><dt>Best for</dt><dd>Each-way bets at bigger prices</dd></div>
+    </dl>
+    <a class="tr-cta" href="/value-bet-tips-dark-horses.html">See Dark Horses and results</a>
+    <p class="tr-safe">18+. Tips can lose, so only bet what you can afford. <a href="https://www.begambleaware.org" rel="nofollow">BeGambleAware.org</a></p>
+  </div>
+</section>
+<style>
+  .tr{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);margin-top:36px;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px #183f5f1f}
+  .tr-main{padding:30px 32px;background:#fff;border:1px solid #d6e3ed;border-right:0;border-radius:18px 0 0 18px}
+  .tr-dark{display:flex;flex-direction:column;padding:30px 28px;background:#102c44;color:#d5e3ee}
+  .tr-new{margin:0 0 6px;color:var(--et-orange-ink);font-size:14px;font-weight:800}
+  .tr h2{margin:0 0 10px;font-size:clamp(24px,2.7vw,32px);line-height:1.15;color:var(--et-navy);text-wrap:balance}
+  .tr-dark h2{color:#fff}
+  .tr p{margin:0}
+  .tr-lede{font-size:17px;max-width:62ch}
+  .tr-how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:22px 0;padding:18px 0;border-block:1px solid #e1eaf1}
+  .tr-how dt{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:800;color:var(--et-navy)}
+  .tr-how svg{width:24px;height:24px;flex:none;fill:none;stroke:#c84e00;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+  .tr-how dd{margin:4px 0 0;font-size:15px;line-height:1.45;color:var(--et-muted)}
+  .tr h3{margin:0 0 4px;font-size:16px;color:var(--et-navy)}
+  .tr-dark h3{margin-top:20px;color:#fff}
+  .tr-picks{margin:0 0 22px;padding:0;list-style:none}
+  .tr-picks li{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:12px;align-items:baseline;padding:8px 0;border-bottom:1px solid #e1eaf1}
+  .tr-picks span{font-size:14px;color:var(--et-muted);font-variant-numeric:tabular-nums}
+  .tr-picks strong{font-size:17px;color:var(--et-navy)}
+  .tr-picks em{font-style:normal;font-size:14px;font-weight:700}
+  .tr-dark .tr-picks li{grid-template-columns:minmax(0,1fr) auto;gap:0 12px;border-color:#ffffff26}
+  .tr-dark .tr-picks span{grid-column:1/-1;color:#b9cddd}
+  .tr-dark .tr-picks strong{color:#fff}
+  .tr-dark .tr-picks em{color:#ffc295}
+  .tr-expect{margin:0 0 20px}
+  .tr-expect div+div{margin-top:10px}
+  .tr-expect dt{font-size:14px;color:#b9cddd}
+  .tr-expect dd{margin:0;font-weight:700;color:#fff;line-height:1.4}
+  .tr-foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+  .tr-foot p{font-size:15px;color:var(--et-muted)}
+  .tr-foot strong{color:var(--et-navy)}
+  .tr-cta{display:inline-block;padding:13px 20px;border-radius:10px;background:#c84e00;color:#fff;font-weight:800;text-align:center;text-decoration:none}
+  .tr-cta:hover{background:#a94400;text-decoration:none}
+  .tr-dark .tr-cta{margin-top:auto;background:#fff;color:#102c44}
+  .tr-dark .tr-cta:hover{background:#ffe3cf}
+  .tr-dark ul+.tr-cta{margin-top:auto}
+  .tr a:focus-visible{outline:3px solid var(--et-orange);outline-offset:2px}
+  .tr .tr-safe{margin-top:14px;font-size:13px;color:#b9cddd}
+  .tr-safe a{color:#fff}
+  @media(max-width:900px){.tr{grid-template-columns:minmax(0,1fr)}.tr-main{border:1px solid #d6e3ed;border-bottom:0;border-radius:18px 18px 0 0}.tr-dark .tr-cta{margin-top:20px}}
+  @media(max-width:600px){
+    .tr-main,.tr-dark{padding:22px 18px}
+    .tr-how{grid-template-columns:minmax(0,1fr);gap:12px}
+    .tr-picks li{grid-template-columns:minmax(0,1fr) auto;gap:0 12px}.tr-picks span{grid-column:1/-1}
+    .tr-cta{display:block;width:100%}
+  }
+</style>

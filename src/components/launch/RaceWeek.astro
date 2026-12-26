@@ -1,0 +1,378 @@
+---
+// Homepage: every UK and Irish race meeting today, tomorrow and for the week, under the email sign-up.
+// All seven days are in the HTML, each course linked to its tips page, so search engines find the
+// next days' pages early. The script picks the day, marks races as they go off and moves the day
+// names on after midnight, so the section stays right between builds.
+import { DAYS_SHOWN, dayAxis, map, mapPins, minutes, shiftDay } from '../../lib/race-week.mjs';
+
+const { days, today, courseCount } = Astro.props;
+const format = (date, options) => new Date(`${date}T12:00:00Z`).toLocaleDateString('en-GB', { timeZone: 'UTC', ...options });
+const nameOf = (date) => (date === today ? 'Today' : date === shiftDay(today, 1) ? 'Tomorrow' : format(date, { weekday: 'long' }));
+const count = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+const kindClass = (kind) => ({ Jumps: 'jumps', Flat: 'flat', 'All-weather': 'aw' })[kind] ?? 'mixed';
+// Times closer than a chip's width drop to a second line, so a packed evening card stays readable.
+const timeRows = (list, axis) => {
+  const gap = (37 * (axis.end - axis.start)) / 525;
+  let lastTop = -Infinity;
+  return list.map((race) => {
+    const low = minutes(race.time) - lastTop < gap;
+    if (!low) lastTop = minutes(race.time);
+    return { ...race, at: axis.at(minutes(race.time)), low };
+  });
+};
+const view = days.map((day) => ({ ...day, axis: dayAxis(day), pins: mapPins(day.meetings) }));
+// Only what the script needs: [time, course id, ET Top Rated horse, jockey] for each published race.
+const races = Object.fromEntries(view.filter((day) => day.races).map((day) => [day.date,
+  day.meetings.flatMap((m) => m.races.map((race) => [race.time, m.id, race.horse, race.jockey])).sort((a, b) => a[0].localeCompare(b[0]))]));
+const courses = Object.fromEntries(view.flatMap((day) => day.meetings.map((m) => [m.id, { name: m.name, uri: m.uri, at: m.location }])));
+const data = JSON.stringify({ races, courses, shown: DAYS_SHOWN }).replace(/</g, '\\u003c');
+---
+<section class="rw" aria-labelledby="rw-title" data-race-week>
+  <svg width="0" height="0" class="rw-defs" aria-hidden="true"><symbol id="rw-outline" viewBox={`0 0 ${map.width} ${map.height}`}><path d={map.path} /></symbol></svg>
+  <div class="wrap">
+    <div class="rw-head">
+      <div>
+        <p class="rw-kicker">UK and Ireland race meetings</p>
+        <h2 id="rw-title">Racecourse tips for today, tomorrow and the week ahead</h2>
+        <p class="rw-lede">See where they’re racing and when. Pick a course for our ET Top Rated tip in every race, our record there and a guide to the track.</p>
+      </div>
+      <button type="button" class="rw-near" data-rw-near hidden>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z" /><circle cx="12" cy="9.500" r="2.500" /></svg>
+        Find racing near me
+      </button>
+    </div>
+    <p class="rw-near-result" data-rw-near-result role="status" hidden></p>
+
+    <div class="rw-tabs" role="tablist" aria-label="Choose a day" data-rw-tabs hidden>
+      {view.map((day) => <button type="button" role="tab" id={`rw-tab-${day.date}`} aria-controls={`rw-${day.date}`} aria-selected="false" tabindex="-1" data-date={day.date}>
+        <strong data-rw-name>{nameOf(day.date)}</strong>
+        <span>{format(day.date, { day: 'numeric', month: 'short' })}</span>
+        <em>{day.meetings.length ? count(day.meetings.length, 'meeting') : 'No racing'}</em>
+      </button>)}
+    </div>
+
+    {view.map((day) => <div class="rw-day" id={`rw-${day.date}`} role="tabpanel" aria-labelledby={`rw-h-${day.date}`} data-date={day.date}>
+      <div class="rw-main">
+        <h3 id={`rw-h-${day.date}`}><span data-rw-name>{nameOf(day.date)}</span><span class="rw-date">, <span data-rw-weekday hidden={nameOf(day.date) === format(day.date, { weekday: 'long' })}>{format(day.date, { weekday: 'long' })} </span>{format(day.date, { day: 'numeric', month: 'long' })}</span></h3>
+        <p class="rw-count">{day.meetings.length === 0 ? 'No racing in Britain or Ireland.' : day.races
+          ? `${count(day.meetings.length, 'meeting')} and ${count(day.races, 'race')}, with our ET Top Rated tip in every one.`
+          : `${count(day.meetings.length, 'meeting')}. Our tips for every race go up on the morning of racing.`}</p>
+
+        {day.axis ? <>
+          <div class="rw-next" data-rw-next hidden></div>
+          <div class="rw-board" style={`--start:${day.axis.start};--span:${day.axis.end - day.axis.start}`} data-start={day.axis.start} data-end={day.axis.end}>
+            <div class="rw-axis" aria-hidden="true"><div>{day.axis.hours.map((hour) => <span style={`left:${hour.at}%`}>{hour.label}</span>)}</div></div>
+            <ul class="rw-rows">
+              {day.meetings.map((m) => <li class="rw-row" data-course={m.id}>
+                <div class="rw-course">
+                  <a href={m.uri}>{m.name} tips</a>
+                  <span><i class={`rw-kind rw-${kindClass(m.kind)}`}>{m.kind}</i>{m.going && ` ${m.going}`}</span>
+                  {m.record && <span class="rw-record"><b>{m.record.won}%</b> of {m.record.tips} tips won here</span>}
+                </div>
+                <ol class="rw-times" aria-label={`${m.name} race times`}>
+                  {day.axis.hours.map((hour) => <li class="rw-line" style={`left:${hour.at}%`} aria-hidden="true" />)}
+                  {timeRows(m.races, day.axis).map((race) => <li class:list={['rw-time', { 'is-low': race.low }]} style={`left:${race.at}%`} data-time={race.time}><time datetime={race.time}>{race.time}</time></li>)}
+                </ol>
+              </li>)}
+            </ul>
+            <div class="rw-now" data-rw-now hidden aria-hidden="true"><div><b>Now</b></div></div>
+          </div>
+        </> : <ul class="rw-cards">
+          {day.meetings.map((m) => <li class="rw-card" data-course={m.id}>
+            <a href={m.uri}>{m.name} tips</a>
+            <p class="rw-tags">{m.kind && <i class={`rw-kind rw-${kindClass(m.kind)}`}>{m.kind}</i>}<span>{m.session}</span></p>
+            {m.direction && <p class="rw-track">{m.direction}.{m.suits && ` Suits: ${m.suits.charAt(0).toLowerCase()}${m.suits.slice(1)}.`}</p>}
+            {m.record && <p class="rw-card-record"><strong>{m.record.won}%</strong> of our {m.record.tips} tips here won</p>}
+          </li>)}
+        </ul>}
+      </div>
+      {day.pins.length > 0 && <div class="rw-map" aria-hidden="true">
+        <svg viewBox={`0 0 ${map.width} ${map.height}`}>
+          <use href="#rw-outline" width={map.width} height={map.height} />
+          {day.pins.map((pin) => <a href={pin.uri} tabindex="-1" class={`rw-pin rw-${kindClass(pin.kind)}`} data-course={pin.id}>
+            <title>{pin.name}</title>
+            <circle class="rw-hit" cx={pin.x.toFixed(1)} cy={pin.y.toFixed(1)} r="10" />
+            <circle class="rw-dot" cx={pin.x.toFixed(1)} cy={pin.y.toFixed(1)} r="4.2" />
+            {pin.label && <text x={pin.label.x.toFixed(1)} y={pin.label.y.toFixed(1)} text-anchor={pin.label.anchor}>{pin.name}</text>}
+          </a>)}
+        </svg>
+        <p>{[...new Set(day.meetings.map((m) => m.kind).filter(Boolean))].map((kind) => <span><i class={`rw-key rw-${kindClass(kind)}`} />{kind}</span>)}</p>
+      </div>}
+    </div>)}
+
+    <nav class="rw-more" aria-label="More racing tips">
+      <a class="rw-cta" href="/daily-top-rated-tips">Our ET Top Rated tip for every race</a>
+      <a href="/value-bet-tips-dark-horses.html">Bigger prices: Dark Horses</a>
+      <a href="/racecourses">All {courseCount} racecourses</a>
+    </nav>
+    <p class="rw-small">Times are UK time. Meetings can be called off for the weather, so check with the course before you travel.</p>
+  </div>
+  <script type="application/json" data-rw-data set:html={data} />
+</section>
+
+<script is:inline>
+(() => {
+  const root = document.querySelector('[data-race-week]');
+  if (!root) return;
+  const { races, courses, shown } = JSON.parse(root.querySelector('[data-rw-data]').textContent);
+  const all = (selector, from = root) => [...from.querySelectorAll(selector)];
+  const london = () => {
+    const parts = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
+      .formatToParts(new Date()).map((p) => [p.type, p.value]));
+    return { date: `${parts.year}-${parts.month}-${parts.day}`, mins: parts.hour * 60 + Number(parts.minute) };
+  };
+  const toMins = (time) => { const [h, m] = time.split(':').map(Number); return h * 60 + m; };
+  const tabs = all('[role=tab]'), panels = all('.rw-day');
+  const nextDay = (date) => { const d = new Date(`${date}T12:00:00Z`); d.setUTCDate(d.getUTCDate() + 1); return d.toISOString().slice(0, 10); };
+  const weekday = (date) => new Date(`${date}T12:00:00Z`).toLocaleDateString('en-GB', { weekday: 'long', timeZone: 'UTC' });
+  const nameOf = (date, today) => (date === today ? 'Today' : date === nextDay(today) ? 'Tomorrow' : weekday(date));
+  let live = [], selected = null, builtFor = null;
+
+  function select(date, focus) {
+    selected = date;
+    for (const tab of tabs) {
+      const on = tab.dataset.date === date;
+      tab.setAttribute('aria-selected', String(on));
+      tab.tabIndex = on ? 0 : -1;
+      if (on && focus) tab.focus();
+    }
+    for (const panel of panels) panel.hidden = panel.dataset.date !== date;
+  }
+
+  // Name the days from the reader's clock, and drop any that have passed since the last build.
+  function setDays(today, mins) {
+    const first = builtFor === null;
+    builtFor = today;
+    const coming = tabs.map((tab) => tab.dataset.date).filter((date) => date >= today).slice(0, shown);
+    live = coming.length ? coming : tabs.slice(-1).map((tab) => tab.dataset.date);
+    for (const tab of tabs) tab.hidden = !live.includes(tab.dataset.date);
+    for (const el of [...tabs, ...panels]) for (const label of all('[data-rw-name]', el)) label.textContent = nameOf(el.dataset.date, today);
+    // "Today, Saturday 26 December", but not "Monday, Monday 28 December".
+    for (const panel of panels) panel.querySelector('[data-rw-weekday]').hidden = nameOf(panel.dataset.date, today) === weekday(panel.dataset.date);
+    // Arriving after the last race: open on tomorrow.
+    const over = first && live[0] === today && races[today] && live[1] && races[today].every(([time]) => toMins(time) < mins);
+    if (!live.includes(selected)) select(live[over ? 1 : 0]);
+  }
+
+  const el = (tag, className, text) => { const node = document.createElement(tag); if (className) node.className = className; if (text) node.textContent = text; return node; };
+  function nextOff(panel, today, mins) {
+    const box = panel.querySelector('[data-rw-next]');
+    if (!box) return;
+    const isToday = panel.dataset.date === today;
+    const list = races[panel.dataset.date].filter(([time]) => !isToday || toMins(time) >= mins).slice(0, 3);
+    box.replaceChildren();
+    box.hidden = false;
+    if (!list.length) {
+      const next = live.find((date) => date > today);
+      box.append(el('p', 'rw-done', `Racing is over for today.${next ? ` ${nameOf(next, today)}’s meetings are in the next tab.` : ''}`));
+      return;
+    }
+    list.forEach(([time, id, horse, jockey], i) => {
+      const wait = toMins(time) - mins;
+      const when = !isToday ? 'First races' : wait < 1 ? 'Off now' : wait < 60 ? `In ${wait} min` : `In ${Math.floor(wait / 60)}h ${wait % 60}m`;
+      const card = el('a', i === 0 ? 'rw-off rw-off-first' : 'rw-off');
+      card.href = courses[id].uri;
+      card.append(el('span', 'rw-off-when', i === 0 && isToday ? `Next off · ${when}` : when), el('strong', '', `${time} ${courses[id].name}`));
+      const tip = el('span', 'rw-off-tip', 'ET Top Rated: ');
+      tip.append(el('b', '', horse));
+      if (jockey) tip.append(el('small', '', jockey));
+      card.append(tip);
+      box.append(card);
+    });
+  }
+
+  function tick() {
+    const { date: today, mins } = london();
+    if (today !== builtFor) setDays(today, mins);
+    for (const panel of panels) {
+      const isToday = panel.dataset.date === today;
+      const times = all('.rw-time', panel);
+      const next = isToday ? times.map((t) => t.dataset.time).filter((t) => toMins(t) >= mins).sort()[0] : null;
+      for (const time of times) {
+        time.classList.toggle('is-past', isToday && toMins(time.dataset.time) < mins);
+        time.classList.toggle('is-next', time.dataset.time === next);
+      }
+      const board = panel.querySelector('.rw-board'), now = panel.querySelector('[data-rw-now]');
+      if (board) {
+        const start = Number(board.dataset.start), end = Number(board.dataset.end);
+        now.hidden = !(isToday && mins >= start && mins <= end);
+        now.firstElementChild.style.left = `${(100 * (mins - start)) / (end - start)}%`;
+        // On a phone the times scroll sideways: keep the next race in view.
+        if (next) for (const row of all('.rw-times', panel)) {
+          const chip = row.querySelector('.rw-time:not(.is-past)');
+          if (chip && row.scrollWidth > row.clientWidth) row.scrollLeft = chip.offsetLeft - 4;
+        }
+      }
+      nextOff(panel, today, mins);
+    }
+  }
+
+  root.classList.add('is-live');
+  root.querySelector('[data-rw-tabs]').hidden = false;
+  tick();
+  setInterval(tick, 30000);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) tick(); });
+
+  for (const tab of tabs) {
+    tab.addEventListener('click', () => { select(tab.dataset.date); tick(); });
+    tab.addEventListener('keydown', (event) => {
+      const at = live.indexOf(tab.dataset.date);
+      const to = { ArrowRight: at + 1, ArrowLeft: at - 1, Home: 0, End: live.length - 1 }[event.key];
+      if (to === undefined) return;
+      event.preventDefault();
+      select(live[(to + live.length) % live.length], true);
+      tick();
+    });
+  }
+
+  // Hovering a course lights up its pin, and the other way round.
+  const light = (event, on) => {
+    const from = event.target.closest('[data-course]');
+    if (from) for (const twin of all(`[data-course="${from.dataset.course}"]`, from.closest('.rw-day'))) twin.classList.toggle('is-lit', on);
+  };
+  root.addEventListener('mouseover', (event) => light(event, true));
+  root.addEventListener('mouseout', (event) => light(event, false));
+
+  // Nearest meetings: worked out in the browser, the position is never sent anywhere.
+  const near = root.querySelector('[data-rw-near]'), result = root.querySelector('[data-rw-near-result]');
+  if (navigator.geolocation) near.hidden = false;
+  const miles = ([lat1, lon1], [lat2, lon2]) => {
+    const rad = Math.PI / 180, a = Math.sin(((lat2 - lat1) * rad) / 2) ** 2 + Math.cos(lat1 * rad) * Math.cos(lat2 * rad) * Math.sin(((lon2 - lon1) * rad) / 2) ** 2;
+    return 7918 * Math.asin(Math.sqrt(a));
+  };
+  near.addEventListener('click', () => {
+    result.hidden = false;
+    result.textContent = 'Finding your nearest meetings…';
+    navigator.geolocation.getCurrentPosition(({ coords }) => {
+      const { date: today } = london();
+      const found = [];
+      for (const date of live) for (const item of all('li[data-course]', panels.find((p) => p.dataset.date === date))) {
+        const course = courses[item.dataset.course];
+        if (course.at && !found.some((f) => f.course === course)) found.push({ course, date, miles: Math.round(miles([coords.latitude, coords.longitude], course.at)) });
+      }
+      found.sort((a, b) => a.miles - b.miles);
+      result.replaceChildren(el('strong', '', 'Nearest to you this week: '));
+      found.slice(0, 3).forEach(({ course, date, miles: far }, i) => {
+        const link = el('a', '', course.name);
+        link.href = course.uri;
+        result.append(i ? ' · ' : '', link, ` ${nameOf(date, today).replace(/^To/, 'to')}, ${far} ${far === 1 ? 'mile' : 'miles'}`);
+      });
+    }, () => { result.textContent = 'We couldn’t get your location. Check your browser lets this site use it, then try again.'; }, { timeout: 10000, maximumAge: 600000 });
+  });
+})();
+</script>
+
+<style is:global>
+  .rw{--jumps:#23744a;--flat:#1c5f95;--aw:#8a5a1f;--mixed:#5b4a8a;padding:46px 0 40px;background:linear-gradient(#eaf2f8,#f7fafc)}
+  .rw .rw-defs{position:absolute}
+  .rw [hidden]{display:none!important}
+  .rw ul,.rw ol{margin:0;padding:0;list-style:none}
+  .rw-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:20px}
+  .rw-kicker{margin:0 0 6px;color:var(--et-orange-ink);font-size:14px;font-weight:800}
+  .rw-head h2{margin:0 0 8px;font-size:clamp(25px,3vw,34px);line-height:1.15;color:var(--et-navy);text-wrap:balance}
+  .rw-lede{max-width:680px;margin:0;color:var(--et-muted);font-size:17px}
+  .rw-near{display:inline-flex;align-items:center;gap:8px;flex:none;padding:11px 16px;border:2px solid var(--et-navigation);border-radius:10px;background:#fff;color:var(--et-navigation);font:inherit;font-size:15px;font-weight:800;cursor:pointer}
+  .rw-near:hover{background:var(--et-navigation);color:#fff}
+  .rw-near-result{margin:0 0 16px;padding:12px 16px;border-radius:10px;background:#fff;border:1px solid #cfdfeb}
+  .rw-near-result a{font-weight:800}
+  .rw :is(a,button):focus-visible{outline:3px solid var(--et-orange);outline-offset:2px}
+
+  .rw-tabs{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px}
+  .rw-tabs button{display:grid;gap:1px;padding:11px 8px 12px;border:1px solid #cfdfeb;border-bottom:0;border-radius:12px 12px 0 0;background:#dce9f3;color:var(--et-navy);font:inherit;line-height:1.3;text-align:center;cursor:pointer}
+  .rw-tabs button:hover{background:#eef5fa}
+  .rw-tabs strong{font-size:16px}
+  .rw-tabs span,.rw-tabs em{font-size:13px;font-style:normal}
+  .rw-tabs em{color:#41586b}
+  .rw-tabs [aria-selected=true]{position:relative;background:#fff;box-shadow:inset 0 4px 0 var(--et-orange);z-index:1}
+
+  .rw-day{display:grid;grid-template-columns:minmax(0,1fr) 262px;gap:26px;margin-bottom:18px;padding:24px;border:1px solid #cfdfeb;border-radius:14px;background:#fff}
+  .is-live .rw-day{margin-top:-1px;border-radius:0 0 14px 14px}
+  .rw-day h3{margin:0;font-size:22px;line-height:1.25;color:var(--et-navy)}
+  .rw-date{font-weight:500}
+  .rw-count{margin:4px 0 18px;color:var(--et-muted)}
+
+  .rw-next{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:10px;margin-bottom:22px}
+  .rw-off{display:grid;align-content:start;gap:2px;padding:13px 15px;border:1px solid #d6e3ed;border-radius:12px;background:#f3f8fb;color:var(--et-navy);text-decoration:none}
+  .rw-off:hover{border-color:var(--et-blue);text-decoration:none}
+  .rw-off-when{font-size:13px;font-weight:700;color:#41586b}
+  .rw-off>strong{font-size:18px;line-height:1.25}
+  .rw-off-tip{font-size:14px;color:#41586b}
+  .rw-off-tip b{color:var(--et-navy)}
+  .rw-off-tip small{display:block;font-size:13px}
+  .rw-off-first{background:var(--et-navy);border-color:var(--et-navy);color:#fff}
+  .rw-off-first .rw-off-when{color:#ffc295}
+  .rw-off-first .rw-off-tip{color:#d5e3ee}
+  .rw-off-first .rw-off-tip b{color:#fff}
+  .rw-done{grid-column:1/-1;margin:0;padding:14px 16px;border-radius:12px;background:#f3f8fb;font-weight:700;color:var(--et-navy)}
+
+  /* One shared clock: every course's races sit under the same hours. */
+  .rw-board{--name:182px;position:relative}
+  .rw-axis,.rw-row{display:grid;grid-template-columns:var(--name) minmax(0,1fr);gap:14px;align-items:center}
+  .rw-axis>div{grid-column:2;position:relative;height:22px}
+  .rw-axis span{position:absolute;transform:translateX(-50%);font-size:13px;color:#4f5f6c;font-variant-numeric:tabular-nums}
+  .rw-row{padding:9px 0;border-top:1px solid #e4edf3}
+  .rw-row.is-lit{background:#f1f7fb}
+  .rw-course a,.rw-card>a{font-weight:800;color:var(--et-blue-ink);text-decoration:none}
+  .rw-course a{display:block;font-size:16px;line-height:1.3}
+  .rw-row:hover .rw-course a,.rw-card:hover>a{text-decoration:underline}
+  .rw-course>span{font-size:13px;color:#4f5f6c;line-height:1.35}
+  .rw-kind{font-style:normal;font-weight:800}
+  .rw-kind.rw-jumps{color:var(--jumps)}.rw-kind.rw-flat{color:var(--flat)}.rw-kind.rw-aw{color:var(--aw)}.rw-kind.rw-mixed{color:var(--mixed)}
+  .rw-times{position:relative;height:30px}
+  .rw-times:has(.is-low){height:56px}
+  .rw-times li{position:absolute;transform:translateX(-50%)}
+  .rw-line{top:-10px;bottom:-10px;width:1px;background:#e4edf3}
+  .rw-time{z-index:1;top:3px;padding:2px 1px;min-width:36px;text-align:center;border-radius:6px;background:#dfecf6;color:var(--et-navy);font-size:12.500px;font-weight:700;line-height:20px;font-variant-numeric:tabular-nums}
+  .rw-time.is-low{top:29px}
+  .rw-time.is-past{background:#eef1f3;color:#66737e;font-weight:500}
+  .rw-time.is-next{background:#c84e00;color:#fff}
+  .rw-course>span{display:block}
+  .rw-record b{color:var(--et-navy)}
+  .rw-now{position:absolute;inset:0;display:grid;grid-template-columns:var(--name) minmax(0,1fr);gap:14px;pointer-events:none}
+  .rw-now>div{grid-column:2;position:relative;width:0;border-left:2px solid var(--et-orange)}
+  .rw-now b{position:absolute;top:0;left:0;transform:translateX(-50%);padding:1px 7px;border-radius:8px;background:#c84e00;color:#fff;font-size:12px;line-height:18px}
+
+  .rw-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:12px}
+  .rw-card{position:relative;padding:15px 17px;border:1px solid #d6e3ed;border-radius:12px;background:#fff;transition:border-color .15s,box-shadow .15s}
+  .rw-card:hover,.rw-card.is-lit{border-color:var(--et-blue);box-shadow:0 6px 16px #183f5f1a}
+  .rw-card>a{font-size:18px;line-height:1.3}
+  .rw-card>a::after{content:"";position:absolute;inset:0;border-radius:12px}
+  .rw-card p{margin:4px 0 0;font-size:14px;line-height:1.45;color:#4f5f6c}
+  .rw-tags{display:flex;flex-wrap:wrap;gap:0 10px}
+  .rw-card-record strong{color:var(--et-navy)}
+
+  .rw-map{position:sticky;top:20px;align-self:start}
+  .rw-map svg{display:block;width:100%;height:auto;overflow:visible}
+  .rw-map use{fill:#dfeaf2;stroke:#c3d6e4;stroke-width:.6}
+  .rw-map p{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;margin:10px 0 0;font-size:13px;color:#4f5f6c}
+  .rw-key{display:inline-block;width:10px;height:10px;margin-right:5px;border-radius:50%}
+  .rw-key.rw-jumps{background:var(--jumps)}.rw-key.rw-flat{background:var(--flat)}.rw-key.rw-aw{background:var(--aw)}.rw-key.rw-mixed{background:var(--mixed)}
+  .rw-pin.rw-jumps{--pin:var(--jumps)}.rw-pin.rw-flat{--pin:var(--flat)}.rw-pin.rw-aw{--pin:var(--aw)}.rw-pin.rw-mixed{--pin:var(--mixed)}
+  .rw-hit{fill:transparent}
+  .rw-dot{fill:var(--pin,#4f5f6c);stroke:#fff;stroke-width:1.5}
+  .rw-pin text{font-size:10.500px;font-weight:700;fill:#183f5f;paint-order:stroke;stroke:#fff;stroke-width:2.500px;stroke-linejoin:round}
+  .rw-pin.is-lit .rw-dot{fill:var(--et-orange);stroke-width:2}
+  .rw-pin.is-lit text{fill:#a94400}
+
+  .rw-more{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+  .rw-more a{font-weight:800}
+  .rw-more .rw-cta{padding:13px 20px;border-radius:10px;background:#c84e00;color:#fff;text-decoration:none}
+  .rw-more .rw-cta:hover{background:#a94400}
+  .rw-small{margin:14px 0 0;font-size:13px;color:#4f5f6c}
+
+  @media(max-width:1080px){.rw-day{grid-template-columns:minmax(0,1fr)}.rw-map{position:static;width:min(320px,88%);margin:0 auto}}
+  @media(max-width:760px){
+    .rw{padding:34px 0 30px}
+    .rw-head{display:block}.rw-near{margin-top:14px}.rw-lede{font-size:16px}
+    .rw-tabs{grid-auto-columns:minmax(104px,1fr);overflow-x:auto;margin-inline:-16px;padding-inline:16px;scrollbar-width:none}
+    .rw-day{padding:18px 14px}
+    .rw-next{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px}.rw-off-first{grid-column:1/-1}
+    .rw-axis,.rw-now,.rw-line{display:none!important}
+    .rw-row{grid-template-columns:minmax(0,1fr);gap:8px;padding:13px 0}
+    .rw-course{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;align-items:baseline}.rw-course .rw-record{grid-area:1/2}
+    .rw-times,.rw-times:has(.is-low){display:flex;gap:6px;height:auto;overflow-x:auto;scrollbar-width:none}
+    .rw-times .rw-time{position:static;flex:none;transform:none;padding:4px 8px;font-size:14px}
+    .rw-cards{grid-template-columns:minmax(0,1fr)}
+    .rw-more{display:grid}.rw-more .rw-cta{text-align:center}
+  }
+</style>

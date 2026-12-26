@@ -10,13 +10,16 @@ import CookieConsent from './CookieConsent.astro';
 import ConvertBox from './ConvertBox.astro';
 import NavMenu from './NavMenu.astro';
 import NewsletterSignup from './NewsletterSignup.astro';
-import OfferNews from './OfferNews.astro';
+import TopRatedPromo from './TopRatedPromo.astro';
 import SportIcon from './SportIcon.astro';
+import RaceWeek from './RaceWeek.astro';
+import { raceWeek } from '../../lib/race-week.mjs';
+import { racecourseGuides } from '../../lib/racecourse-tips.mjs';
 import { publicMenuFallback, publicNavigation } from '../../lib/menu-tree';
 import { launchHtml } from '../../lib/builder-cleanup.mjs';
 import { removeExPartnerPromotion } from '../../lib/ranked-cards.mjs';
 import { endpoint } from '../../lib/launch-content.mjs';
-import { homeEditorialHtml, columnistCards, launchMenuItems, linksUnderHeading, latestOfferNews } from '../../lib/launch-templates.mjs';
+import { homeEditorialHtml, columnistCards, launchMenuItems, linksUnderHeading } from '../../lib/launch-templates.mjs';
 
 const { record, records, paths, offers, seo } = Astro.props;
 const available = new Set(paths);
@@ -25,7 +28,6 @@ const navigation = publicNavigation(await launchMenuItems(), paths);
 const homeHtml = removeExPartnerPromotion(launchHtml(record.content, endpoint));
 const editorial = homeEditorialHtml({ ...record, content: homeHtml });
 const cards = columnistCards(records);
-const offerNews = latestOfferNews(records, 4);
 const linkIf = (entries) => entries.filter(([, href]) => available.has(href));
 
 const tipLinks = linkIf([
@@ -62,6 +64,9 @@ const fallbackGuides = linkIf([
 ]);
 const reviews = wpReviews.length ? wpReviews : fallbackReviews;
 const guides = wpGuides.length ? wpGuides : fallbackGuides;
+const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(new Date());
+const raceDays = await raceWeek(records, today);
+const courseCount = Object.keys(racecourseGuides()).length;
 ---
 <!doctype html>
 <html lang="en-GB" class="design-refresh">
@@ -115,7 +120,7 @@ const guides = wpGuides.length ? wpGuides : fallbackGuides;
         </div>
       </section>
 
-      <div class="wrap"><OfferNews items={offerNews} /></div>
+      <TopRatedPromo today={today} />
 
       <section class="wrap sb-problem" aria-labelledby="find-title">
         <h2 id="find-title">What you’ll find on EveryTip</h2>
@@ -173,6 +178,8 @@ const guides = wpGuides.length ? wpGuides : fallbackGuides;
         </div>
       </section>
 
+      <RaceWeek days={raceDays} today={today} courseCount={courseCount} />
+
       <div class="wrap">
         {editorial && <section class="home-section home-intro" aria-labelledby="intro-title">
           <h2 id="intro-title">Free Betting Tips Published Every Day On EveryTip</h2>
@@ -225,7 +232,7 @@ const guides = wpGuides.length ? wpGuides : fallbackGuides;
   .sb-proof{display:grid;gap:12px;margin:0;padding:0;list-style:none}
   .sb-proof li{display:grid;padding:16px 18px;border-left:4px solid var(--et-orange);border-radius:10px;background:#fff}
   .sb-proof strong{color:#183f60;font-size:17px}.sb-proof span{color:var(--et-muted);font-size:14px}
-  .sb-final{margin:48px 0 10px;background:linear-gradient(135deg,#183f60,#1c598f);color:#fff}
+  .sb-final{margin:48px 0 0;background:linear-gradient(135deg,#183f60,#1c598f);color:#fff}
   .sb-final-inner{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;padding:40px 0}
   .sb-final h2{margin:0 0 8px;color:#fff;font-size:clamp(24px,3vw,32px)}
   .sb-final p{margin:0;color:#d7e5f1}
