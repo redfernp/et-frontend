@@ -22,7 +22,7 @@ import { courseFixtures } from '../../lib/racecourse-fixtures.mjs';
 import { racecourseFor, filterCourseTable, racecourseHistoryHtml, racecourseGuides, racecourseDirectoryHtml } from '../../lib/racecourse-tips.mjs';
 import LaunchRacecourse from '../../components/launch/LaunchRacecourse.astro';
 import { footballBody } from '../../lib/football-tips.mjs';
-import { overallRecord, hubEnabled, courseFeed, courseFailed, darkHorses, courseTipsHtml, courseHistoryHtml, darkHorsesHtml, replaceTipTable, hubTipPage, datedHeadings } from '../../lib/tissue-hub.mjs';
+import { overallRecord, hubEnabled, courseFeed, courseFailed, darkHorses, courseTipsHtml, courseHistoryHtml, darkHorsesHtml, daySheetIn, topRatedDay, replaceTipTable, hubTipPage, datedHeadings } from '../../lib/tissue-hub.mjs';
 import { competitionFor, filterCompetitionTables } from '../../lib/league-tips.mjs';
 import { launchHtml } from '../../lib/builder-cleanup.mjs';
 import { rebuildRankedCards, fillEmptyLinkCells, responsiveNinjaTables, polishContent, removeExPartnerPromotion, mergeSplitLinks } from '../../lib/ranked-cards.mjs';
@@ -126,7 +126,7 @@ if (courseGuide) Object.assign(seo, { title: courseGuide.seoTitle, description: 
 const hubDarkHorses = record.uri === '/value-bet-tips-dark-horses.html' && hubEnabled ? await darkHorses(15) : null;
 if (hubCourse) body = replaceTipTable(body, courseTipsHtml(hubCourse, racecourse.name));
 else if (racecourse) body = filterCourseTable(body, racecourse);
-if (hubDarkHorses) body = replaceTipTable(body, darkHorsesHtml(hubDarkHorses, londonToday));
+if (hubDarkHorses) body = replaceTipTable(body, darkHorsesHtml(hubDarkHorses, londonToday, daySheetIn(await topRatedDay(londonToday))));
 // Daily Treble, Lucky 15 and Templegate (our Top Rated under Templegate's tips).
 const hubTips = await hubTipPage(record.uri, londonToday);
 if (hubTips) body = replaceTipTable(datedHeadings(body, londonToday), hubTips);

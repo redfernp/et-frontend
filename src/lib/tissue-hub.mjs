@@ -32,6 +32,14 @@ const coursePath = (id) => `/v1/everytip/course/${encodeURIComponent(id)}?limit=
 export const courseFailed = (id) => failed.has(coursePath(id));
 
 export const topRatedDay = (date) => get(`/v1/everytip/top-rated/${date}`);
+/**
+ * True once the race-day sheet for `date` is in. The sheet uploaded the evening before has the
+ * races but no forecast prices, so a day with no picks only means "none today" when prices are there.
+ */
+export function daySheetIn(feed) {
+  const tips = feed?.tips ?? [];
+  return tips.length > 0 && tips.filter((tip) => tip.forecast).length * 2 >= tips.length;
+}
 export const darkHorses = (days = 15) => get(`/v1/everytip/dark-horses?days=${days}`);
 export const courseFeed = (id) => get(coursePath(id));
 
@@ -113,14 +121,16 @@ export function courseHistoryHtml(feed, courseName, limit = 20) {
 }
 
 /** Dark Horses page: today's picks first, then the last 15 days with results and the record. */
-export function darkHorsesHtml(feed, today) {
+export function darkHorsesHtml(feed, today, sheetIn = false) {
   if (!feed) return '';
   const todays = feed.picks.filter((p) => p.date === today);
   const past = feed.picks.filter((p) => p.date < today);
   const map = (p) => ({ ...p, tissue_frac: p.tissue, forecast_frac: p.forecast_sp });
   const now = todays.length
     ? `<h2 class="hub-day">Today’s Dark Horses, ${esc(longDate(today))}</h2>${tipsTable(todays.map(map))}`
-    : `<p class="racecourse-no-racing">Today’s Dark Horses appear here once the day’s tips are published. Here is how our recent picks did.</p>`;
+    : sheetIn
+      ? `<h2 class="hub-day">No Dark Horses today, ${esc(longDate(today))}</h2><p class="racecourse-no-racing">We have been through every race on today’s cards and no horse qualifies as a Dark Horse, so we have no pick today. That happens about one day in seven. For a tip in every race, see our <a href="/daily-top-rated-tips">ET Top Rated</a> page.</p>`
+      : `<p class="racecourse-no-racing">Today’s Dark Horses are not out yet. They appear here each morning once the day’s tips are published, and there are none on days with no racing. Here is how our recent picks did.</p>`;
   const record = feed.record?.selections ? `<p class="hub-record"><strong>Last 15 days:</strong> ${esc(recordLine(feed.record, 'Dark Horses'))}.</p>` : '';
   return `${now}<!--hub-tips-end-->${record}${past.length ? `<h2 class="hub-day">Recent Dark Horses and results</h2>${tipsTable(past.map(map), { showDate: true, showResult: true })}` : ''}`;
 }
@@ -205,7 +215,9 @@ export async function hubTipPage(uri, today) {
   const days = [...feed.picks.filter((pick) => pick.date < today)
     .reduce((map, pick) => map.set(pick.date, [...(map.get(pick.date) ?? []), pick]), new Map())];
   const now = todays.length ? tipsTable(todays) + calculatorHtml(todays, page)
-    : `<p class="racecourse-no-racing">Today’s ${page.bet} appears here once the day’s tips are published. There is no ${page.bet} on days with no racing.</p>`;
+    : daySheetIn(await topRatedDay(today))
+      ? `<h2 class="hub-day">No ${page.bet} today, ${esc(longDate(today))}</h2><p class="racecourse-no-racing">Not enough horses qualify for our ${page.bet} from today’s races, so we have no pick today. For a tip in every race, see our <a href="/daily-top-rated-tips">ET Top Rated</a> page.</p>`
+      : `<p class="racecourse-no-racing">Today’s ${page.bet} is not out yet. It appears here once the day’s tips are published. There is no ${page.bet} on days with no racing.</p>`;
   if (!days.length) return `${now}<!--hub-tips-end-->`;
   const past = days.map(([date, picks]) => {
     const won = picks.filter((pick) => pick.won === 'Y').length;
