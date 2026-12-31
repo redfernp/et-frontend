@@ -29,7 +29,7 @@ import { launchHtml } from '../../lib/builder-cleanup.mjs';
 import { rebuildRankedCards, fillEmptyLinkCells, responsiveNinjaTables, polishContent, removeExPartnerPromotion, mergeSplitLinks } from '../../lib/ranked-cards.mjs';
 import LaunchAuthorProfile from '../../components/launch/LaunchAuthorProfile.astro';
 import { columnistKeyForUri, legacyColumnistPortraitPaths } from '../../lib/columnist-profiles.mjs';
-import { schemaFor, authorFor, socialFor, titleFor, bookmakerReviews, canonicalFor, articleCategory, columnistArchives, launchColumnists, isGuide, withHeadingIds } from '../../lib/launch-templates.mjs';
+import { schemaFor, authorFor, socialFor, titleFor, bookmakerReviews, archiveIntros, canonicalFor, articleCategory, columnistArchives, launchColumnists, isGuide, withHeadingIds } from '../../lib/launch-templates.mjs';
 
 export async function getStaticPaths() {
   const records = await launchContent();
@@ -223,6 +223,7 @@ guide ? <BaseLayout title={record.title} wide={true} publicPage={true} seo={seo}
     {record.kind === 'posts' && !bridge && <GoogleFavourite />}
     {body && <div class="exact-preview-body cms-content" set:html={body} />}
     {postLadder && <div class="cms-content" set:html={postLadder} />}
+    {record.page === 1 && archiveIntros[record.archiveBase] && <div class="exact-preview-body cms-content" set:html={archiveIntros[record.archiveBase]} />}
     {record.posts?.length > 0 && <>
       <ol class="archive-posts">
         {record.posts.map(post => <li><a href={post.uri} set:html={post.title} /><time datetime={post.date}>{formatDate(post.date.slice(0, 10))}</time></li>)}

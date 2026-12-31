@@ -209,6 +209,12 @@ export function linksUnderHeading(html, heading) {
 // Bookmaker reviews that use the approved review design (Bet365 has its own template).
 // partner matches an entry in src/data/offers.json where EveryTip has a live offer; rating is
 // our score for reviews whose text carries none.
+// Opening copy for list pages that need more than a list of links.
+export const archiveIntros = {
+  '/betfair-profits': `<p>New to the Betfair exchange? These guides explain how back and lay bets work, how to lay a horse to lose, how back to lay works, and what to expect if you try trading with a small bankroll. We also review Inform Racing, a form tool for picking your own bets.</p>
+<p>No system guarantees a profit, and most people who try trading do not make consistent money from it. Start small and only use money you can afford to lose. For the site itself, read our <a href="/betfair-exchange-review.html">Betfair Exchange review</a> or our <a href="/betfair-sportsbook-review">Betfair Sportsbook review</a>.</p>`,
+};
+
 export const bookmakerReviews = {
   '/betfred-review': { name: 'Betfred', partner: 'betfred' },
   '/quinnbet-review': { name: 'QuinnBet', partner: 'quinnbet' },
@@ -223,7 +229,6 @@ export const bookmakerReviews = {
   '/betfair-sportsbook-review': { name: 'Betfair Sportsbook', partner: null },
   '/william-hill-review': { name: 'William Hill', partner: null },
   '/888sport-review': { name: '888sport', partner: null },
-  '/mansionbet-review': { name: 'MansionBet', partner: null },
   '/paddy-power-review.html': { name: 'Paddy Power', partner: null },
   '/star-sports-bet-review.html': { name: 'Star Sports', partner: null },
   '/mr-play-sports-review.html': { name: 'mr.play Sports', partner: null },
