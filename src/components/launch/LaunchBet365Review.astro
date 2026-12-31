@@ -18,6 +18,28 @@ const review = { ...parsed, methodHtml: clean(parsed.methodHtml), prosHtml: clea
 // The welcome offer and its terms are the review's own #Ad copy in WordPress.
 const terms = plainTitle((record.content.match(/<p[^>]*>(?:(?!<\/p>)[\s\S])*?#Ad[\s\S]*?<\/p>/) ?? [''])[0]);
 const headline = plainTitle((record.content.match(/<h2[^>]*>((?:(?!<\/h2>)[\s\S])*?Free Bets(?:(?!<\/h2>)[\s\S])*?)<\/h2>/) ?? ['', 'Bet £10, Get £30 in Free Bets'])[1]);
+// Supporting guides, grouped by what the reader is trying to do.
+const guideGroups = [
+  { title: 'Betting with Bet365', links: [
+    ['/bet365-how-to-bet', 'How to place a bet on Bet365'],
+    ['/how-does-bet365-bet-builder-work', 'How the Bet365 Bet Builder works'],
+    ['/bet365-lucky-15-betting-guide', 'Bet365 Lucky 15 guide and bonus'],
+    ['/bet365-best-odds-guaranteed', 'Bet365 Best Odds Guaranteed'],
+    ['/bet365-cash-out-feature-explained', 'Bet365 Cash Out explained'],
+  ] },
+  { title: 'Free games and giveaways', links: [
+    ['/bet365-6-scores-challenge', 'Bet365 6 Scores Challenge'],
+    ['/bet365-6-horses-challenge.html', 'Bet365 6 Horses Challenge'],
+    ['/bet365-ucl-ticket-giveaway.html', 'Bet365 Champions League ticket giveaway'],
+  ] },
+  { title: 'Your account and the company', links: [
+    ['/bet365-maximum-bet-limit.html', 'Bet365 maximum bet and payout limits'],
+    ['/can-bet365-cancel-a-withdrawal', 'Can Bet365 cancel a withdrawal?'],
+    ['/which-countries-is-bet365-available', 'Which countries is Bet365 available in?'],
+    ['/is-bet365-legal-in-india.html', 'Is Bet365 legal in India?'],
+    ['/who-does-bet365-sponsor', 'Who does Bet365 sponsor?'],
+  ] },
+];
 const otherOffers = removeExPartnerPromotion(launchHtml(contentFromHeading(record.content, /^Other current bookmaker offers/i), endpoint));
 const updated = new Date(record.modified).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
@@ -40,13 +62,16 @@ const updated = new Date(record.modified).toLocaleDateString('en-GB', { day: 'nu
       </aside>}
     </header>
 
-    <nav class="jump" aria-label="In this review"><strong>In this review</strong><a href="#review-method">How Seymour tested</a><a href="#review-pros-cons">Pros &amp; cons</a><a href="#review-assessment">Full assessment</a><a href="#review-verdict">Final verdict</a></nav>
+    <nav class="jump" aria-label="In this review"><strong>In this review</strong><a href="#review-method">How Seymour tested</a><a href="#review-pros-cons">Pros &amp; cons</a><a href="#review-assessment">Full assessment</a><a href="#review-verdict">Final verdict</a><a href="#review-guides">More Bet365 guides</a></nav>
     <section class="method" id="review-method"><p class="eyebrow">First-hand testing</p><h2>How Seymour tested Bet365</h2><div class="editorial" set:html={review.methodHtml} /></section>
     <section class="pros-cons" id="review-pros-cons"><div><p class="eyebrow">From Seymour’s review</p><h2>What he liked</h2><div class="editorial" set:html={review.prosHtml} /></div><div><p class="eyebrow">What to weigh up</p><h2>Where it fell short</h2><div class="editorial" set:html={review.consHtml} /></div></section>
     <section class="assessment" id="review-assessment"><div class="section-intro"><p class="eyebrow">The full editorial assessment</p><h2>Seymour’s review in detail</h2></div>
       {review.sections.map((section) => <section class="review-section" id={`review-area-${section.number}`}><div class="section-heading"><span>{String(section.number).padStart(2, '0')}</span><h3>{section.title}</h3></div><div class="editorial" set:html={section.html} /></section>)}
     </section>
     <section class="verdict" id="review-verdict"><p class="eyebrow">Seymour Biz’s final verdict</p><h2>What the testing revealed</h2><div class="editorial" set:html={review.verdictHtml} /></section>
+    <section class="guides" id="review-guides"><p class="eyebrow">Read next</p><h2>More Bet365 guides</h2><div class="guide-groups">
+      {guideGroups.map((group) => <div><h3>{group.title}</h3><ul>{group.links.map(([href, label]) => <li><a href={href}>{label}</a></li>)}</ul></div>)}
+    </div></section>
     <section class="other-offers cms-content" set:html={otherOffers} />
     <footer class="disclosure"><p><strong>Affiliate disclosure.</strong> EveryTip may earn a commission from bookmaker links.</p><p><strong>Safer gambling.</strong> 18+ only. Please gamble responsibly. <a href="/safer-gambling">Find support and safer-gambling information</a>.</p></footer>
   </article>
@@ -62,4 +87,6 @@ const updated = new Date(record.modified).toLocaleDateString('en-GB', { day: 'nu
   .cms-content :global(.offer-bookmaker){font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#a74a04;margin:0}
   .cms-content :global(.offer-slot a){display:inline-block;padding:10px 16px;border-radius:4px;background:var(--et-commercial);color:#fff;font-weight:900;text-decoration:none}
   .hero-solo{grid-template-columns:1fr}
+  .guides{margin:36px 0}.guides h2{margin:0 0 18px;font-size:clamp(1.6rem,3vw,2.3rem)}.guide-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.guide-groups>div{padding:22px;background:#f3f7f9;border:1px solid #ccdde6;border-radius:8px}.guides h3{margin:0 0 8px;font-size:1.1rem}.guides ul{list-style:none;margin:0;padding:0}.guides a{display:block;padding:8px 0;line-height:1.4;color:#144e7b;font-weight:700}
+  @media(max-width:760px){.guide-groups{grid-template-columns:1fr}}
 </style>
