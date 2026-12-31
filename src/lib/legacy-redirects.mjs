@@ -18,6 +18,7 @@ export const verifiedLegacyRedirects = new Map([
   ['/bet365-tournament-challenge-win-up-to-250000-during-the-world-cup.html', '/bet365-review'],
   ['/bet365-pays-out-30m-on-sub-on-play-on-offer.html', '/bet365-review'],
   ['/bet365-world-cup-offer', '/bet365-review'],
+  ['/bet365-bonus-code', '/bet365-review'],
   ['/football-world-cup-offer', '/bet365-review'],
   ['/qf-value-tips-review.html', '/free-horse-racing-tips'],
   ['/betting-gods-review.html', '/free-horse-racing-tips'],
