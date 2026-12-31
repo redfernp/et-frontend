@@ -35,6 +35,11 @@ export async function proxyWordPress(request, env, fetchOrigin = fetch) {
   const result = new Response(response.body, response);
   // Do not cache authenticated API/editor responses, or follow redirects carrying credentials.
   result.headers.set('cache-control', 'private, no-store');
+  // Uploaded images and fonts are public files: let browsers keep them for a week.
+  if (['GET', 'HEAD'].includes(request.method) && [200, 206, 304].includes(response.status) &&
+    /^\/wp-content\/uploads\/.+\.(?:jpe?g|png|gif|webp|avif|svg|ico|woff2?)$/i.test(incoming.pathname)) {
+    result.headers.set('cache-control', 'public, max-age=604800');
+  }
   const location = result.headers.get('location');
   if (location) {
     const target = new URL(location, upstream);

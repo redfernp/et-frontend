@@ -11,6 +11,8 @@
 .featured-offer-logo.logo-on-light { background: #fff; border-radius: 4px; }
 .featured-offer-logo img { display: block; width: auto; max-width: 150px; height: auto; max-height: 40px; object-fit: contain; }
 .featured-offer-block h3 { margin: 11px 0 7px; color: #fff; font-size: 18px; line-height: 1.2; }
+.featured-offer-block.on-light-brand, .featured-offer-block.on-light-brand h3, .featured-offer-block.on-light-brand .featured-offer-terms { color: #14202b; }
+.on-light-brand .featured-offer-rank { border-color: #14202b; }
 .featured-offer-terms { margin: 0 0 13px; font-size: 12px; line-height: 1.48; color: #f5f7fa; }
 .featured-offer-cta { display: inline-block; min-width: 145px; padding: 9px 15px; border: 1px solid #a83e00; border-radius: 3px; background: var(--et-commercial); color: #fff; font-size: 14px; font-weight: 700; cursor: not-allowed; }
 .featured-offers-foot { margin: 11px 0 0; color: var(--et-muted); font-size: 11px; text-align: center; }

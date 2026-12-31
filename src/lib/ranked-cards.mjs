@@ -77,11 +77,11 @@ function buildCard(logo, members, rank) {
   const rawName = clean(logo.image.attribs.alt ?? '').replace(/[-_ ]?\d+x\d+.*$/i, '').replace(/\.(png|jpe?g|webp)$/i, '').replace(/[-_]?logo.*$/i, '');
   const name = rawName.replace(/[-_]+/g, ' ').replace(/\b\w/g, (letter) => letter.toUpperCase());
   return `<div class="rank-card${statsOnly ? ' stats-card' : ''}">
-  ${rank ? `<span class="rank-number" aria-label="Rank ${rank}">${rank}</span>` : ''}
+  ${rank ? `<span class="rank-number"><span class="vh">Rank </span>${rank}</span>` : ''}
   <div class="rank-logo" style="background:${brandOf(logo.link?.attribs.href ?? cta?.href)}">${logoHtml}</div>
   <div class="rank-body">
     ${headline ? `<h3>${escape(headline)}</h3>` : name && !statsOnly ? `<h3>${escape(name)}</h3>` : ''}
-    ${stars || review ? `<p class="rank-meta">${stars ? `<span class="rank-stars" aria-label="${stars} out of 5">${'★'.repeat(Math.min(stars, 5))}</span>` : ''}${review ? `<a href="${escape(review.href)}">${escape(review.label)}</a>` : ''}</p>` : ''}
+    ${stars || review ? `<p class="rank-meta">${stars ? `<span class="rank-stars" role="img" aria-label="${stars} out of 5">${'★'.repeat(Math.min(stars, 5))}</span>` : ''}${review ? `<a href="${escape(review.href)}">${escape(review.label)}</a>` : ''}</p>` : ''}
     ${facts.length && !statsOnly ? `<ul class="rank-facts">${facts.map((fact) => `<li>${escape(fact)}</li>`).join('')}</ul>` : ''}
     ${pairs.length ? `<dl class="rank-specs">${pairs.map(([label, value]) => `<div><dt>${escape(label)}</dt><dd>${escape(value)}</dd></div>`).join('')}</dl>` : ''}
     ${terms ? `<p class="rank-terms">${escape(terms)}</p>` : ''}

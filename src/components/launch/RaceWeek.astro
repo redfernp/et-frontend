@@ -69,7 +69,7 @@ const data = JSON.stringify({ races, courses, shown: DAYS_SHOWN }).replace(/</g,
                   <span><i class={`rw-kind rw-${kindClass(m.kind)}`}>{m.kind}</i>{m.going && ` ${m.going}`}</span>
                   {m.record && <span class="rw-record"><b>{m.record.won}%</b> of {m.record.tips} tips won here</span>}
                 </div>
-                <ol class="rw-times" aria-label={`${m.name} race times`}>
+                <ol class="rw-times" tabindex="0" aria-label={`${m.name} race times`}>
                   {day.axis.hours.map((hour) => <li class="rw-line" style={`left:${hour.at}%`} aria-hidden="true" />)}
                   {timeRows(m.races, day.axis).map((race) => <li class:list={['rw-time', { 'is-low': race.low }]} style={`left:${race.at}%`} data-time={race.time}><time datetime={race.time}>{race.time}</time></li>)}
                 </ol>

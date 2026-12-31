@@ -34,7 +34,7 @@ const ladder = renderTopOffers('[everytip_top_offers count="3"]').replace(/<h2>T
       <dl class="xp-stats">
         <div><dt>Races with extra places</dt><dd>{races.length}</dd></div>
         <div><dt>Meetings</dt><dd>{meetings.length}</dd></div>
-        {best && <div class="xp-stat-best"><dt>Most places today</dt><dd>{best.places} places</dd><span>{best.race.time} {best.race.course} · {best.brand.name}</span></div>}
+        {best && <div class="xp-stat-best"><dt>Most places today</dt><dd>{best.places} places</dd><dd class="xp-stat-note">{best.race.time} {best.race.course} · {best.brand.name}</dd></div>}
       </dl>
     </header>
 
@@ -193,7 +193,7 @@ const ladder = renderTopOffers('[everytip_top_offers count="3"]').replace(/<h2>T
   .xp-stats dd{margin:2px 0 0;font-size:28px;font-weight:800;color:var(--et-navy);font-variant-numeric:tabular-nums;line-height:1.1}
   .xp-stat-best{background:#fff6ec}
   .xp-stat-best dd{color:var(--et-orange-ink)}
-  .xp-stat-best span{display:block;font-size:12px;color:#6b5a48;font-weight:700}
+  .xp-stat-best .xp-stat-note{margin:0;font-size:12px;color:#6b5a48;font-weight:700;line-height:1.55}
 
   .xp-board-wrap{background:#fff;border:1px solid var(--et-stroke);border-top:4px solid var(--et-orange);box-shadow:0 1px 3px #152c3e10}
   .xp-board-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px 10px}
@@ -213,13 +213,13 @@ const ladder = renderTopOffers('[everytip_top_offers count="3"]').replace(/<h2>T
   .xp-race[hidden]{display:none}
   .xp-time{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
   .xp-time time{padding:5px 9px;background:var(--et-navy);color:#fff;font-weight:800;font-size:17px;font-variant-numeric:tabular-nums;letter-spacing:.02em}
-  .xp-status{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#7b8b98}
-  .xp-next .xp-time time{background:var(--et-orange)}
+  .xp-status{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:#5b6b78}
+  .xp-next .xp-time time{background:var(--et-commercial)}
   .xp-next .xp-status{color:var(--et-orange-ink)}
-  .xp-off{opacity:.55}
-  .xp-off .xp-time time{background:#8496a6}
+  .xp-off{background:#f4f6f8}
+  .xp-off .xp-time time{background:#5c6f7e}
   .xp-course strong{display:block;font-size:17px;color:var(--et-navy)}
-  .xp-course small{font-size:12px;color:#7b8b98}
+  .xp-course small{font-size:12px;color:#5b6b78}
   .xp-offers{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
   .xp-offers li{--brand:#256dae;transition:opacity .15s}
   .xp-offers li.xp-dim{opacity:.3}
@@ -229,7 +229,7 @@ const ladder = renderTopOffers('[everytip_top_offers count="3"]').replace(/<h2>T
   .xp-logo img{height:20px;width:auto;max-width:76px;object-fit:contain}
   .xp-terms{display:flex;align-items:center;gap:5px;padding:5px 10px;font-size:14px;white-space:nowrap}
   .xp-terms b{color:var(--et-navy);font-size:15px}
-  .xp-most{position:absolute;top:-1px;right:-1px;padding:1px 6px;background:var(--et-orange);color:#fff;font-size:9.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;border-bottom-left-radius:4px}
+  .xp-most{position:absolute;top:-1px;right:-1px;padding:1px 6px;background:var(--et-commercial);color:#fff;font-size:9.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;border-bottom-left-radius:4px}
   .xp-offers a:has(.xp-most) .xp-terms{padding-right:10px;padding-top:12px}
   .xp-none{margin:0;padding:18px;color:#45576a}
   .xp-small-print{padding:12px 18px;background:#f6f8fa;border-top:1px solid var(--et-stroke);font-size:12.5px;color:#4a5a68}

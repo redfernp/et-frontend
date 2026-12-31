@@ -74,12 +74,12 @@
 /* Ninja tips tables, matching the live site: blue inverted table, striped rows, white text.
    Columns hide by the width of the article column (FooTable breakpoints), not the window. */
 .cms-content { container-type: inline-size; }
-.cms-content table.nt-responsive { display: table; width: 100%; border-collapse: separate; border-spacing: 0; overflow: hidden; border-radius: 5px; background: #2987ce; color: #fff; font-size: 14px; margin: 12px 0 24px; }
+.cms-content table.nt-responsive { display: table; width: 100%; border-collapse: separate; border-spacing: 0; overflow: hidden; border-radius: 5px; background: #1f6aa8; color: #fff; font-size: 14px; margin: 12px 0 24px; }
 .cms-content table.nt-responsive th { background: #17476c; color: #fff; font-weight: 700; text-align: left; padding: 9px 10px; border: 0; }
 .cms-content table.nt-responsive td { padding: 7px 10px; border: 0; color: #fff; background: transparent; vertical-align: middle; }
 .cms-content table.nt-responsive tbody tr:nth-child(even) td { background: rgba(255, 255, 255, .07) !important; }
 .cms-content table.nt-responsive tbody tr:nth-child(odd) td { background: transparent !important; }
-.cms-content table.nt-responsive tbody tr:hover td { background: rgba(255, 255, 255, .12); }
+.cms-content table.nt-responsive tbody tr:hover td { background: rgba(0, 0, 0, .14); }
 .cms-content table.nt-responsive td:first-child, .cms-content table.nt-responsive th:first-child { white-space: normal; }
 .cms-content table.nt-responsive a { color: #fff; text-decoration-color: #ffffff99; }
 @container (max-width: 480px) { .cms-content .nt-responsive .nt-col.xs { display: none; } }
@@ -93,7 +93,7 @@
 .cms-content .nt-detail dt { font-weight: 800; }
 .cms-content .nt-detail dd { margin: 0; }
 .cms-content table.nt-responsive tbody tr { background: transparent !important; }
-.cms-content table.nt-responsive tbody tr:not(.nt-detail):hover td { background: rgba(255, 255, 255, .14) !important; }
+.cms-content table.nt-responsive tbody tr:not(.nt-detail):hover td { background: rgba(0, 0, 0, .16) !important; }
 .cms-content table.nt-responsive td, .cms-content table.nt-responsive th { overflow-wrap: normal; word-break: normal; }
 @container (max-width: 480px) { .cms-content table.nt-responsive { font-size: 13px; } .cms-content table.nt-responsive :is(td, th) { padding: 7px 6px; } }
 .cms-content table.nt-responsive { min-width: 0 !important; }
@@ -104,7 +104,7 @@ html .page-shell:not(.with-sidebar) .cms-content p, html .page-shell:not(.with-s
 .guide-body .rank-card { max-width: none; }
 
 /* Tip-table filters (Date / Country / League), styled like the live site. */
-.cms-content .nt-filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px 14px; margin: 12px 0 0; padding: 14px; border: 1px solid #2987ce; border-bottom: 0; border-radius: 5px 5px 0 0; background: #fff; }
+.cms-content .nt-filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px 14px; margin: 12px 0 0; padding: 14px; border: 1px solid #1f6aa8; border-bottom: 0; border-radius: 5px 5px 0 0; background: #fff; }
 .cms-content .nt-filters label { display: grid; gap: 4px; }
 .cms-content .nt-filters span { color: #1e73be; font-weight: 700; font-size: 14px; }
 .cms-content .nt-filters select { width: 100%; padding: 8px 10px; border: 1px solid #c9d6e0; border-radius: 4px; background: #fff; font: inherit; font-size: 14px; color: #263748; }
@@ -342,3 +342,6 @@ html .page-shell:not(.with-sidebar) .cms-content p, html .page-shell:not(.with-s
   .cms-content .ft .ft-past :is(.ft-match, thead th:nth-child(2)) { padding-left: 10px; }
   .cms-content .ft .ft-table .ft-result strong { display: block; }
 }
+
+/* Images given width/height by scripts/optimise-images.mjs still scale with the page. */
+:where(img[data-sized]) { max-width: 100%; height: auto; }

@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/normalize-html-routes.mjs",
+    "build": "astro build && node scripts/normalize-html-routes.mjs && node scripts/optimise-images.mjs",
     "check": "astro check",
     "test:routes": "node --test tests/legacy-routing.test.mjs",
     "test:noindex": "node --test tests/columnist-noindex-cutoff.test.mjs",

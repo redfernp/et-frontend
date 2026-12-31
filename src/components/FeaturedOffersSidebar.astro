@@ -4,6 +4,8 @@ import { featuredOfferPreview } from '../lib/pilot-data';
 import { capturedOfferPreview } from '../lib/offer-preview-capture.mjs';
 const { offers = null, heading = "Today's top offers" } = Astro.props;
 const live = Array.isArray(offers);
+// White text is unreadable on a light brand colour (e.g. Pricedup's gold), so those cards use dark text.
+const isLight = (hex) => { const [r, g, b] = [1, 3, 5].map((at) => parseInt(hex.slice(at, at + 2), 16)); return (r * 299 + g * 587 + b * 114) / 1000 > 150; };
 const capture = live ? null : await capturedOfferPreview();
 const displayOffers = live ? offers : featuredOfferPreview.map((offer) => ({ ...offer,
   headline: capture?.offers[offer.id]?.headline ?? offer.headline,
@@ -15,9 +17,9 @@ const displayOffers = live ? offers : featuredOfferPreview.map((offer) => ({ ...
   {!live && <p class="featured-offers-intro">The same seven-bookmaker lineup as the homepage ladder. Visual preview only.</p>}
   <ol class="featured-offers-list">
     {displayOffers.map((offer, index) => <li>
-      <article class="featured-offer-block" style={`--offer-brand:${offer.brandColor}`}>
+      <article class:list={['featured-offer-block', { 'on-light-brand': isLight(offer.brandColor) }]} style={`--offer-brand:${offer.brandColor}`}>
         <div class="featured-offer-top">
-          <span class="featured-offer-rank" aria-label={`Rank ${index + 1}`}>{index + 1}</span>
+          <span class="featured-offer-rank"><span class="vh">Rank </span>{index + 1}</span>
           <span class:list={['featured-offer-logo', { 'logo-on-light': offer.logoOnLight }]}>
             <img src={offer.logoUrl} alt={offer.bookmaker} loading="lazy" />
           </span>

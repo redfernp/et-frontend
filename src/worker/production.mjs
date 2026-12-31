@@ -39,8 +39,35 @@ async function wordpressRedirect(request, env, fetchOrigin) {
   return new Response(null, { status: 301, headers: { location: target.href, 'cache-control': 'public, max-age=3600' } });
 }
 
+// http:// visitors go to https:// so search engines see one copy of the site. Let's Encrypt
+// renewal must stay reachable over http, and only the public hostname is redirected.
+export function secureRedirect(request, env) {
+  const url = new URL(request.url);
+  if (url.protocol !== 'http:' || !env.WORDPRESS_CANONICAL_ORIGIN || url.host !== new URL(env.WORDPRESS_CANONICAL_ORIGIN).host) return null;
+  if (url.pathname.startsWith('/.well-known/acme-challenge/')) return null;
+  url.protocol = 'https:';
+  return new Response(null, { status: ['GET', 'HEAD'].includes(request.method) ? 301 : 308, headers: { location: url.href } });
+}
+
+// Security headers. WordPress admin and API responses keep their own framing and content rules.
+export function withSecurityHeaders(response, url) {
+  const secured = new Response(response.body, response);
+  const headers = secured.headers;
+  headers.set('strict-transport-security', 'max-age=15552000');
+  headers.set('x-content-type-options', 'nosniff');
+  if (isWordPressRequest(url)) return secured;
+  headers.set('referrer-policy', 'strict-origin-when-cross-origin');
+  headers.set('permissions-policy', 'camera=(), microphone=(), geolocation=()');
+  headers.set('content-security-policy', "frame-ancestors 'self' https://*.convertbox.com; object-src 'none'; base-uri 'self'; upgrade-insecure-requests");
+  // Build files carry a hash in their name, so a new version always has a new address.
+  if (response.status === 200 && /^\/_(?:astro|img)\//.test(url.pathname)) headers.set('cache-control', 'public, max-age=31536000, immutable');
+  return secured;
+}
+
 export default {
   async fetch(request, env) {
+    const secure = secureRedirect(request, env);
+    if (secure) return secure;
     let response;
     try { response = await serve(request, env); }
     catch { response = new Response('WordPress origin unavailable', { status: 502, headers: { 'cache-control': 'no-store' } }); }
@@ -50,6 +77,6 @@ export default {
       response = new Response(response.body, response);
       response.headers.set('x-robots-tag', 'noindex, nofollow');
     }
-    return response;
+    return withSecurityHeaders(response, new URL(request.url));
   },
 };
