@@ -1,5 +1,6 @@
 import { mkdir, readFile, rename, writeFile } from 'node:fs/promises';
 import { createGraphqlClient } from './graphql-cache.mjs';
+import { applySeoTitles } from './seo-titles.mjs';
 import { launchArchives } from './launch-archives.mjs';
 import { resolveLaunchOffers } from './launch-offers.mjs';
 import { readPartnerDrafts } from './partner-drafts.mjs';
@@ -30,6 +31,7 @@ export function launchContent() {
     records.push(...archives.records);
     records.push(...guideOnlyRacecourseRecords(records));
     rememberCourseUris(records);
+    applySeoTitles(records);
     // Output-only receipt for launch gates, never a build input or fallback.
     await mkdir('outputs', { recursive: true });
     await writeFile('outputs/launch-source.json', JSON.stringify({ endpoint, fetchedAt: new Date().toISOString(),
