@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile, rename } from 'node:fs/promises';
 import { parseDocument } from 'htmlparser2';
+import { verifiedLegacyRedirects } from './legacy-redirects.mjs';
 // Archive membership comes from the same resumable staging GraphQL client.
 export async function archiveMembership(query) {
   const members = [];
@@ -80,8 +81,10 @@ export async function launchArchives(records, {query, endpoint, fresh=false, rec
   const {allSettings:settings} = await query('{allSettings{readingSettingsPageForPosts readingSettingsPostsPerPage}}');
   const members = await archiveMembership(query);
   const byId = new Map(members.map(p=>[p.databaseId,p]));
-  const posts = records.filter(r=>r.kind==='posts').map(({databaseId,uri,title,date})=>({databaseId,uri,title,date}));
-  if (posts.some(p=>!byId.has(p.databaseId)) || posts.length!==members.length) throw new Error('Archive membership differs from post inventory');
+  const inventory = records.filter(r=>r.kind==='posts').map(({databaseId,uri,title,date})=>({databaseId,uri,title,date}));
+  if (inventory.some(p=>!byId.has(p.databaseId)) || inventory.length!==members.length) throw new Error('Archive membership differs from post inventory');
+  // A post whose address redirects is still published in WordPress, but lists must not link to it.
+  const posts = inventory.filter(post=>!verifiedLegacyRedirects.has(post.uri));
   const archives=[];
   for (const kind of ['categories','tags','users']) {
     let after=null; const cursors=new Set();
