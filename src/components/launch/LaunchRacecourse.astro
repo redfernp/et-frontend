@@ -9,7 +9,7 @@ import { renderTopOffers } from '../../lib/launch-offers.mjs';
 import { tipsTable, recordLine } from '../../lib/tissue-hub.mjs';
 import { people } from '../../lib/site-identity.mjs';
 
-const { record, paths, offers, seo, guide, feed, feedFailed = false, overall, today } = Astro.props;
+const { record, paths, offers, seo, guide, nearby = [], feed, feedFailed = false, overall, today } = Astro.props;
 const name = guide.name;
 const longDate = (date) => new Date(`${date}T12:00:00Z`).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const shortDate = (date) => new Date(`${date}T12:00:00Z`).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
@@ -38,6 +38,7 @@ const updated = guide.updated ? new Date(`${guide.updated}T12:00:00Z`).toLocaleD
 const toc = [
   ['tips', `${name} tips today`], ['record', 'Our record'], ['betting', `Betting at ${name}`],
   ['going', `Going to ${name}`], ['home', 'Watching from home'], ['fixtures', 'Fixtures'],
+  ...(nearby.length ? [['nearby', 'Nearby courses']] : []),
 ];
 ---
 <BaseLayout title={record.title} wide={true} publicPage={true} seo={seo} verifiedPublicPaths={paths} offers={offers}>
@@ -134,6 +135,17 @@ const toc = [
       {guide.fixturesSource && <p class="course-source">Fixtures from <a href={guide.fixturesSource} rel="nofollow">{guide.fixturesLabel ?? `the official ${name} website`}</a>. Always check the course website before you travel.</p>}
     </section>
 
+    {nearby.length > 0 && <section id="nearby" class="cms-content course-section">
+      <h2>Racecourses near {name}</h2>
+      <p>The closest courses to {name}, each with our tips for every race, our results there and a course guide. Distances are in a straight line.</p>
+      <ul class="course-nearby">{nearby.map((course) => <li>
+        <a href={course.uri}>{course.name} tips</a>
+        <span>{course.miles} {course.miles === 1 ? 'mile' : 'miles'} away{course.direction && ` · ${course.direction}`}</span>
+        {course.next && <span>{course.next === today ? 'Racing today' : `Next meeting: ${shortDate(course.next)}`}</span>}
+      </li>)}</ul>
+      <p class="course-more">See all our <a href="/racecourses">racecourse pages</a>.</p>
+    </section>}
+
     <section class="cms-content course-section course-about">
       <h2>About our {name} tips</h2>
       <p>Every morning our ratings score each runner on recent form, connections and how well it suits the race conditions. The highest-rated horse in each race is our Top Rated tip, and we turn the ratings into our own price. Every tip stays on this page with its result, so you can judge us on the record.</p>
@@ -173,6 +185,10 @@ const toc = [
   .course-leaders caption{text-align:left;font-weight:800;color:#183f5f;padding:0 0 6px}
   .course-impress{margin:24px 0;padding:16px 20px;border-left:4px solid var(--et-orange);background:#fff4e9;border-radius:8px}
   .course-impress h3{margin-top:0}
+  .cms-content .course-nearby{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 16px;padding:0;list-style:none}
+  .cms-content .course-nearby li{margin:0;padding:12px 14px;border:1px solid var(--et-stroke);border-radius:8px}
+  .course-nearby a{font-weight:800}
+  .course-nearby span{display:block;font-size:13px;color:var(--et-muted)}
   .course-source{font-size:13px;color:var(--et-muted)}
-  @media(max-width:760px){.course-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.course-facts{grid-template-columns:1fr 1fr}.course-leaders{grid-template-columns:minmax(0,1fr)}}
+  @media(max-width:760px){.course-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.course-facts,.cms-content .course-nearby{grid-template-columns:1fr 1fr}.course-leaders{grid-template-columns:minmax(0,1fr)}}
 </style>

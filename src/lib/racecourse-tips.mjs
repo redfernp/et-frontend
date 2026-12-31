@@ -40,6 +40,14 @@ export function racecourseFor(record) {
   return { slug, id: courseIds[slug] ?? slug, name: slug.replace(/(^|-)([a-z])/g, (_, dash, letter) => `${dash ? ' ' : ''}${letter.toUpperCase()}`) };
 }
 
+// Course pages by tracker course id, set once the site's records are loaded, so the tips tables can
+// link each course to its page. A course with no page (or no records loaded) stays plain text.
+let courseUris = new Map();
+export function rememberCourseUris(records) {
+  courseUris = new Map(records.map((record) => [racecourseFor(record)?.id, record.uri]).filter(([id]) => id && racecourseGuides()[id]));
+}
+export const courseUri = (id) => courseUris.get(id) ?? null;
+
 // The daily tips table lists every course; keep this course's rows. On a day with no racing
 // here the table is replaced by a short note.
 export function filterCourseTable(html, course) {

@@ -19,7 +19,8 @@ import { launchOfferLineup, renderTopOffers, bridgeOfferFor, renderBridgeOffer }
 import top3AfterIntro from '../../data/top3-after-intro.json';
 import top3UnderTips from '../../data/top3-under-tips.json';
 import { courseFixtures } from '../../lib/racecourse-fixtures.mjs';
-import { racecourseFor, filterCourseTable, racecourseHistoryHtml, racecourseGuides, racecourseDirectoryHtml } from '../../lib/racecourse-tips.mjs';
+import { racecourseFor, filterCourseTable, racecourseHistoryHtml, racecourseGuides, racecourseDirectoryHtml, courseUri } from '../../lib/racecourse-tips.mjs';
+import { nearbyCourses } from '../../lib/nearby-courses.mjs';
 import LaunchRacecourse from '../../components/launch/LaunchRacecourse.astro';
 import { footballBody } from '../../lib/football-tips.mjs';
 import { overallRecord, hubEnabled, courseFeed, courseFailed, darkHorses, courseTipsHtml, courseHistoryHtml, darkHorsesHtml, daySheetIn, topRatedDay, replaceTipTable, hubTipPage, datedHeadings } from '../../lib/tissue-hub.mjs';
@@ -121,6 +122,13 @@ if (courseGuide) {
   const { fixtures, source } = courseFixtures(racecourse.id, courseGuide.fixtures);
   Object.assign(courseGuide, { fixtures }, source ? { fixturesSource: source.url, fixturesLabel: source.label } : {});
 }
+// The closest other courses, each with its own next meeting.
+const nearby = courseGuide ? (nearbyCourses(Object.keys(racecourseGuides())).get(racecourse.id) ?? []).filter(({ id }) => courseUri(id)).map(({ id, miles }) => {
+  const near = racecourseGuides()[id];
+  const direction = near.trackFacts?.find(([label]) => label === 'Direction')?.[1] ?? '';
+  return { name: near.name, uri: courseUri(id), miles, direction: /^(left|right)-handed$/i.test(direction) ? direction : '',
+    next: courseFixtures(id, near.fixtures).fixtures.find((fixture) => fixture.date >= londonToday)?.date ?? null };
+}) : [];
 const hubOverall = courseGuide ? await overallRecord() : null;
 if (courseGuide) Object.assign(seo, { title: courseGuide.seoTitle, description: courseGuide.seoDescription });
 const hubDarkHorses = record.uri === '/value-bet-tips-dark-horses.html' && hubEnabled ? await darkHorses(15) : null;
@@ -165,7 +173,7 @@ const published = record.date?.slice(0, 10);
 const modified = record.modified?.slice(0, 10);
 const formatDate = (value) => value ? new Date(`${value}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
 ---
-{courseGuide ? <LaunchRacecourse record={record} paths={paths} offers={offers} seo={seo} guide={courseGuide} feed={hubCourse} feedFailed={courseFailed(racecourse.id)} overall={hubOverall} today={londonToday} /> :
+{courseGuide ? <LaunchRacecourse record={record} paths={paths} offers={offers} seo={seo} guide={courseGuide} nearby={nearby} feed={hubCourse} feedFailed={courseFailed(racecourse.id)} overall={hubOverall} today={londonToday} /> :
  isHome ? <LaunchHome record={record} records={records} paths={paths} offers={offers} seo={seo} /> :
  record.uri === '/bookie-free-bets-bonus-offers' ? <LaunchFreeBets record={record} paths={paths} offers={offers} seo={seo} /> :
  authorPage ? <LaunchAuthorProfile record={record} paths={paths} offers={offers} seo={seo} person={authorPerson} /> :

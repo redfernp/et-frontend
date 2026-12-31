@@ -1,5 +1,6 @@
 import { parseDocument, DomUtils } from 'htmlparser2';
 import { render } from 'dom-serializer';
+import { courseUri } from './racecourse-tips.mjs';
 
 // Tissue Hub (hub.oddstips.co.uk): EveryTip's own horse racing tips, read at build time.
 // EveryTip only ever gets the top-rated horse per race, the Dark Horses and racecourse records,
@@ -70,6 +71,11 @@ export const RACE_TYPES = { HDL: 'Hurdle', CHS: 'Chase', NHF: 'Bumper', FLT: 'Fl
 export const raceClass = (tip) => (tip.class ? String(tip.class) : 'none');
 const raceWords = (t) => [RACE_TYPES[t.type]?.replace(/ \(.*/, ''), t.class && `Class ${t.class}`, Number(t.handicap) === 1 && 'handicap'].filter(Boolean).join(', ');
 
+const courseCell = (tip) => {
+  const name = esc((tip.course ?? '').replace(/ \(AW\)$/, '')), uri = courseUri(tip.course_id);
+  return uri ? `<a href="${esc(uri)}">${name}</a>` : name;
+};
+
 /** Never show the official race name anywhere on the site: we have no rights to use it.
  * Tips as one compact table, a line per tip, ordered by racecourse then time (newest day first when dated). Results are for past days only. */
 export function tipsTable(tips, { showCourse = true, showDate = false, showResult = false, showRace = false } = {}) {
@@ -78,7 +84,7 @@ export function tipsTable(tips, { showCourse = true, showDate = false, showResul
     || (a.course ?? '').localeCompare(b.course ?? '') || a.time.localeCompare(b.time));
   const rows = ordered.map((t) => `<tr${t.won === 'Y' ? ' class="hub-row-won"' : ''}${showRace ? ` data-course="${esc(t.course_id)}" data-type="${esc(t.type)}" data-handicap="${Number(t.handicap) === 1 ? 1 : 0}" data-class="${esc(raceClass(t))}"${showResult && t.won ? ` data-won="${t.won}" data-placed="${t.placed}"` : ''}` : ''}>${[
     showDate && `<td class="hub-date">${esc(new Date(`${t.date}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' }))}</td>`,
-    showCourse && `<td>${esc((t.course ?? '').replace(/ \(AW\)$/, ''))}</td>`,
+    showCourse && `<td>${courseCell(t)}</td>`,
     `<td class="hub-time">${esc(t.time)}</td>`,
     `<td class="hub-horse"${showRace ? ` data-race="${esc(raceWords(t))}"` : ''}><strong>${esc(t.horse)}</strong></td>`,
     showRace && `<td class="hub-race">${esc(raceWords(t))}</td>`,

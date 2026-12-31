@@ -4,6 +4,7 @@
 // Name: page "ET Daily Top Rated", one tip "ET Top Rated" (Paul, 26 December 2026).
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { launchContent } from '../../lib/launch-content.mjs';
+import { courseUri } from '../../lib/racecourse-tips.mjs';
 import { launchOfferLineup, renderTopOffers } from '../../lib/launch-offers.mjs';
 import { hubEnabled, topRatedDay, tipsTable, recordLine, RACE_TYPES, raceClass } from '../../lib/tissue-hub.mjs';
 
@@ -28,7 +29,7 @@ for (let i = 1; i <= 7; i++) {
 const week = pastDays.reduce((sum, day) => ({
   selections: sum.selections + day.record.selections, won: sum.won + day.record.won, placed: sum.placed + day.record.placed,
 }), { selections: 0, won: 0, placed: 0 });
-const courses = current ? [...new Set(current.tips.map((tip) => tip.course))] : [];
+const courses = current ? [...new Map(current.tips.map((tip) => [tip.course_id, tip.course]))] : [];
 // Filter choices: today's races first, plus any type or class in the past week's results.
 const everyTip = [...(current?.tips ?? []), ...pastDays.flatMap((day) => day.tips)];
 const values = (pick) => [...new Set(everyTip.map(pick))];
@@ -69,7 +70,7 @@ const seo = {
     <section class="cms-content" aria-labelledby="top-rated-today">
       {current ? <>
         <h2 id="top-rated-today">ET Top Rated tips, {longDate(current.date)}</h2>
-        <p>{current.tips.length} races at {courses.join(', ')}.</p>
+        <p>{current.tips.length} races at {courses.map(([id, name], i) => <>{i ? ', ' : ''}{courseUri(id) ? <a href={courseUri(id)}>{name}</a> : name}</>)}.</p>
         <Fragment set:html={tipsTable(current.tips, { showRace: true })} />
         <p class="tr-none" data-tr-none hidden>No races today match those filters. <button type="button" data-tr-reset>Clear filters</button></p>
       </> : <>
