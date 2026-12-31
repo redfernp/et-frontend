@@ -26,6 +26,12 @@ test('later list pages have their own title and description, and a second run ch
   const once = structuredClone(records); applySeoTitles(records); assert.deepEqual(records, once);
 });
 
+test('the blog list gets a description when it has none', () => {
+  const records = [1, 2].map((page) => ({ uri: page > 1 ? '/blog/page/2' : '/blog', kind: 'archive', page, pageCount: 2, archiveBase: '/blog', seo: { title: 'Reviews', metaDesc: '' } }));
+  applySeoTitles(records);
+  assert.match(records[0].seo.metaDesc, /^Browse every EveryTip post/); assert.match(records[1].seo.metaDesc, /Page 2 of 2\.$/);
+});
+
 test('every racecourse title fits', () => {
   const folder = new URL('../src/data/racecourse-guides/', import.meta.url);
   for (const file of readdirSync(folder)) { const { seoTitle } = JSON.parse(readFileSync(new URL(file, folder))); assert.ok(seoTitle.length <= 60, seoTitle); }
