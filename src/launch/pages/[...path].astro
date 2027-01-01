@@ -24,6 +24,7 @@ import { nearbyCourses } from '../../lib/nearby-courses.mjs';
 import LaunchRacecourse from '../../components/launch/LaunchRacecourse.astro';
 import { footballBody } from '../../lib/football-tips.mjs';
 import { withSignupBox } from '../../lib/signup-box.mjs';
+import { withFreeBetButton } from '../../lib/free-bet-button.mjs';
 import { overallRecord, hubEnabled, courseFeed, courseFailed, darkHorses, courseTipsHtml, courseHistoryHtml, darkHorsesHtml, daySheetIn, topRatedDay, replaceTipTable, hubTipPage, datedHeadings } from '../../lib/tissue-hub.mjs';
 import { competitionFor, filterCompetitionTables } from '../../lib/league-tips.mjs';
 import { launchHtml } from '../../lib/builder-cleanup.mjs';
@@ -169,7 +170,7 @@ if ((tipTableEnd > -1 && body.indexOf('data-ninja_table_instance') > -1) || noRa
 } else if (racecourseHistory && hubEnd < 0) {
   body += racecourseHistory;
 }
-if (!bridge) body = withSignupBox(record.uri, body);
+if (!bridge) body = withSignupBox(record.uri, withFreeBetButton(record.uri, body));
 const hasTipTable = record.kind === 'pages' && /<table/i.test(record.content ?? '');
 const published = record.date?.slice(0, 10);
 const modified = record.modified?.slice(0, 10);
@@ -245,9 +246,12 @@ guide ? <BaseLayout title={record.title} wide={true} publicPage={true} seo={seo}
   </article>
 </BaseLayout>}
 <script>
+  import { trackFreeBetButtons } from '../../lib/free-bet-clicks.mjs';
   // Treble and Lucky 15 calculator, loaded only where there is one.
   const calculators = document.querySelectorAll('form[data-bet-calc]');
   if (calculators.length) import('../../lib/multiple-calculator.mjs').then(({ initMultipleCalculator }) => calculators.forEach(initMultipleCalculator));
+
+  trackFreeBetButtons();
 
   // Daily email box: AWeber takes over on submit, so only the button text and the analytics event happen here.
   for (const form of document.querySelectorAll('form[data-signup-box]')) form.addEventListener('submit', () => {

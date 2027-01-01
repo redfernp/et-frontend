@@ -5,6 +5,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { launchContent } from '../../lib/launch-content.mjs';
 import { courseUri } from '../../lib/racecourse-tips.mjs';
+import { freeBetButtonHtml } from '../../lib/free-bet-button.mjs';
 import { launchOfferLineup, renderTopOffers } from '../../lib/launch-offers.mjs';
 import { hubEnabled, topRatedDay, tipsTable, recordLine, RACE_TYPES, raceClass } from '../../lib/tissue-hub.mjs';
 
@@ -69,6 +70,7 @@ const seo = {
 
     <section class="cms-content" aria-labelledby="top-rated-today">
       {current ? <>
+        <Fragment set:html={freeBetButtonHtml} />
         <h2 id="top-rated-today">ET Top Rated tips, {longDate(current.date)}</h2>
         <p>{current.tips.length} races at {courses.map(([id, name], i) => <>{i ? ', ' : ''}{courseUri(id) ? <a href={courseUri(id)}>{name}</a> : name}</>)}.</p>
         <Fragment set:html={tipsTable(current.tips, { showRace: true })} />
@@ -97,6 +99,10 @@ const seo = {
     </section>
   </div>
 </BaseLayout>
+<script>
+  import { trackFreeBetButtons } from '../../lib/free-bet-clicks.mjs';
+  trackFreeBetButtons();
+</script>
 <script is:inline>
 (() => {
   const form = document.querySelector('[data-tr-filters]');
