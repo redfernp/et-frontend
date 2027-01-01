@@ -1,14 +1,10 @@
 ---
 // Cookie consent (UK GDPR/PECR). Google Tag Manager, and so GA4, loads only after the
 // visitor accepts. Consent Mode v2 defaults are set to denied before anything else runs.
-// Microsoft Clarity (heatmaps and session recordings) also waits for the visitor to accept, and
-// needs its own yes: someone who accepted before Clarity was added ('everytip-consent-clarity'
-// not set) keeps Analytics and is asked once more.
 const { part } = Astro.props as { part: 'head' | 'banner' };
 const gtmId = 'GTM-TJ4SSH4';
-const clarityId = '1027ycgf8t4';
 ---
-{part === 'head' ? <script is:inline define:vars={{ gtmId, clarityId }}>
+{part === 'head' ? <script is:inline define:vars={{ gtmId }}>
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () { window.dataLayer.push(arguments); };
   gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
@@ -23,27 +19,13 @@ const clarityId = '1027ycgf8t4';
     script.src = 'https://www.googletagmanager.com/gtm.js?id=' + gtmId;
     document.head.appendChild(script);
   };
-  window.everytipLoadClarity = function () {
-    if (window.clarity) return;
-    window.clarity = function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
-    window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
-    var script = document.createElement('script');
-    script.async = true;
-    script.src = 'https://www.clarity.ms/tag/' + clarityId;
-    document.head.appendChild(script);
-  };
-  try {
-    if (localStorage.getItem('everytip-consent') === 'granted') {
-      window.everytipLoadTagManager();
-      if (localStorage.getItem('everytip-consent-clarity') === 'granted') window.everytipLoadClarity();
-    }
-  } catch (error) {}
+  try { if (localStorage.getItem('everytip-consent') === 'granted') window.everytipLoadTagManager(); } catch (error) {}
 </script> :
 <div class="cookie-banner" data-cookie-banner role="dialog" aria-live="polite" aria-labelledby="cookie-banner-title" hidden>
   <div class="cookie-banner-inner">
     <div class="cookie-banner-copy">
       <h2 id="cookie-banner-title">Cookies on EveryTip</h2>
-      <p>We use Google Analytics and Microsoft Clarity cookies to see how people use the site, including recordings of clicks and scrolling, so we can improve it. We only set them if you accept. Read our <a href="/privacy-policy">privacy policy</a>.</p>
+      <p>We use analytics cookies to understand how people use the site so we can improve it. We only set them if you accept. Read our <a href="/privacy-policy">privacy policy</a>.</p>
     </div>
     <div class="cookie-banner-actions">
       <button type="button" data-cookie-choice="denied">Reject all</button>
@@ -55,20 +37,17 @@ const clarityId = '1027ycgf8t4';
   (function () {
     var banner = document.querySelector('[data-cookie-banner]');
     var stored = null;
-    try {
-      stored = localStorage.getItem('everytip-consent');
-      if (stored === 'granted' && !localStorage.getItem('everytip-consent-clarity')) stored = null;
-    } catch (error) {}
+    try { stored = localStorage.getItem('everytip-consent'); } catch (error) {}
     if (!stored) banner.hidden = false;
     document.addEventListener('click', function (event) {
       var choice = event.target.closest('[data-cookie-choice]');
       if (choice) {
         var value = choice.getAttribute('data-cookie-choice');
-        try { localStorage.setItem('everytip-consent', value); localStorage.setItem('everytip-consent-clarity', value); } catch (error) {}
+        try { localStorage.setItem('everytip-consent', value); } catch (error) {}
         banner.hidden = true;
-        if (value === 'granted') { window.everytipLoadTagManager(); window.everytipLoadClarity(); }
-        // Withdrawing consent after tracking started: switch storage off (Clarity deletes its cookies) and reload without either.
-        else if (window.everytipTagManagerLoaded) { if (window.clarity) window.clarity('consent', false); gtag('consent', 'update', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' }); location.reload(); }
+        if (value === 'granted') window.everytipLoadTagManager();
+        // Withdrawing consent after tracking started: switch storage off and reload without GTM.
+        else if (window.everytipTagManagerLoaded) { gtag('consent', 'update', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' }); location.reload(); }
         return;
       }
       if (event.target.closest('[data-cookie-settings]')) { event.preventDefault(); banner.hidden = false; }

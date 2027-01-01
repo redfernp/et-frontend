@@ -345,22 +345,3 @@ html .page-shell:not(.with-sidebar) .cms-content p, html .page-shell:not(.with-s
 
 /* Images given width/height by scripts/optimise-images.mjs still scale with the page. */
 :where(img[data-sized]) { max-width: 100%; height: auto; }
-
-/* Daily email sign-up box on the racing tip pages (lib/signup-box.mjs). */
-.signup-box { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 28px; align-items: center; margin: 32px 0; padding: 26px 28px; border-top: 5px solid var(--et-orange); border-radius: 14px; background: linear-gradient(135deg, #143a5a 0%, #1c598f 100%); color: #fff; box-shadow: 0 10px 26px #0b1f3333; }
-.cms-content section.signup-box h2 { margin: 0 0 8px; color: #fff; font-size: 27px; line-height: 1.15; }
-.cms-content .signup-box p { margin: 0; }
-.cms-content .signup-box .signup-box-kicker { margin-bottom: 6px; color: #ffb37a; font-size: 13px; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; }
-.signup-box form { display: grid; gap: 10px; }
-.signup-box-label { font-size: 14px; font-weight: 800; }
-.signup-box-row { display: flex; gap: 8px; }
-.signup-box input[type="email"] { flex: 1; min-width: 0; min-height: 50px; padding: 0 15px; border: 2px solid #fff; border-radius: 10px; background: #fff; color: #183f60; font: inherit; font-size: 16px; }
-.signup-box button { flex: none; min-height: 50px; padding: 0 20px; border: 0; border-radius: 10px; background: var(--et-commercial); color: #fff; font: inherit; font-size: 16px; font-weight: 900; cursor: pointer; }
-.signup-box button:hover { background: #ad4300; }
-.signup-box-consent { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; line-height: 1.45; cursor: pointer; }
-.signup-box-consent input { flex: none; width: 22px; height: 22px; margin: 0; accent-color: var(--et-orange); }
-.cms-content .signup-box a { color: #fff; text-decoration: underline; }
-.signup-box :is(input, button, a):focus-visible { outline: 3px solid #ffb37a; outline-offset: 2px; }
-.cms-content .signup-box .signup-box-note { color: #dbe8f3; font-size: 13px; }
-@media (max-width: 820px) { .signup-box { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 22px 20px; } }
-@media (max-width: 520px) { .signup-box-row { flex-direction: column; } .cms-content section.signup-box h2 { font-size: 24px; } }
