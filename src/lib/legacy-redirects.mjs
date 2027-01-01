@@ -20,6 +20,10 @@ export const verifiedLegacyRedirects = new Map([
   ['/pro-tipster-list', '/professional-winning-tipsters-comparison-table'],
   ['/tipster-links', '/free-betting-tips'],
   ['/60156.html', '/epl-game-week-22-2022-23-season-premier-league-tips-john-newsome.html'],
+  // Retired 1 Jan 2027: PayPal casinos deleted; golf tips parked as a draft (post 4037), so remove its line
+  // here and in both wrangler files if the page comes back.
+  ['/casino-sites-that-accept-paypal.html', '/best-paypal-betting-sites.html'],
+  ['/golf-betting-tips.html', '/free-betting-tips'],
   ['/latest-betting-offers', '/existing-customer-betting-offers'],
   ['/live-streaming-top-bookmakers', '/best-betting-sites-for-live-sports-streaming'],
   ['/william-hill-scratch-of-the-day', '/william-hill-review'],
