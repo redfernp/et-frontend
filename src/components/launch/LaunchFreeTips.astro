@@ -10,7 +10,7 @@ import { contentFromHeading, latestOfferNews } from '../../lib/launch-templates.
 import OfferNews from './OfferNews.astro';
 
 const { record, records, paths, offers, seo } = Astro.props;
-const available = new Set(paths);
+const available = new Set([...paths, '/daily-top-rated-tips']);
 const live = 'https://www.everytip.co.uk';
 const allGroups = [
   { title: 'Football betting tips', links: [
@@ -24,6 +24,7 @@ const allGroups = [
     { label: 'Football accumulators', href: `${live}/football-accumulator-tips.html` },
   ]},
   { title: 'UK & Irish racing tips', links: [
+    { label: 'ET Daily Top Rated', href: `${live}/daily-top-rated-tips` },
     { label: 'Daily treble', href: `${live}/horse-racing-treble-tips.html` },
     { label: 'Dark Horse value tips', href: '/pilot/value-bet-tips-dark-horses/' },
     { label: 'Seymour Biz', href: '/pilot/saturday-horse-racing-tips/' },
