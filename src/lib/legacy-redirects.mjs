@@ -11,11 +11,10 @@ export const verifiedLegacyRedirects = new Map([
   ['/which-bookies-paying-5-places-each-way.html', '/extra-places-today.html'],
   // Two NetBet reviews competed; the newer partner review replaced the old one (31 Dec 2026).
   ['/netbet-sportsbook-review.html', '/netbet-review'],
-  // Weak pages retired 31 Dec 2026: MansionBet closed in 2022, racing in Singapore ended in 2024,
+  // Weak pages retired 31 Dec 2026: MansionBet closed in 2022, the Singapore odds page was out of date (the Singapore tips page is live and in the newsletter: keep it),
   // the rest were out of date. The last one is the same post with a readable address.
   ['/mansionbet-review', '/bookmaker-reviews'],
-  ['/singapore-horse-racing-odds.html', '/free-horse-racing-tips'],
-  ['/singapore-horse-racing-tips.html', '/free-horse-racing-tips'],
+  ['/singapore-horse-racing-odds.html', '/singapore-horse-racing-tips.html'],
   ['/todays-tips-updated', '/free-betting-tips'],
   ['/pro-tipster-list', '/professional-winning-tipsters-comparison-table'],
   ['/tipster-links', '/free-betting-tips'],
