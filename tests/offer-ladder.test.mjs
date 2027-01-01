@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { rankOffers } from '../scripts/rerank-offers.mjs';
+import { rankOffers, report } from '../scripts/rerank-offers.mjs';
 import { renderTopOffers } from '../src/lib/launch-offers.mjs';
-import worker, { recordClick } from '../src/worker/index.mjs';
+import worker, { clickKind, recordClick } from '../src/worker/index.mjs';
 
 const offer = (id, partner, position, extra = {}) => ({ id, partner, bookmaker: partner, position, link: `/go/${partner}`, ...extra });
 const order = result => result.offers.filter(o => o.position < 99).sort((a, b) => a.position - b.position).map(o => o.partner);
@@ -59,4 +59,25 @@ test('bots and HEAD requests are not counted', () => {
   recordClick(new Request(url, { method: 'HEAD', headers: { 'user-agent': human } }), env, url);
   recordClick(new Request(url), env, url);
   assert.equal(points.length, 0);
+});
+
+test('only a real tap in a browser counts as a reader click', () => {
+  const chrome = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36';
+  const mac = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.1 Safari/605.1.15';
+  const open = { 'sec-fetch-mode': 'navigate', 'sec-fetch-dest': 'document', 'sec-fetch-site': 'same-origin' };
+  const kind = (headers, cf) => clickKind({ headers: new Headers(headers), cf });
+  assert.equal(kind({ 'user-agent': chrome, ...open, 'sec-fetch-user': '?1' }), 'reader');
+  assert.equal(kind({ 'user-agent': human, ...open }), 'reader', 'iPhones never send sec-fetch-user');
+  assert.equal(kind({ 'user-agent': mac, ...open }), 'reader');
+  assert.equal(kind({ 'user-agent': chrome, ...open, 'sec-fetch-site': 'none' }), 'unsure');
+  assert.equal(kind({ 'user-agent': chrome }), 'robot', 'browser name but no browser headers');
+  assert.equal(kind({ 'user-agent': chrome, ...open }), 'robot', 'page opened by a script');
+  assert.equal(kind({ 'user-agent': chrome, ...open, 'sec-fetch-user': '?1', 'sec-purpose': 'prefetch' }), 'robot');
+  assert.equal(kind({ 'user-agent': human, ...open }, { asOrganization: 'Amazon.com' }), 'robot');
+  for (const asOrganization of ['BT', 'Sky UK Limited', 'Virgin Media', 'Akamai Technologies']) assert.equal(kind({ 'user-agent': human, ...open }, { asOrganization }), 'reader');
+});
+
+test('the report says what was left out of the count', () => {
+  const text = report([], [], [], '2027-01-04', undefined, { reader: 50, robot: 900, unmarked: 20 });
+  assert.match(text, /Reader clicks only\. Left out: 900 robots, 20 from before the robot filter\./);
 });
