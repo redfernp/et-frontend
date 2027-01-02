@@ -52,7 +52,8 @@ export function buildMenuTree(items: WordPressMenuItem[]): NavigationItem[] {
 
 /** Only expose menu destinations with a verified, built public route. */
 export function publicNavigation(items: NavigationItem[], verifiedPaths: Iterable<string>): NavigationItem[] {
-  const allowed = new Set(verifiedPaths);
+  // Pages built in code, not WordPress, so they are never in the verified list.
+  const allowed = new Set([...verifiedPaths, '/daily-top-rated-tips']);
   const filter = (item: NavigationItem): NavigationItem | null => {
     const children = item.children.map(filter).filter((child): child is NavigationItem => child !== null);
     const href = item.href && allowed.has(item.href) ? item.href : null;
