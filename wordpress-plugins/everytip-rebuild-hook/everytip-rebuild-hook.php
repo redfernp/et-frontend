@@ -1,15 +1,16 @@
 <?php
 /**
  * Plugin Name: EveryTip Rebuild Hook
- * Description: Rebuilds the Astro front end on GitHub when published content or Ninja Tables rows change.
- * Version: 1.1.1
+ * Description: Rebuilds the Astro front end on GitHub when published content, menus or Ninja Tables rows change.
+ * Version: 1.2.0
  * Requires PHP: 7.4
  *
  * Content change -> GitHub rebuild of the Astro front end.
  * Token: define( 'EVERYTIP_PREVIEW_DISPATCH_TOKEN', '...' ); in wp-config.php.
  *
- * Two triggers, both debounced into one dispatch about a minute after the last change:
+ * Three triggers, all debounced into one dispatch about a minute after the last change:
  *  - saving a published post, page or offer (or unpublishing one);
+ *  - saving or deleting a menu (Appearance > Menus, or the Customizer);
  *  - Ninja Tables row edits, which never touch the article itself. A two-minute cron compares
  *    the tables' latest updated_at and row count with the last value it saw.
  */
@@ -43,6 +44,10 @@ function everytip_rebuild_on_status( $new_status, $old_status, $post ) {
 }
 endif;
 add_action( 'transition_post_status', 'everytip_rebuild_on_status', 100, 3 );
+
+// Menus are not posts the check above covers, so they need their own hooks.
+add_action( 'wp_update_nav_menu', 'everytip_queue_frontend_rebuild' );
+add_action( 'wp_delete_nav_menu', 'everytip_queue_frontend_rebuild' );
 
 // Ninja Tables row actions, where the installed version fires them.
 foreach ( array( 'ninja_table_after_add_item', 'ninja_table_after_update_item', 'ninja_table_after_delete_items',
